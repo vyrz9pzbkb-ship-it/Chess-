@@ -56,6 +56,10 @@
             <button class="btn primary" id="learn-next" aria-label="Next move">&#9654;</button>
           </div>
           <ol class="setup-list" id="learn-list"></ol>
+          <div id="learn-devs-wrap" class="hidden">
+            <h3 style="margin-top:16px">When Black leaves the main line</h3>
+            <ul class="plan-examples" id="learn-devs"></ul>
+          </div>
           <div id="learn-tips-wrap" class="hidden">
             <h3 style="margin-top:16px">Watch out for</h3>
             <ul class="plan-examples" id="learn-tips"></ul>
@@ -72,6 +76,7 @@
           <div id="status" class="status"><span class="dot"></span><span id="status-text">&nbsp;</span></div>
           <div id="watch" class="watch hidden" role="alert"><b>Watch out!</b> <span id="watch-text"></span></div>
           <div id="plan" class="plan-box hidden" role="status"><b>Change of plan</b> <span id="plan-text"></span></div>
+          <div id="dev" class="dev-box hidden" role="status"><b id="dev-name"></b> <span id="dev-tip"></span></div>
           <div class="note hidden" id="feedback" style="margin-top:12px;min-height:0"></div>
           <p class="small muted" id="game-meta" style="margin:10px 0 0">&nbsp;</p>
           <div class="progress" style="margin-top:10px"><span id="book-progress" style="width:0"></span></div>

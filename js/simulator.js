@@ -41,6 +41,11 @@ function showWatch(text) {
   $('#watch').classList.toggle('hidden', !text);
   $('#watch-text').textContent = text || '';
 }
+/** Black left the main line: name the opening and give the plan. */
+function showOpening(o) {
+  $('#dev').classList.toggle('hidden', !o);
+  if (o) { $('#dev-name').textContent = o.name; $('#dev-tip').textContent = o.tip; }
+}
 function showPlan(text) {
   $('#plan').classList.toggle('hidden', !text);
   $('#plan-text').textContent = cap((text || '').replace(/^Change of plan:\s*/, ''));
@@ -81,12 +86,24 @@ function lineWeight(id) {
   return l.w * 0.15;
 }
 
+/* In openings with side-lines (the Ruy Lopez), the computer leaves the main line in
+ * about 30% of games: each new line first decides "main line" or "deviation". */
+const DEVIATION_CHANCE = 0.3;
+let pool = null;          // 'main' | 'dev' | null (no side-lines in this opening)
+function choosePool() {
+  const lines = data.lines.filter(l => l.opening === openingId);
+  const hasDev = lines.some(l => l.surprise), hasMain = lines.some(l => !l.surprise);
+  pool = hasDev && hasMain ? (Math.random() < DEVIATION_CHANCE ? 'dev' : 'main') : null;
+}
+const inPool = id => !pool || (pool === 'dev') === !!lineById(id).surprise;
+
 function pickChild(n) {
   if (forced) {
     const c = n.c.find(x => x.l.includes(forced));
     if (c) return c;
   }
-  const usable = id => !surpriseOnly || lineById(id).surprise;
+  // "Surprise replies" practises only side-lines; otherwise side-lines come up ~30% of the time
+  const usable = id => (surpriseOnly ? !!lineById(id).surprise : inPool(id));
   let weights = n.c.map(c => c.l.filter(usable).reduce((sum, id) => sum + lineWeight(id), 0));
   if (!weights.some(w => w > 0)) weights = n.c.map(c => c.l.reduce((sum, id) => sum + lineWeight(id), 0));
   let r = Math.random() * weights.reduce((a, b) => a + b, 0);
@@ -176,6 +193,9 @@ async function startLine(drillId = null, surprise = false) {
   phase = 'book';
   attempt = { moves: 0, correct: 0, missedHere: false };
   familyOfLine = null;
+  pool = null;
+  if (!drillId && !surpriseOnly) choosePool();
+  showOpening(null);
   $('#setup').classList.add('hidden');
   $('#game').classList.remove('hidden');
   $('#plans').classList.add('hidden');
@@ -220,6 +240,7 @@ async function bookStep(t) {
   await board.sync(game, true);
   if (t !== token) return;
   renderMoves();
+  if (child.o) showOpening(child.o);
   const threat = child.x || describeThreat(Chess, game.fen());
   showWatch(threat);
   bookStep(t);
@@ -398,6 +419,21 @@ function startLearn() {
     }
   })(data.trees[openingId]);
   $('#learn-changes').replaceChildren(...examples.map(c => el('li', {}, el('b', {}, c.m + ': '), why(c))));
+  // where Black leaves the main line, and your answer
+  const devs = [];
+  (function walk(n, path) {
+    for (const c of n.c) {
+      const p2 = [...path, c.m];
+      if (c.o) {
+        const answer = c.c[0];
+        const moves = p2.map((m, i) => (i % 2 === 0 ? `${i / 2 + 1}.${m}` : m)).join(' ');
+        const num = Math.floor(p2.length / 2) + 1;
+        devs.push(el('li', {}, el('b', {}, c.o.name), ` (${moves}): play ${num}.${answer ? answer.m : '?'}. ${c.o.tip}`));
+      } else walk(c, p2);
+    }
+  })(data.trees[openingId], []);
+  $('#learn-devs-wrap').classList.toggle('hidden', !devs.length);
+  $('#learn-devs').replaceChildren(...devs);
   const tips = (data.tips || {})[openingId] || [];
   $('#learn-tips-wrap').classList.toggle('hidden', !tips.length);
   $('#learn-tips').replaceChildren(...tips.map(t => { const [head, ...rest] = t.split(': '); return el('li', {}, el('b', {}, head + ': '), rest.join(': ')); }));

@@ -24,10 +24,13 @@ const uciOf = m => m.from + m.to + (m.promotion || '');
 
 function parse(src) {
   const out = [];
-  for (const m of src.matchAll(/>(>?)(\S+?)\{([^}]*)\}|\{!([^}]*)\}|(\S+)/g)) {
+  for (const m of src.matchAll(/>(>?)(\S+?)\{([^}]*)\}|\{!([^}]*)\}|\{@([^}]*)\}|(\S+)/g)) {
     if (m[2]) out.push({ type: 'change', san: m[2], text: m[3].trim(), planned: !!m[1] });
     else if (m[4] !== undefined) out.push({ type: 'watch', text: m[4].trim().replace(/^Watch out!\s*/, '') });
-    else out.push({ type: 'opp', san: m[5] });
+    else if (m[5] !== undefined) {
+      const [name, ...tip] = m[5].split('|');
+      out.push({ type: 'opening', name: name.trim(), tip: tip.join('|').trim() });
+    } else out.push({ type: 'opp', san: m[6] });
   }
   return out;
 }
@@ -141,6 +144,7 @@ function pending(g, setup, played, color, isAttacked = () => true) {
     const moves = [];
     let lastOpp = null;
     const changes = [];
+    let dev = null;            // name of the opening when Black leaves the main line
     let guard = 0;
     while (guard++ < 60) {
       if (g.turn() === side) {
@@ -220,10 +224,17 @@ function pending(g, setup, played, color, isAttacked = () => true) {
         const uci = uciOf(mv);
         let child = node.c.find(c => c.u === uci);
         if (!child) { child = { m: mv.san, u: uci, c: [], l: [] }; node.c.push(child); }
-        if (tokens[0] && tokens[0].type === 'watch') {
-          const wt = tokens.shift().text;
-          if (child.x && child.x !== wt) { console.error(`ERROR ${name}: conflicting alert on ${mv.san}`); errors++; }
-          child.x = wt;
+        // {! ...} alert and/or {@ Name | plan} (Black leaves the main line) after this move
+        while (tokens[0] && (tokens[0].type === 'watch' || tokens[0].type === 'opening')) {
+          const t2 = tokens.shift();
+          if (t2.type === 'watch') {
+            if (child.x && child.x !== t2.text) { console.error(`ERROR ${name}: conflicting alert on ${mv.san}`); errors++; }
+            child.x = t2.text;
+          } else {
+            if (child.o && child.o.name !== t2.name) { console.error(`ERROR ${name}: conflicting opening name on ${mv.san}`); errors++; }
+            child.o = { name: t2.name, tip: t2.tip };
+            dev = t2.name;
+          }
         }
         child.l.push(id);
         node = child;
@@ -231,7 +242,7 @@ function pending(g, setup, played, color, isAttacked = () => true) {
         lastOpp = mv;
       }
     }
-    const left = tokens.filter(t => t.type !== 'watch');
+    const left = tokens.filter(t => t.type !== 'watch' && t.type !== 'opening');
     if (left.length) { console.error(`ERROR ${name}: unused moves after the setup was complete: ${left.map(t => t.san).join(' ')}`); errors++; }
     // a "surprise" line leaves the expected first two replies (1...e5 2...Nc6 against the Ruy Lopez)
     const EXPECTED = { ruy: ['e5', 'Nc6'] };

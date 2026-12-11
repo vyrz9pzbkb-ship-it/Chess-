@@ -399,3 +399,10 @@ footer.site { text-align: center; color: var(--faint); font-size: .82rem; paddin
 .game-row .meta { color: var(--muted); font-size: .84rem; }
 .game-row .acc { font-weight: 800; font-variant-numeric: tabular-nums; text-align: right; }
 .game-list-h { display: flex; flex-direction: column; gap: 8px; max-height: 70vh; overflow-y: auto; }
+
+.dev-box {
+  margin-top: 12px; padding: 12px 14px; border-radius: 10px; font-size: .94rem;
+  background: rgba(199,146,234,.12); border: 1px solid rgba(199,146,234,.45); color: #e6d4f5;
+}
+.dev-box b { color: #c792ea; margin-right: 4px; }
+.dev-box b::after { content: ':'; }
