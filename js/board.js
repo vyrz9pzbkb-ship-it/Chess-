@@ -94,6 +94,8 @@ export class Board {
         return true;
       }
     };
+    // cm-chessboard refuses to enable input twice: switch it off first
+    if (this.cb.isMoveInputEnabled()) this.cb.disableMoveInput();
     this.cb.enableMoveInput(handler, color === 'b' ? COLOR.black : COLOR.white);
   }
 
