@@ -233,7 +233,11 @@ function pending(g, setup, played, color, isAttacked = () => true) {
     }
     const left = tokens.filter(t => t.type !== 'watch');
     if (left.length) { console.error(`ERROR ${name}: unused moves after the setup was complete: ${left.map(t => t.san).join(' ')}`); errors++; }
-    lines.push({ id, opening, family, w, name, plies: moves.length, changes });
+    // a "surprise" line leaves the expected first two replies (1...e5 2...Nc6 against the Ruy Lopez)
+    const EXPECTED = { ruy: ['e5', 'Nc6'] };
+    const opp = moves.filter((_, i) => i % 2 === (OPENINGS[opening].side === 'w' ? 1 : 0)).map(m => m.replace(/[()]/g, ''));
+    const surprise = !!EXPECTED[opening] && EXPECTED[opening].some((m, i) => opp[i] !== m);
+    lines.push({ id, opening, family, w, name, plies: moves.length, changes, ...(surprise ? { surprise: true } : {}) });
     console.error(`${opening.padEnd(6)} ${name}: ${moves.join(' ')}${changes.length ? '   [changes: ' + changes.join(', ') + ']' : ''}`);
   }
   e.quit();

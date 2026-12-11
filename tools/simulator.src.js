@@ -68,6 +68,7 @@ exports.TIPS = {
     'Pawn grab: after 3...a6, Bxc6 dxc6 Nxe5? does NOT win a pawn, because ...Qd4 hits the knight and e4 and Black takes the pawn back.',
     'Noah\'s Ark trap: after ...b5, Black can play ...c5 and ...c4 to trap a bishop on b3. Play c3 in time so it can drop back to c2.',
     'Berlin: if Black takes on e4 with ...Nxe4, Re1 attacks the knight and you win the pawn back.',
+    'Surprise replies: if Black does not answer 1...e5 and 2...Nc6, there is no knight to pin, so Bb5 is not the plan. Take the centre with d4, attack an early queen with Nc3, and put the bishop on c4 or e2.',
   ],
 };
 
@@ -280,4 +281,78 @@ exports.LINES = [
     `e6 {! Not 1...e5: Black prepares ...d5.} d5 {! ...d5 attacks your e4 pawn.}
      >>exd5{Change of plan: against the French your bishop has no knight to pin on b5, and ...d5 attacks e4. Trade on d5 and just develop.}
      exd5 >>d4{Take the centre with d4.} Nf6 >>Bd3{Develop the bishop to d3, aiming at h7; then castle.} Bd6`],
+  /* ---- Surprise replies: Black leaves 1...e5 2...Nc6 in the first two moves ---- */
+  ['ruy', 'ruy', 2, 'Scandinavian (1...d5)',
+    `d5 {! Not 1...e5: ...d5 attacks your e4 pawn straight away.}
+     >>exd5{Change of plan: take the pawn. Defending e4 is not needed: after exd5 Black has to spend a move getting the pawn back.}
+     Qxd5 {! Black's queen came out early. Attack it and develop at the same time.}
+     >>Nc3{Change of plan: Nc3 develops AND attacks the queen, so you gain a move. Then go back to Nf3, a bishop out, and castle.}
+     Qa5 {! The queen hides on a5.}
+     >>d4{Change of plan: take the centre with d4 while Black's queen is away. Then Nf3.}
+     Nf6 c6 {! ...c6 covers b5: your bishop would just be chased from there.}
+     >>Bc4{Change of plan: with ...c6 played, put the bishop on c4 instead of b5. It aims at f7. Then castle.}
+     Bf5`],
+  ['ruy', 'ruy', 2, 'Alekhine (1...Nf6)',
+    `Nf6 {! Not 1...e5: the knight attacks your e4 pawn.}
+     >>e5{Change of plan: push e5. Your pawn gains space and kicks the knight away, so you don't need to defend e4.}
+     Nd5 {! The knight jumped to d5.}
+     >>d4{Change of plan: build a big centre with d4, then develop with Nf3, a bishop and castle.}
+     d6 Bg4 {! ...Bg4 pins your knight to your queen.}
+     >>Be2{Change of plan: develop the bishop to e2. It breaks the pin and lets you castle; on b5 it would only give a check that leads nowhere.}
+     e6`],
+  ['ruy', 'ruy', 2, 'Pirc (1...d6)',
+    `d6 {! Not 1...e5: Black lets you have the centre.}
+     >>d4{Change of plan: when Black does not fight for the centre, take it all: push d4 now.}
+     Nf6 {! ...Nf6 attacks your e4 pawn.}
+     >>Nc3{Change of plan: ...Nf6 attacks e4, so defend it with Nc3. Then Nf3, a bishop out, and castle.}
+     g6 Bg7
+     >>Be2{Change of plan: put the bishop on e2, not b5: with no knight on c6 there is nothing to pin, and ...c6 and ...b5 would chase it. Then castle.}
+     O-O`],
+  ['ruy', 'ruy', 2, 'Modern (1...g6)',
+    `g6 {! Not 1...e5: Black puts the bishop on g7 and lets you have the centre.}
+     >>d4{Change of plan: take the whole centre with d4 now. The bishop on g7 will hit a wall.}
+     Bg7 {! The bishop on g7 now attacks your d4 pawn.}
+     >>Nf3{Your setup move Nf3 also defends d4: develop it now.}
+     d6 >>Nc3{Develop the other knight too: it guards e4.} Nf6
+     >>Be2{Change of plan: bishop to e2, not b5: there is no knight on c6 to pin. Then castle.}
+     O-O`],
+  ['ruy', 'ruy', 1, 'Nimzowitsch (1...Nc6)',
+    `Nc6 {! Not 1...e5: the knight comes out first.}
+     >>d4{Change of plan: with no pawn on e5, grab the centre with d4.}
+     d5 {! ...d5 attacks your e4 pawn.}
+     >>e5{Change of plan: push e5 so the pawn is not taken, and keep space. Then Nf3 and develop.}
+     Bf5`],
+  ['ruy', 'ruy', 2, 'Latvian Gambit (2...f5)',
+    `e5 f5 {! Not 2...Nc6: the Latvian Gambit. ...f5 attacks e4 and weakens Black's king.}
+     >>Nxe5{Change of plan: take the e5 pawn, which nothing defends any more. Don't take on f5 yet.}
+     Qf6 {! The queen attacks your knight on e5.}
+     >>d4{Change of plan: d4 defends the knight and takes the centre.}
+     d6 {! ...d6 attacks your knight.}
+     >>Nc4{Change of plan: your knight is attacked, drop it to c4, where it is safe. Then Nc3 and develop fast: Black's king is weak.}
+     fxe4`],
+  ['ruy', 'ruy', 2, 'Elephant Gambit (2...d5)',
+    `e5 d5 {! Not 2...Nc6: the Elephant Gambit. ...d5 attacks e4.}
+     >>exd5{Change of plan: take the pawn with exd5. Now your knight attacks e5 too.}
+     Qxd5 {! The queen took back early.}
+     >>Nc3{Change of plan: Nc3 attacks the queen and develops, so you gain a move.}
+     Qd8 {! The queen ran home, and now nothing defends the e5 pawn.}
+     >>Nxe5{Change of plan: take the free pawn on e5. You are a pawn up.}
+     Bd6 {! ...Bd6 attacks your knight on e5.}
+     >>d4{Change of plan: defend the knight with d4, then carry on: bishop out and castle.}
+     Nf6`],
+  ['ruy', 'ruy', 1, 'Damiano (2...f6?)',
+    `e5 f6 {! Not 2...Nc6: ...f6 defends e5 but weakens Black's king and takes the knight's best square.}
+     >>Bc4{Change of plan: against ...f6 put the bishop on c4 instead of b5: it aims at g8 and stops Black from castling easily.}
+     Nc6 {! Now the knight is on c6, but your bishop is better on c4.}`],
+  ['ruy', 'ruy', 1, 'Petrov sideline (2...Nf6 3...Nxe4)',
+    `e5 Nf6 {! The Petrov: Black attacks e4 instead of defending e5.}
+     >>Nxe5{Change of plan: against the Petrov, take on e5 first; Bb5 would let Black take your e4 pawn for free.}
+     Nxe4 {! Black copies you and takes e4 at once. That is a mistake: punish it.}
+     >>Qe2{Change of plan: Qe2 attacks the knight on e4. If it runs with ...Nf6?, your knight moves with a discovered check (Nc6+) and wins Black's queen. So Black must defend with ...Qe7.}
+     Qe7 {! Black defended the knight.}
+     >>Qxe4{Change of plan: take the knight. Black's ...d6 next attacks your knight on e5.}
+     d6 {! ...d6 attacks your knight, and your queen is lined up against Black's queen.}
+     >>d4{Change of plan: d4 defends the knight on e5. Queens may come off soon: then develop and castle.}
+     dxe5 >>dxe5{Take back on e5.}
+     Nc6`],
 ];

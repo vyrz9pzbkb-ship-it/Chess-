@@ -26,6 +26,7 @@ let forced = null;        // line id when drilling a specific line
 let token = 0;
 let attempt = null;       // {moves, correct, missedHere}
 let familyOfLine = null;
+let surpriseOnly = false; // practise only lines where the opponent leaves the expected first two moves
 
 /* ---------------- helpers ---------------- */
 const lineById = id => data.lines.find(l => l.id === id);
@@ -85,7 +86,9 @@ function pickChild(n) {
     const c = n.c.find(x => x.l.includes(forced));
     if (c) return c;
   }
-  const weights = n.c.map(c => c.l.reduce((sum, id) => sum + lineWeight(id), 0));
+  const usable = id => !surpriseOnly || lineById(id).surprise;
+  let weights = n.c.map(c => c.l.filter(usable).reduce((sum, id) => sum + lineWeight(id), 0));
+  if (!weights.some(w => w > 0)) weights = n.c.map(c => c.l.reduce((sum, id) => sum + lineWeight(id), 0));
   let r = Math.random() * weights.reduce((a, b) => a + b, 0);
   for (let i = 0; i < n.c.length; i++) { r -= weights[i]; if (r <= 0) return n.c[i]; }
   return n.c[n.c.length - 1];
@@ -132,6 +135,9 @@ function renderSetup() {
     'aria-pressed': String(+elo === sim.level),
     onclick: () => { sim.level = +elo; save(); renderSetup(); },
   }, elo)));
+  const hasSurprise = !!data && data.lines.some(l => l.opening === openingId && l.surprise);
+  $('#btn-surprise').classList.toggle('hidden', !hasSurprise);
+  $('#surprise-note').classList.toggle('hidden', !hasSurprise);
 }
 
 function renderAccuracy() {
@@ -156,8 +162,9 @@ function renderAccuracy() {
 }
 
 /* ---------------- book phase ---------------- */
-async function startLine(drillId = null) {
+async function startLine(drillId = null, surprise = false) {
   const t = ++token;
+  surpriseOnly = !drillId && surprise;
   if (engine) engine.stop();
   if (drillId) openingId = lineById(drillId).opening;
   forced = drillId;
@@ -180,7 +187,7 @@ async function startLine(drillId = null) {
   showPlan('');
   showFeedback(null);
   $('#learn').classList.add('hidden');
-  $('#game-meta').textContent = drillId ? `Drilling: ${lineById(drillId).name}` : `${opening().name} · you play ${sideName(side)}`;
+  $('#game-meta').textContent = drillId ? `Drilling: ${lineById(drillId).name}` : `${opening().name}${surpriseOnly ? ' · surprise replies' : ''} · you play ${sideName(side)}`;
   await board.setOrientation(side);
   await board.sync(game, false);
   renderMoves();
@@ -454,8 +461,9 @@ $('#btn-drill').addEventListener('click', () => {
   startLine(w.l.id);
 });
 $('#btn-hint').addEventListener('click', showMoveHint);
-$('#btn-restart').addEventListener('click', () => startLine(forced || (node && node.l && node.l.length === 1 ? node.l[0] : null)));
-$('#btn-next').addEventListener('click', () => startLine());
+$('#btn-restart').addEventListener('click', () => startLine(forced || (node && node.l && node.l.length === 1 ? node.l[0] : null), surpriseOnly));
+$('#btn-next').addEventListener('click', () => startLine(null, surpriseOnly));
+$('#btn-surprise').addEventListener('click', () => startLine(null, true));
 $('#btn-resign').addEventListener('click', () => { if (phase === 'play' && confirm('Resign this game?')) endPlay('l', 'You resigned.'); });
 $('#btn-setup').addEventListener('click', () => {
   token++;
