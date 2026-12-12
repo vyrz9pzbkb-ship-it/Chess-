@@ -4,23 +4,34 @@ import { $, el, toast, sleep, fetchJSON } from './ui.js';
 
 const FILTERS = {
   all: 'All themes',
+  hard: 'Hard (1500+)',
   mate: 'All checkmates',
   mateIn1: 'Mate in 1',
-  mateIn2: 'Mate in 2 or 3',
+  mateIn2: 'Mate in 2',
+  mateIn3: 'Mate in 3',
   fork: 'Forks',
   pin: 'Pins',
   skewer: 'Skewers',
   hanging: 'Hanging pieces',
   discovered: 'Discovered attacks',
+  sacrifice: 'Sacrifices',
+  deflection: 'Deflections',
+  attraction: 'Attractions',
+  quiet: 'Quiet moves',
 };
 const THEME_LABEL = {
   mateIn1: 'Mate in 1', mateIn2: 'Mate in 2', mateIn3: 'Mate in 3', fork: 'Fork', pin: 'Pin',
   skewer: 'Skewer', hanging: 'Hanging piece', discovered: 'Discovered attack',
+  sacrifice: 'Sacrifice', deflection: 'Deflection', attraction: 'Attraction', quiet: 'Quiet move',
 };
 const matchesFilter = (p, f) =>
   f === 'all' || p.theme === f ||
-  (f === 'mate' && p.theme.startsWith('mate')) ||
-  (f === 'mateIn2' && (p.theme === 'mateIn2' || p.theme === 'mateIn3'));
+  (f === 'hard' && p.rating >= 1500) ||
+  (f === 'mate' && p.theme.startsWith('mate'));
+
+/** "Lichess puzzle #abc12" link for puzzles imported from the Lichess database (CC0). */
+const credit = p => (p.source ? el('a', { href: p.source.url, target: '_blank', rel: 'noopener' }, `${p.source.name} puzzle #${p.source.id}`) : null);
+const setMeta = (...parts) => $('#puzzle-meta').replaceChildren(...parts.filter(Boolean).flatMap((x, i) => (i ? [' · ', x] : [x])));
 
 let puzzles = [];
 let stats = store.load('puzzles', store.PUZZLE_DEFAULTS);
@@ -73,7 +84,7 @@ async function loadPuzzle(p) {
   await board.sync(game, false);
   const goal = p.theme.startsWith('mate') ? `checkmate in ${p.theme.slice(-1)}` : 'find the best move';
   setStatus(`${sideName(side)} to move: ${goal}`, 'turn-' + side);
-  $('#puzzle-meta').textContent = `Puzzle rating ${p.rating} · ${rated ? 'Rated' : 'Practice (already attempted)'}`;
+  setMeta(`Puzzle rating ${p.rating}`, rated ? 'Rated' : 'Practice (already attempted)', credit(p));
   $('#btn-hint').disabled = false;
   $('#btn-solution').disabled = false;
   board.enableInput(game, side, onUserMove);
@@ -138,8 +149,7 @@ async function onUserMove(move) {
 }
 
 function revealTheme() {
-  $('#puzzle-meta').textContent =
-    `${THEME_LABEL[cur.theme]} · “${cur.title}” · rating ${cur.rating}`;
+  setMeta(THEME_LABEL[cur.theme] || cur.theme, `“${cur.title}”`, `rating ${cur.rating}`, credit(cur));
 }
 
 function solved() {
@@ -226,4 +236,9 @@ $('#btn-next').addEventListener('click', () => !busy && loadPuzzle(pickNext()));
   initThemeSelect();
   const fromHash = puzzles.find(p => '#' + p.id === location.hash);
   loadPuzzle(fromHash || pickNext());
+  // links to another puzzle (#id) work without reloading the page
+  window.addEventListener('hashchange', () => {
+    const p = puzzles.find(x => '#' + x.id === location.hash);
+    if (p && p !== cur && !busy) loadPuzzle(p);
+  });
 })();

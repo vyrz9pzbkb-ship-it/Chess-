@@ -2,7 +2,7 @@
 
 A static chess training site (plain HTML/CSS/JS, no build step) with three modes:
 
-- **Puzzles**: 55 tactics puzzles (mate in 1/2/3, forks, pins, skewers, hanging pieces, discovered attacks). Drag or tap pieces, use hints, and watch an Elo-style puzzle rating move up and down. Streaks and per-theme accuracy are saved in `localStorage`.
+- **Puzzles**: 355 tactics puzzles rated about 400 to 2200: 55 of our own plus 300 from the free [Lichess puzzle database](https://database.lichess.org/#puzzles) (CC0), covering mates in 1/2/3, forks, pins, skewers, hanging pieces, discovered attacks, sacrifices, deflections, attractions and quiet moves. Filter by theme or pick *Hard (1500+)*. Solutions of any length work; the opponent's replies play automatically. Drag or tap pieces, use hints, and watch an Elo-style puzzle rating move up and down. Streaks and per-theme accuracy are saved in `localStorage`.
 - **Openings**: Italian Game and London System for White; 1...e5, Caro-Kann and 1...d5 (vs 1.d4 and 1.Nf3) for Black. 12 lines in total. *Learn* mode explains every move; *Quiz* mode makes you play your side from memory.
 - **Best Move**: two modes.
   - *Find the Best Move*: 120 middlegame positions taken from real master games (Morphy to Carlsen), rated from easy to hard. A thinking checklist (Checks? Captures? Threats? What is he threatening?) must be ticked before you can move. Stockfish then grades your move (Best, Good, Inaccuracy, Mistake or Blunder), draws the best move as an arrow and explains it in one sentence. It has its own Elo-style rating.
@@ -59,6 +59,12 @@ Levels are defined in `js/levels.js`. Each level combines Stockfish's `Skill Lev
 - Puzzles: add `[fen, keyMoveSAN, theme, rating, title]` to `tools/puzzle-candidates.js`, then run `node tools/build-puzzles.js`. The script uses the vendored Stockfish to check that the key move is clearly the best move (or the right mate), fills in the rest of the line, and rejects anything ambiguous.
 - Best Move: `node tools/build-bestmove.js <dir-of-pgn-files> [count]` scans master games for middlegame positions with one clearly best move (checked at depth 18), rates their difficulty and writes `data/bestmove.json`. It also precomputes the engine's top 3 moves for the games listed in `tools/master-games.src.js` (`data/master-games.json`). The PGNs used were the PgnMentor player collections, mirrored in the rozim/ChessData repository. `node tools/explain-bestmove.js` regenerates just the explanations after editing `js/explain.js`.
 - Opening Simulator: edit `tools/simulator.src.js`. Lines list only the opponent's moves; your moves come from the fixed setup. Run `node tools/build-simulator.js`: Stockfish checks every setup move, and where one would lose material it makes a change of plan (preferring a recapture, then a setup move played early, then moving the attacked piece) and writes the reason. Write `>Move{reason}` in a line to choose a change of plan yourself, or `>>Move{reason}` for a planned answer to the opening (no threat needed). `{@ Name | plan}` after an opponent move marks where it leaves the main line. A setup entry with `when: 'attacked'` (the Ruy's Ba4 and Bb3) only applies while that piece is attacked.
+- Lichess puzzles: download and decompress the database, then run the importer. It picks 30 puzzles per theme (rated 1100-2200, Popularity >= 80, NbPlays >= 1000), spread over ten rating bands, checks every move with chess.js and replaces any earlier import while keeping your own puzzles:
+  ```sh
+  curl -O https://database.lichess.org/lichess_db_puzzle.csv.zst
+  zstd -d lichess_db_puzzle.csv.zst
+  node tools/import-lichess-puzzles.js lichess_db_puzzle.csv
+  ```
 - Openings: edit `tools/openings.src.js` and run `node tools/build-openings.js`, which checks that every move is legal.
 
 ## Licenses

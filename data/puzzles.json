@@ -568,6 +568,330 @@
   "title": "Long-diagonal skewer"
  },
  {
+  "id": "lichess-ZFUUe",
+  "fen": "1k1b4/1pr5/p6p/4PQ2/5P2/8/P4RPP/6K1 b - - 0 37",
+  "moves": [
+   "c7c1",
+   "f2f1",
+   "d8b6",
+   "g1h1",
+   "c1f1"
+  ],
+  "san": [
+   "Rc1+",
+   "Rf1",
+   "Bb6+",
+   "Kh1",
+   "Rxf1#"
+  ],
+  "theme": "deflection",
+  "rating": 1104,
+  "title": "Lure the guard away",
+  "source": {
+   "name": "Lichess",
+   "id": "ZFUUe",
+   "url": "https://lichess.org/training/ZFUUe"
+  }
+ },
+ {
+  "id": "lichess-5Ss6k",
+  "fen": "4r1rk/pp5p/8/2pN4/8/P1PP2q1/1P4BQ/R5K1 b - - 1 22",
+  "moves": [
+   "e8e1",
+   "a1e1",
+   "g3e1"
+  ],
+  "san": [
+   "Re1+",
+   "Rxe1",
+   "Qxe1#"
+  ],
+  "theme": "mateIn2",
+  "rating": 1109,
+  "title": "Two-move finish",
+  "source": {
+   "name": "Lichess",
+   "id": "5Ss6k",
+   "url": "https://lichess.org/training/5Ss6k"
+  }
+ },
+ {
+  "id": "lichess-XRKRW",
+  "fen": "5rk1/pR1b2p1/3p3p/2pPp1rq/4Pp2/2P2P2/P1BNQ1PP/6RK b - - 3 33",
+  "moves": [
+   "h5h2",
+   "h1h2",
+   "g5h5"
+  ],
+  "san": [
+   "Qxh2+",
+   "Kxh2",
+   "Rh5#"
+  ],
+  "theme": "attraction",
+  "rating": 1121,
+  "title": "Lure it into the net",
+  "source": {
+   "name": "Lichess",
+   "id": "XRKRW",
+   "url": "https://lichess.org/training/XRKRW"
+  }
+ },
+ {
+  "id": "lichess-0CzTi",
+  "fen": "6rk/1Q4Rp/p2p4/2pPpN2/2P1n3/P7/5PPP/4qBK1 b - - 0 34",
+  "moves": [
+   "e1f2",
+   "g1h1",
+   "f2f1"
+  ],
+  "san": [
+   "Qxf2+",
+   "Kh1",
+   "Qxf1#"
+  ],
+  "theme": "deflection",
+  "rating": 1124,
+  "title": "Remove the defender",
+  "source": {
+   "name": "Lichess",
+   "id": "0CzTi",
+   "url": "https://lichess.org/training/0CzTi"
+  }
+ },
+ {
+  "id": "lichess-kjdWz",
+  "fen": "r4rk1/ppp3bp/8/4p3/3n1p2/2NP2qb/PPP3B1/R1BQ2RK w - - 0 18",
+  "moves": [
+   "g2d5",
+   "g8h8",
+   "g1g3"
+  ],
+  "san": [
+   "Bd5+",
+   "Kh8",
+   "Rxg3"
+  ],
+  "theme": "discovered",
+  "rating": 1124,
+  "title": "Move one, attack with two",
+  "source": {
+   "name": "Lichess",
+   "id": "kjdWz",
+   "url": "https://lichess.org/training/kjdWz"
+  }
+ },
+ {
+  "id": "lichess-N1vZk",
+  "fen": "r6r/ppqk1pp1/1n3nb1/5N1p/2PP3P/1P4N1/1P1b2P1/R2QR1K1 w - - 0 19",
+  "moves": [
+   "e1e7",
+   "d7d8",
+   "e7c7"
+  ],
+  "san": [
+   "Re7+",
+   "Kd8",
+   "Rxc7"
+  ],
+  "theme": "skewer",
+  "rating": 1131,
+  "title": "Skewer along the line",
+  "source": {
+   "name": "Lichess",
+   "id": "N1vZk",
+   "url": "https://lichess.org/training/N1vZk"
+  }
+ },
+ {
+  "id": "lichess-yiYNG",
+  "fen": "6k1/5p2/p2p1Pp1/1p2p1Qp/3pP3/6R1/Prq3PP/R6K b - - 3 28",
+  "moves": [
+   "b2b1",
+   "a1b1",
+   "c2b1",
+   "g5c1",
+   "b1c1"
+  ],
+  "san": [
+   "Rb1+",
+   "Rxb1",
+   "Qxb1+",
+   "Qc1",
+   "Qxc1#"
+  ],
+  "theme": "mateIn3",
+  "rating": 1136,
+  "title": "Three-move hunt",
+  "source": {
+   "name": "Lichess",
+   "id": "yiYNG",
+   "url": "https://lichess.org/training/yiYNG"
+  }
+ },
+ {
+  "id": "lichess-oujE4",
+  "fen": "r4r1k/1p4pp/1p1p1p2/p7/Pn2PP2/1BN4R/1PP2qPP/2KQ4 w - - 11 24",
+  "moves": [
+   "h3h7",
+   "h8h7",
+   "d1h5"
+  ],
+  "san": [
+   "Rxh7+",
+   "Kxh7",
+   "Qh5#"
+  ],
+  "theme": "attraction",
+  "rating": 1138,
+  "title": "Bring the target closer",
+  "source": {
+   "name": "Lichess",
+   "id": "oujE4",
+   "url": "https://lichess.org/training/oujE4"
+  }
+ },
+ {
+  "id": "lichess-m01SL",
+  "fen": "r5k1/pppb2pp/2n5/8/3qpQ2/6N1/PP1N2PP/5R1K w - - 2 20",
+  "moves": [
+   "f4f7",
+   "g8h8",
+   "f7f8",
+   "a8f8",
+   "f1f8"
+  ],
+  "san": [
+   "Qf7+",
+   "Kh8",
+   "Qf8+",
+   "Rxf8",
+   "Rxf8#"
+  ],
+  "theme": "mateIn3",
+  "rating": 1141,
+  "title": "Checkmate in three moves",
+  "source": {
+   "name": "Lichess",
+   "id": "m01SL",
+   "url": "https://lichess.org/training/m01SL"
+  }
+ },
+ {
+  "id": "lichess-Ny0ZK",
+  "fen": "2r3k1/1qpnbppb/p3pn2/6Q1/3PP2N/1P3PP1/P2BNK1P/2R4R b - - 10 26",
+  "moves": [
+   "f6e4",
+   "f3e4",
+   "e7g5"
+  ],
+  "san": [
+   "Nxe4+",
+   "fxe4",
+   "Bxg5"
+  ],
+  "theme": "discovered",
+  "rating": 1142,
+  "title": "Discovered attack",
+  "source": {
+   "name": "Lichess",
+   "id": "Ny0ZK",
+   "url": "https://lichess.org/training/Ny0ZK"
+  }
+ },
+ {
+  "id": "lichess-Rz1vI",
+  "fen": "2r3k1/pB3p1p/6p1/2q5/8/1Pn3P1/P1R2P1P/2Q2K2 b - - 0 28",
+  "moves": [
+   "c5b5",
+   "f1g2",
+   "b5b7"
+  ],
+  "san": [
+   "Qb5+",
+   "Kg2",
+   "Qxb7+"
+  ],
+  "theme": "fork",
+  "rating": 1144,
+  "title": "Two targets at once",
+  "source": {
+   "name": "Lichess",
+   "id": "Rz1vI",
+   "url": "https://lichess.org/training/Rz1vI"
+  }
+ },
+ {
+  "id": "lichess-yAqi2",
+  "fen": "4R3/3q1kp1/1p3p1p/p1b5/4QP1N/1P1r3P/P5P1/5R1K b - - 5 34",
+  "moves": [
+   "d3h3",
+   "g2h3",
+   "d7h3"
+  ],
+  "san": [
+   "Rxh3+",
+   "gxh3",
+   "Qxh3#"
+  ],
+  "theme": "sacrifice",
+  "rating": 1145,
+  "title": "Bold sacrifice",
+  "source": {
+   "name": "Lichess",
+   "id": "yAqi2",
+   "url": "https://lichess.org/training/yAqi2"
+  }
+ },
+ {
+  "id": "lichess-j8Big",
+  "fen": "6k1/ppp1r3/4P1r1/3R4/1P1B4/P7/7K/R7 b - - 0 34",
+  "moves": [
+   "e7h7",
+   "d5h5",
+   "h7h5"
+  ],
+  "san": [
+   "Rh7+",
+   "Rh5",
+   "Rxh5#"
+  ],
+  "theme": "mateIn2",
+  "rating": 1150,
+  "title": "Mate in two",
+  "source": {
+   "name": "Lichess",
+   "id": "j8Big",
+   "url": "https://lichess.org/training/j8Big"
+  }
+ },
+ {
+  "id": "lichess-OpInN",
+  "fen": "3r2k1/pp4p1/2p4p/8/4qpQ1/2P1PR2/PP4PP/3R2K1 b - - 0 27",
+  "moves": [
+   "d8d1",
+   "f3f1",
+   "e4e3",
+   "g1h1",
+   "d1f1"
+  ],
+  "san": [
+   "Rxd1+",
+   "Rf1",
+   "Qxe3+",
+   "Kh1",
+   "Rxf1#"
+  ],
+  "theme": "deflection",
+  "rating": 1150,
+  "title": "Remove the defender",
+  "source": {
+   "name": "Lichess",
+   "id": "OpInN",
+   "url": "https://lichess.org/training/OpInN"
+  }
+ },
+ {
   "id": "p033",
   "fen": "8/5pp1/8/3k3p/8/6P1/r3NP1P/6K1 w - - 0 1",
   "moves": [
@@ -611,6 +935,360 @@
   "title": "Skewer the king and queen"
  },
  {
+  "id": "lichess-XNgCc",
+  "fen": "8/8/8/2p3p1/p1K1P2p/5PkP/1P6/8 w - - 4 43",
+  "moves": [
+   "e4e5",
+   "g3f3",
+   "e5e6"
+  ],
+  "san": [
+   "e5",
+   "Kxf3",
+   "e6"
+  ],
+  "theme": "quiet",
+  "rating": 1155,
+  "title": "No check, no capture",
+  "source": {
+   "name": "Lichess",
+   "id": "XNgCc",
+   "url": "https://lichess.org/training/XNgCc"
+  }
+ },
+ {
+  "id": "lichess-JrW6h",
+  "fen": "2r1kb1r/pp2nppp/2qQb3/8/8/8/PB1R3P/K2R4 w k - 4 20",
+  "moves": [
+   "d6d8",
+   "c8d8",
+   "d2d8"
+  ],
+  "san": [
+   "Qd8+",
+   "Rxd8",
+   "Rxd8#"
+  ],
+  "theme": "sacrifice",
+  "rating": 1161,
+  "title": "The winning sacrifice",
+  "source": {
+   "name": "Lichess",
+   "id": "JrW6h",
+   "url": "https://lichess.org/training/JrW6h"
+  }
+ },
+ {
+  "id": "lichess-VfHeX",
+  "fen": "r5k1/pp3ppp/3N4/8/1PPb2P1/P7/4rPP1/4RRK1 b - - 1 22",
+  "moves": [
+   "d4f2",
+   "f1f2",
+   "e2e1"
+  ],
+  "san": [
+   "Bxf2+",
+   "Rxf2",
+   "Rxe1+"
+  ],
+  "theme": "fork",
+  "rating": 1162,
+  "title": "Find the fork",
+  "source": {
+   "name": "Lichess",
+   "id": "VfHeX",
+   "url": "https://lichess.org/training/VfHeX"
+  }
+ },
+ {
+  "id": "lichess-oUfPj",
+  "fen": "1r4k1/1pn1q1pp/3pb3/1P6/2PpPpP1/QR1P1P1P/K3B3/7R b - - 0 33",
+  "moves": [
+   "b8a8",
+   "a3a8",
+   "c7a8"
+  ],
+  "san": [
+   "Ra8",
+   "Qxa8+",
+   "Nxa8"
+  ],
+  "theme": "pin",
+  "rating": 1169,
+  "title": "Use the pin",
+  "source": {
+   "name": "Lichess",
+   "id": "oUfPj",
+   "url": "https://lichess.org/training/oUfPj"
+  }
+ },
+ {
+  "id": "lichess-mZuSG",
+  "fen": "r4r2/1pp4k/p7/2Qp3p/4q2P/1PP2Np1/1P4n1/5R1K w - - 0 32",
+  "moves": [
+   "f3g5",
+   "h7g6",
+   "g5e4",
+   "f8f1",
+   "h1g2"
+  ],
+  "san": [
+   "Ng5+",
+   "Kg6",
+   "Nxe4",
+   "Rxf1+",
+   "Kxg2"
+  ],
+  "theme": "fork",
+  "rating": 1172,
+  "title": "Double attack",
+  "source": {
+   "name": "Lichess",
+   "id": "mZuSG",
+   "url": "https://lichess.org/training/mZuSG"
+  }
+ },
+ {
+  "id": "lichess-n8S4Q",
+  "fen": "1n4k1/p4p2/1pBq2pp/1Pb1Q3/2P5/P6P/1B3PP1/6K1 b - - 0 27",
+  "moves": [
+   "d6d1",
+   "g1h2",
+   "c5d6",
+   "c6d5",
+   "d6e5"
+  ],
+  "san": [
+   "Qd1+",
+   "Kh2",
+   "Bd6",
+   "Bd5",
+   "Bxe5+"
+  ],
+  "theme": "pin",
+  "rating": 1176,
+  "title": "Use the pin",
+  "source": {
+   "name": "Lichess",
+   "id": "n8S4Q",
+   "url": "https://lichess.org/training/n8S4Q"
+  }
+ },
+ {
+  "id": "lichess-HXVu9",
+  "fen": "r1b4k/4bp1p/pq1p1p2/1p1P2P1/7N/1N6/PPQ1BnPP/2R2RK1 b - - 2 22",
+  "moves": [
+   "f2h3",
+   "g1h1",
+   "b6g1",
+   "f1g1",
+   "h3f2"
+  ],
+  "san": [
+   "Nh3+",
+   "Kh1",
+   "Qg1+",
+   "Rxg1",
+   "Nf2#"
+  ],
+  "theme": "sacrifice",
+  "rating": 1180,
+  "title": "Sacrifice to win",
+  "source": {
+   "name": "Lichess",
+   "id": "HXVu9",
+   "url": "https://lichess.org/training/HXVu9"
+  }
+ },
+ {
+  "id": "lichess-nTmEs",
+  "fen": "2r3k1/5pp1/1p2p2p/4Pq1P/1P1R4/1b3PQ1/r5P1/3R1BK1 w - - 1 42",
+  "moves": [
+   "d4d8",
+   "c8d8",
+   "d1d8",
+   "g8h7",
+   "f1d3",
+   "f5d3",
+   "d8d3"
+  ],
+  "san": [
+   "Rd8+",
+   "Rxd8",
+   "Rxd8+",
+   "Kh7",
+   "Bd3",
+   "Qxd3",
+   "Rxd3"
+  ],
+  "theme": "pin",
+  "rating": 1180,
+  "title": "Pinned and helpless",
+  "source": {
+   "name": "Lichess",
+   "id": "nTmEs",
+   "url": "https://lichess.org/training/nTmEs"
+  }
+ },
+ {
+  "id": "lichess-lyjuW",
+  "fen": "8/8/8/p6p/1kP3pP/r7/6K1/R7 w - - 3 64",
+  "moves": [
+   "a1a3",
+   "b4a3",
+   "c4c5",
+   "a5a4",
+   "c5c6",
+   "a3b2",
+   "c6c7",
+   "a4a3",
+   "c7c8q"
+  ],
+  "san": [
+   "Rxa3",
+   "Kxa3",
+   "c5",
+   "a4",
+   "c6",
+   "Kb2",
+   "c7",
+   "a3",
+   "c8=Q"
+  ],
+  "theme": "quiet",
+  "rating": 1181,
+  "title": "Quiet killer",
+  "source": {
+   "name": "Lichess",
+   "id": "lyjuW",
+   "url": "https://lichess.org/training/lyjuW"
+  }
+ },
+ {
+  "id": "lichess-9mjhd",
+  "fen": "8/2p2p2/4k3/1P5R/P5pP/2n3P1/r7/5RK1 b - - 0 41",
+  "moves": [
+   "c3e2",
+   "g1f2",
+   "e2f4",
+   "f2e3",
+   "f4h5"
+  ],
+  "san": [
+   "Ne2+",
+   "Kf2",
+   "Nf4+",
+   "Ke3",
+   "Nxh5"
+  ],
+  "theme": "discovered",
+  "rating": 1183,
+  "title": "Discovered attack",
+  "source": {
+   "name": "Lichess",
+   "id": "9mjhd",
+   "url": "https://lichess.org/training/9mjhd"
+  }
+ },
+ {
+  "id": "lichess-9cKFL",
+  "fen": "8/8/7p/8/K5k1/1P6/8/8 b - - 2 61",
+  "moves": [
+   "h6h5",
+   "b3b4",
+   "h5h4",
+   "b4b5",
+   "h4h3",
+   "b5b6",
+   "h3h2",
+   "b6b7",
+   "h2h1q",
+   "b7b8q",
+   "h1a1",
+   "a4b3",
+   "a1b1",
+   "b3c3",
+   "b1b8"
+  ],
+  "san": [
+   "h5",
+   "b4",
+   "h4",
+   "b5",
+   "h3",
+   "b6",
+   "h2",
+   "b7",
+   "h1=Q",
+   "b8=Q",
+   "Qa1+",
+   "Kb3",
+   "Qb1+",
+   "Kc3",
+   "Qxb8"
+  ],
+  "theme": "quiet",
+  "rating": 1191,
+  "title": "Quiet killer",
+  "source": {
+   "name": "Lichess",
+   "id": "9cKFL",
+   "url": "https://lichess.org/training/9cKFL"
+  }
+ },
+ {
+  "id": "lichess-AG09u",
+  "fen": "2r2r2/1pq2p1k/p2bpPp1/3p4/8/1P1Q4/P1P3PP/BR5K w - - 0 27",
+  "moves": [
+   "d3h3",
+   "h7g8",
+   "h3h6",
+   "f8e8",
+   "h6g7"
+  ],
+  "san": [
+   "Qh3+",
+   "Kg8",
+   "Qh6",
+   "Rfe8",
+   "Qg7#"
+  ],
+  "theme": "mateIn3",
+  "rating": 1192,
+  "title": "Three-move hunt",
+  "source": {
+   "name": "Lichess",
+   "id": "AG09u",
+   "url": "https://lichess.org/training/AG09u"
+  }
+ },
+ {
+  "id": "lichess-o8IMc",
+  "fen": "3rk2r/5p2/p1p2p2/5P2/6P1/2b2p2/P1P2K2/1R1R4 w k - 1 22",
+  "moves": [
+   "d1d8",
+   "e8d8",
+   "b1b8",
+   "d8e7",
+   "b8h8"
+  ],
+  "san": [
+   "Rxd8+",
+   "Kxd8",
+   "Rb8+",
+   "Ke7",
+   "Rxh8"
+  ],
+  "theme": "attraction",
+  "rating": 1197,
+  "title": "Attraction",
+  "source": {
+   "name": "Lichess",
+   "id": "o8IMc",
+   "url": "https://lichess.org/training/o8IMc"
+  }
+ },
+ {
   "id": "p022",
   "fen": "3r2k1/5ppp/8/q7/8/8/4QPPP/4R1K1 w - - 0 1",
   "moves": [
@@ -641,6 +1319,298 @@
   "title": "Attack the pinned piece"
  },
  {
+  "id": "lichess-BOdAv",
+  "fen": "2kr4/p3n2r/2pq4/2NpRb2/3P2p1/8/PPP1QP2/4R1K1 w - - 6 26",
+  "moves": [
+   "e2a6",
+   "c8b8",
+   "a6b7"
+  ],
+  "san": [
+   "Qa6+",
+   "Kb8",
+   "Qb7#"
+  ],
+  "theme": "mateIn2",
+  "rating": 1203,
+  "title": "Two-move finish",
+  "source": {
+   "name": "Lichess",
+   "id": "BOdAv",
+   "url": "https://lichess.org/training/BOdAv"
+  }
+ },
+ {
+  "id": "lichess-iIL3q",
+  "fen": "4r3/5kp1/p1b1r1q1/1p2Pp2/2p2P2/2P3QP/PPB4K/3RR3 b - - 4 34",
+  "moves": [
+   "g6g3",
+   "h2g3",
+   "e6g6",
+   "g3f2",
+   "g6g2",
+   "f2f1",
+   "g2c2"
+  ],
+  "san": [
+   "Qxg3+",
+   "Kxg3",
+   "Rg6+",
+   "Kf2",
+   "Rg2+",
+   "Kf1",
+   "Rxc2"
+  ],
+  "theme": "skewer",
+  "rating": 1209,
+  "title": "Skewer along the line",
+  "source": {
+   "name": "Lichess",
+   "id": "iIL3q",
+   "url": "https://lichess.org/training/iIL3q"
+  }
+ },
+ {
+  "id": "lichess-ZNjC7",
+  "fen": "8/p1R5/3Bpkp1/5b1p/7r/P7/KP6/8 w - - 1 35",
+  "moves": [
+   "d6e7",
+   "f6e5",
+   "e7h4"
+  ],
+  "san": [
+   "Be7+",
+   "Ke5",
+   "Bxh4"
+  ],
+  "theme": "skewer",
+  "rating": 1209,
+  "title": "Find the skewer",
+  "source": {
+   "name": "Lichess",
+   "id": "ZNjC7",
+   "url": "https://lichess.org/training/ZNjC7"
+  }
+ },
+ {
+  "id": "lichess-jFAv7",
+  "fen": "4r2k/2p3pp/2Qb4/8/6n1/4r1P1/PPP2P1q/R3RK2 w - - 0 26",
+  "moves": [
+   "c6e8",
+   "e3e8",
+   "e1e8",
+   "d6f8",
+   "e8f8"
+  ],
+  "san": [
+   "Qxe8+",
+   "Rxe8",
+   "Rxe8+",
+   "Bf8",
+   "Rxf8#"
+  ],
+  "theme": "mateIn3",
+  "rating": 1213,
+  "title": "Mate in three",
+  "source": {
+   "name": "Lichess",
+   "id": "jFAv7",
+   "url": "https://lichess.org/training/jFAv7"
+  }
+ },
+ {
+  "id": "lichess-mHv5x",
+  "fen": "2kr4/1pp2p2/3p1qp1/p3p1Nr/4P2P/3P2Q1/PP2nPK1/1R5R w - - 3 21",
+  "moves": [
+   "g3g4",
+   "c8b8",
+   "g4e2"
+  ],
+  "san": [
+   "Qg4+",
+   "Kb8",
+   "Qxe2"
+  ],
+  "theme": "fork",
+  "rating": 1223,
+  "title": "Double attack",
+  "source": {
+   "name": "Lichess",
+   "id": "mHv5x",
+   "url": "https://lichess.org/training/mHv5x"
+  }
+ },
+ {
+  "id": "lichess-J2Ypg",
+  "fen": "1k1r4/1pp5/8/1p6/3n1P1N/P5P1/1PP3P1/2KR4 b - - 1 30",
+  "moves": [
+   "d4e2",
+   "c1b1",
+   "d8d1"
+  ],
+  "san": [
+   "Ne2+",
+   "Kb1",
+   "Rxd1+"
+  ],
+  "theme": "discovered",
+  "rating": 1226,
+  "title": "Move one, attack with two",
+  "source": {
+   "name": "Lichess",
+   "id": "J2Ypg",
+   "url": "https://lichess.org/training/J2Ypg"
+  }
+ },
+ {
+  "id": "lichess-btoUv",
+  "fen": "r5k1/5pb1/5n1p/p2q2pN/3p4/B1PQrP2/2B3PP/R4K2 w - - 2 28",
+  "moves": [
+   "h5f6",
+   "g7f6",
+   "d3h7"
+  ],
+  "san": [
+   "Nxf6+",
+   "Bxf6",
+   "Qh7#"
+  ],
+  "theme": "mateIn2",
+  "rating": 1229,
+  "title": "Mate in two",
+  "source": {
+   "name": "Lichess",
+   "id": "btoUv",
+   "url": "https://lichess.org/training/btoUv"
+  }
+ },
+ {
+  "id": "lichess-TpBKC",
+  "fen": "3r1rk1/pbq3pp/1pn2b2/3pn3/8/PP1BPNN1/1B4PP/2RQ1RK1 b - - 3 19",
+  "moves": [
+   "e5f3",
+   "f1f3",
+   "f6b2",
+   "d3h7",
+   "g8h7"
+  ],
+  "san": [
+   "Nxf3+",
+   "Rxf3",
+   "Bxb2",
+   "Bxh7+",
+   "Kxh7"
+  ],
+  "theme": "discovered",
+  "rating": 1229,
+  "title": "Discovered attack",
+  "source": {
+   "name": "Lichess",
+   "id": "TpBKC",
+   "url": "https://lichess.org/training/TpBKC"
+  }
+ },
+ {
+  "id": "lichess-KQgZD",
+  "fen": "8/2R5/2Pr1pk1/1p1b3p/1P2p3/4P2P/1K3PP1/8 w - - 3 34",
+  "moves": [
+   "c7d7",
+   "d6c6",
+   "d7d5"
+  ],
+  "san": [
+   "Rd7",
+   "Rxc6",
+   "Rxd5"
+  ],
+  "theme": "skewer",
+  "rating": 1231,
+  "title": "Attack through the king",
+  "source": {
+   "name": "Lichess",
+   "id": "KQgZD",
+   "url": "https://lichess.org/training/KQgZD"
+  }
+ },
+ {
+  "id": "lichess-23Agj",
+  "fen": "8/3N4/8/pk6/6KR/7P/2r5/8 b - - 1 52",
+  "moves": [
+   "c2c4",
+   "g4g3",
+   "c4h4",
+   "g3h4",
+   "a5a4",
+   "h4g5",
+   "a4a3"
+  ],
+  "san": [
+   "Rc4+",
+   "Kg3",
+   "Rxh4",
+   "Kxh4",
+   "a4",
+   "Kg5",
+   "a3"
+  ],
+  "theme": "quiet",
+  "rating": 1238,
+  "title": "Quiet killer",
+  "source": {
+   "name": "Lichess",
+   "id": "23Agj",
+   "url": "https://lichess.org/training/23Agj"
+  }
+ },
+ {
+  "id": "lichess-FnVKN",
+  "fen": "2kr3r/pppq2p1/1bnp4/3Np3/2B1P1P1/1Q5P/PP4K1/3RR3 w - - 2 22",
+  "moves": [
+   "d5b6",
+   "a7b6",
+   "c4e6"
+  ],
+  "san": [
+   "Nxb6+",
+   "axb6",
+   "Be6"
+  ],
+  "theme": "pin",
+  "rating": 1242,
+  "title": "Pin to win",
+  "source": {
+   "name": "Lichess",
+   "id": "FnVKN",
+   "url": "https://lichess.org/training/FnVKN"
+  }
+ },
+ {
+  "id": "lichess-deP6X",
+  "fen": "3rk2r/ppQnppqp/2p2np1/8/8/1PN5/1PP2PPP/4RRK1 w k - 3 18",
+  "moves": [
+   "e1e7",
+   "e8e7",
+   "f1e1",
+   "f6e4",
+   "e1e4"
+  ],
+  "san": [
+   "Rxe7+",
+   "Kxe7",
+   "Re1+",
+   "Ne4",
+   "Rxe4+"
+  ],
+  "theme": "attraction",
+  "rating": 1249,
+  "title": "Bring the target closer",
+  "source": {
+   "name": "Lichess",
+   "id": "deP6X",
+   "url": "https://lichess.org/training/deP6X"
+  }
+ },
+ {
   "id": "p025",
   "fen": "4r1k1/4qppp/8/8/Q7/8/5PPP/3R2K1 b - - 0 1",
   "moves": [
@@ -656,6 +1626,360 @@
   "theme": "mateIn2",
   "rating": 1250,
   "title": "Back rank, Black to play"
+ },
+ {
+  "id": "lichess-w8EiF",
+  "fen": "r3kb1r/2pnpppp/ppq2n2/3N4/3P4/4PQ2/PPP2PPP/R1B1K2R w KQkq - 0 11",
+  "moves": [
+   "d5f6",
+   "g7f6",
+   "f3c6"
+  ],
+  "san": [
+   "Nxf6+",
+   "gxf6",
+   "Qxc6"
+  ],
+  "theme": "discovered",
+  "rating": 1252,
+  "title": "Unleash the hidden piece",
+  "source": {
+   "name": "Lichess",
+   "id": "w8EiF",
+   "url": "https://lichess.org/training/w8EiF"
+  }
+ },
+ {
+  "id": "lichess-8uJRm",
+  "fen": "4q2r/Q4pk1/5Rp1/3pPpP1/P2P2r1/1P6/7P/2R4K b - - 5 40",
+  "moves": [
+   "h8h2",
+   "h1h2",
+   "e8h8"
+  ],
+  "san": [
+   "Rxh2+",
+   "Kxh2",
+   "Qh8#"
+  ],
+  "theme": "attraction",
+  "rating": 1253,
+  "title": "Attraction",
+  "source": {
+   "name": "Lichess",
+   "id": "8uJRm",
+   "url": "https://lichess.org/training/8uJRm"
+  }
+ },
+ {
+  "id": "lichess-b9qUS",
+  "fen": "3Q4/7p/p3k1p1/1p3p2/4bP2/1qp5/1P6/4K3 w - - 5 43",
+  "moves": [
+   "d8g8",
+   "e6e7",
+   "g8b3"
+  ],
+  "san": [
+   "Qg8+",
+   "Ke7",
+   "Qxb3"
+  ],
+  "theme": "skewer",
+  "rating": 1253,
+  "title": "Find the skewer",
+  "source": {
+   "name": "Lichess",
+   "id": "b9qUS",
+   "url": "https://lichess.org/training/b9qUS"
+  }
+ },
+ {
+  "id": "lichess-B6m6U",
+  "fen": "4r1k1/R4pp1/5n1p/2p5/2Q5/8/PPP2PP1/R1BqrNK1 b - - 0 22",
+  "moves": [
+   "e1f1",
+   "c4f1",
+   "e8e1",
+   "f1e1",
+   "d1e1"
+  ],
+  "san": [
+   "Rxf1+",
+   "Qxf1",
+   "Re1",
+   "Qxe1",
+   "Qxe1+"
+  ],
+  "theme": "sacrifice",
+  "rating": 1258,
+  "title": "Bold sacrifice",
+  "source": {
+   "name": "Lichess",
+   "id": "B6m6U",
+   "url": "https://lichess.org/training/B6m6U"
+  }
+ },
+ {
+  "id": "lichess-9BEnn",
+  "fen": "4b3/1r3kp1/p2BRP2/4K2p/7P/1P6/1P6/8 b - - 0 45",
+  "moves": [
+   "b7b5",
+   "e5d4",
+   "f7e6"
+  ],
+  "san": [
+   "Rb5+",
+   "Kd4",
+   "Kxe6"
+  ],
+  "theme": "deflection",
+  "rating": 1259,
+  "title": "Remove the defender",
+  "source": {
+   "name": "Lichess",
+   "id": "9BEnn",
+   "url": "https://lichess.org/training/9BEnn"
+  }
+ },
+ {
+  "id": "lichess-1BHup",
+  "fen": "2kr1bnr/Qpp2Npp/2q2p2/4p3/2p5/2N2PPb/PP1PP2P/R1B2RK1 b - - 0 12",
+  "moves": [
+   "f8c5",
+   "a7c5",
+   "c6c5"
+  ],
+  "san": [
+   "Bc5+",
+   "Qxc5",
+   "Qxc5+"
+  ],
+  "theme": "fork",
+  "rating": 1266,
+  "title": "Double attack",
+  "source": {
+   "name": "Lichess",
+   "id": "1BHup",
+   "url": "https://lichess.org/training/1BHup"
+  }
+ },
+ {
+  "id": "lichess-NrErE",
+  "fen": "4Q3/4N2k/4q2p/p3p1p1/4bp2/BP5P/P4PP1/R6K b - - 3 35",
+  "moves": [
+   "e6h3",
+   "h1g1",
+   "h3g2"
+  ],
+  "san": [
+   "Qxh3+",
+   "Kg1",
+   "Qxg2#"
+  ],
+  "theme": "pin",
+  "rating": 1268,
+  "title": "Exploit the pin",
+  "source": {
+   "name": "Lichess",
+   "id": "NrErE",
+   "url": "https://lichess.org/training/NrErE"
+  }
+ },
+ {
+  "id": "lichess-lVDlW",
+  "fen": "2kr1bnr/ppp1pppp/4b3/8/3P4/2N1B3/nPP2PPP/2KR1BNR w - - 0 9",
+  "moves": [
+   "c3a2",
+   "e6a2",
+   "b2b3",
+   "a2b3",
+   "c2b3"
+  ],
+  "san": [
+   "Nxa2",
+   "Bxa2",
+   "b3",
+   "Bxb3",
+   "cxb3"
+  ],
+  "theme": "quiet",
+  "rating": 1270,
+  "title": "Quiet killer",
+  "source": {
+   "name": "Lichess",
+   "id": "lVDlW",
+   "url": "https://lichess.org/training/lVDlW"
+  }
+ },
+ {
+  "id": "lichess-RisfM",
+  "fen": "3Q4/p3rp2/4k3/2p5/3q4/8/P4PP1/2R3K1 w - - 6 40",
+  "moves": [
+   "c1e1",
+   "e6f5",
+   "d8e7"
+  ],
+  "san": [
+   "Re1+",
+   "Kf5",
+   "Qxe7"
+  ],
+  "theme": "deflection",
+  "rating": 1271,
+  "title": "Pull the defender off",
+  "source": {
+   "name": "Lichess",
+   "id": "RisfM",
+   "url": "https://lichess.org/training/RisfM"
+  }
+ },
+ {
+  "id": "lichess-BDa0z",
+  "fen": "6k1/Q4p1p/1p2p1p1/4P2P/2P2PK1/6P1/1q6/q7 w - - 0 33",
+  "moves": [
+   "a7b8",
+   "g8g7",
+   "h5h6",
+   "g7h6",
+   "b8f8"
+  ],
+  "san": [
+   "Qb8+",
+   "Kg7",
+   "h6+",
+   "Kxh6",
+   "Qf8#"
+  ],
+  "theme": "mateIn3",
+  "rating": 1275,
+  "title": "Checkmate in three moves",
+  "source": {
+   "name": "Lichess",
+   "id": "BDa0z",
+   "url": "https://lichess.org/training/BDa0z"
+  }
+ },
+ {
+  "id": "lichess-y0GbY",
+  "fen": "5rk1/p1p1r2p/1p1pP1p1/1q1P4/8/1PQ5/P5PP/5RK1 w - - 0 30",
+  "moves": [
+   "f1f8",
+   "g8f8",
+   "c3h8"
+  ],
+  "san": [
+   "Rxf8+",
+   "Kxf8",
+   "Qh8#"
+  ],
+  "theme": "mateIn2",
+  "rating": 1279,
+  "title": "Checkmate in two moves",
+  "source": {
+   "name": "Lichess",
+   "id": "y0GbY",
+   "url": "https://lichess.org/training/y0GbY"
+  }
+ },
+ {
+  "id": "lichess-wep3i",
+  "fen": "r2q1rk1/3nb1p1/p1p4p/3N4/3Q1R2/1P6/PBP3PP/R5K1 b - - 0 18",
+  "moves": [
+   "e7c5",
+   "d4c5",
+   "d7c5"
+  ],
+  "san": [
+   "Bc5",
+   "Qxc5",
+   "Nxc5"
+  ],
+  "theme": "pin",
+  "rating": 1280,
+  "title": "Use the pin",
+  "source": {
+   "name": "Lichess",
+   "id": "wep3i",
+   "url": "https://lichess.org/training/wep3i"
+  }
+ },
+ {
+  "id": "lichess-GmDKS",
+  "fen": "8/4kpQ1/p3p2p/2b1P3/2P1BPK1/6P1/3q3P/8 b - - 2 41",
+  "moves": [
+   "d2e2",
+   "e4f3",
+   "h6h5",
+   "g4h5",
+   "e2f3"
+  ],
+  "san": [
+   "Qe2+",
+   "Bf3",
+   "h5+",
+   "Kxh5",
+   "Qxf3+"
+  ],
+  "theme": "fork",
+  "rating": 1283,
+  "title": "Two targets at once",
+  "source": {
+   "name": "Lichess",
+   "id": "GmDKS",
+   "url": "https://lichess.org/training/GmDKS"
+  }
+ },
+ {
+  "id": "lichess-3ITMB",
+  "fen": "8/p6k/1p2p1pP/2p3P1/8/4PR2/P4rPK/8 b - - 2 39",
+  "moves": [
+   "f2f3",
+   "g2f3",
+   "c5c4",
+   "h2g3",
+   "c4c3"
+  ],
+  "san": [
+   "Rxf3",
+   "gxf3",
+   "c4",
+   "Kg3",
+   "c3"
+  ],
+  "theme": "quiet",
+  "rating": 1290,
+  "title": "Quiet killer",
+  "source": {
+   "name": "Lichess",
+   "id": "3ITMB",
+   "url": "https://lichess.org/training/3ITMB"
+  }
+ },
+ {
+  "id": "lichess-kAPVs",
+  "fen": "2bq2kr/3n1p1p/3pp1p1/6N1/3QP3/3P4/PPr2PPP/R4RK1 w - - 2 24",
+  "moves": [
+   "d4h8",
+   "g8h8",
+   "g5f7",
+   "h8g8",
+   "f7d8"
+  ],
+  "san": [
+   "Qxh8+",
+   "Kxh8",
+   "Nxf7+",
+   "Kg8",
+   "Nxd8"
+  ],
+  "theme": "sacrifice",
+  "rating": 1290,
+  "title": "The winning sacrifice",
+  "source": {
+   "name": "Lichess",
+   "id": "kAPVs",
+   "url": "https://lichess.org/training/kAPVs"
+  }
  },
  {
   "id": "p027",
@@ -692,6 +2016,256 @@
   "title": "Double check wins the queen"
  },
  {
+  "id": "lichess-e284W",
+  "fen": "2rr2k1/1p3ppp/p2Q4/3P4/8/1B2R2P/1qb2PP1/4R1K1 w - - 0 26",
+  "moves": [
+   "d6d8",
+   "c8d8",
+   "e3e8",
+   "d8e8",
+   "e1e8"
+  ],
+  "san": [
+   "Qxd8+",
+   "Rxd8",
+   "Re8+",
+   "Rxe8",
+   "Rxe8#"
+  ],
+  "theme": "mateIn3",
+  "rating": 1303,
+  "title": "Mate in three",
+  "source": {
+   "name": "Lichess",
+   "id": "e284W",
+   "url": "https://lichess.org/training/e284W"
+  }
+ },
+ {
+  "id": "lichess-x7jOE",
+  "fen": "r2k4/p1p1bPQp/8/2q5/2p1P3/8/PP1P1nPP/R1B2RK1 b - - 4 21",
+  "moves": [
+   "f2h3",
+   "g1h1",
+   "c5g1",
+   "f1g1",
+   "h3f2"
+  ],
+  "san": [
+   "Nh3+",
+   "Kh1",
+   "Qg1+",
+   "Rxg1",
+   "Nf2#"
+  ],
+  "theme": "sacrifice",
+  "rating": 1310,
+  "title": "Give material, get more",
+  "source": {
+   "name": "Lichess",
+   "id": "x7jOE",
+   "url": "https://lichess.org/training/x7jOE"
+  }
+ },
+ {
+  "id": "lichess-mqPYX",
+  "fen": "8/8/p7/6p1/1p2k3/rP3R1P/2K3P1/8 b - - 7 48",
+  "moves": [
+   "a3a2",
+   "c2c1",
+   "a2g2"
+  ],
+  "san": [
+   "Ra2+",
+   "Kc1",
+   "Rxg2"
+  ],
+  "theme": "skewer",
+  "rating": 1312,
+  "title": "Attack through the king",
+  "source": {
+   "name": "Lichess",
+   "id": "mqPYX",
+   "url": "https://lichess.org/training/mqPYX"
+  }
+ },
+ {
+  "id": "lichess-8G6qN",
+  "fen": "3r2k1/p4ppp/4p3/2n5/2N5/2qP1Q2/2P2PPP/r1R1R1K1 b - - 9 22",
+  "moves": [
+   "c3e1",
+   "c1e1",
+   "a1e1"
+  ],
+  "san": [
+   "Qxe1+",
+   "Rxe1",
+   "Rxe1#"
+  ],
+  "theme": "mateIn2",
+  "rating": 1314,
+  "title": "Two-move finish",
+  "source": {
+   "name": "Lichess",
+   "id": "8G6qN",
+   "url": "https://lichess.org/training/8G6qN"
+  }
+ },
+ {
+  "id": "lichess-pBwHv",
+  "fen": "r3r1k1/1p3pp1/p4q1p/5Q2/2PP1n2/1P4N1/5PPP/R2R2K1 b - - 2 28",
+  "moves": [
+   "f4e2",
+   "g3e2",
+   "f6f5"
+  ],
+  "san": [
+   "Ne2+",
+   "Nxe2",
+   "Qxf5"
+  ],
+  "theme": "deflection",
+  "rating": 1318,
+  "title": "Lure the guard away",
+  "source": {
+   "name": "Lichess",
+   "id": "pBwHv",
+   "url": "https://lichess.org/training/pBwHv"
+  }
+ },
+ {
+  "id": "lichess-rYXnu",
+  "fen": "6k1/4rp2/3b2p1/1p5p/p1pPPq2/P4B2/1P1BRQPr/R5K1 b - - 2 34",
+  "moves": [
+   "h2h1",
+   "g1h1",
+   "f4h2"
+  ],
+  "san": [
+   "Rh1+",
+   "Kxh1",
+   "Qh2#"
+  ],
+  "theme": "attraction",
+  "rating": 1320,
+  "title": "Attraction",
+  "source": {
+   "name": "Lichess",
+   "id": "rYXnu",
+   "url": "https://lichess.org/training/rYXnu"
+  }
+ },
+ {
+  "id": "lichess-fdoqt",
+  "fen": "r2k3r/pp4N1/2p2n2/2bPp2p/2B4P/P2P4/1PP2P2/R4RK1 b - - 0 22",
+  "moves": [
+   "h8g8",
+   "g1h1",
+   "g8g7"
+  ],
+  "san": [
+   "Rg8",
+   "Kh1",
+   "Rxg7"
+  ],
+  "theme": "pin",
+  "rating": 1323,
+  "title": "Exploit the pin",
+  "source": {
+   "name": "Lichess",
+   "id": "fdoqt",
+   "url": "https://lichess.org/training/fdoqt"
+  }
+ },
+ {
+  "id": "lichess-dPBj0",
+  "fen": "r1b1k2r/2p2ppp/p1N5/1pbB4/4n3/8/PPP2qPP/RNBQR2K b kq - 0 12",
+  "moves": [
+   "f2g1",
+   "e1g1",
+   "e4f2"
+  ],
+  "san": [
+   "Qg1+",
+   "Rxg1",
+   "Nf2#"
+  ],
+  "theme": "sacrifice",
+  "rating": 1324,
+  "title": "Sacrifice to win",
+  "source": {
+   "name": "Lichess",
+   "id": "dPBj0",
+   "url": "https://lichess.org/training/dPBj0"
+  }
+ },
+ {
+  "id": "lichess-aFfxc",
+  "fen": "1rbqk1nr/pp3N2/2npp1p1/2p5/2BbP3/8/PPPP2PP/RNBQ1R1K b k - 2 10",
+  "moves": [
+   "h8h2",
+   "h1h2",
+   "d8h4"
+  ],
+  "san": [
+   "Rxh2+",
+   "Kxh2",
+   "Qh4#"
+  ],
+  "theme": "mateIn2",
+  "rating": 1332,
+  "title": "Two-move finish",
+  "source": {
+   "name": "Lichess",
+   "id": "aFfxc",
+   "url": "https://lichess.org/training/aFfxc"
+  }
+ },
+ {
+  "id": "lichess-oEwka",
+  "fen": "2r5/6k1/4pp2/2Pp2pp/3Pn3/1q2NQ1P/5PP1/2R3K1 w - - 0 36",
+  "moves": [
+   "e3f5",
+   "e6f5",
+   "f3b3"
+  ],
+  "san": [
+   "Nf5+",
+   "exf5",
+   "Qxb3"
+  ],
+  "theme": "discovered",
+  "rating": 1339,
+  "title": "Unleash the hidden piece",
+  "source": {
+   "name": "Lichess",
+   "id": "oEwka",
+   "url": "https://lichess.org/training/oEwka"
+  }
+ },
+ {
+  "id": "lichess-P7NNn",
+  "fen": "8/7B/8/6p1/2Kp4/4k3/8/8 b - - 0 61",
+  "moves": [
+   "g5g4",
+   "h7d3",
+   "g4g3"
+  ],
+  "san": [
+   "g4",
+   "Bd3",
+   "g3"
+  ],
+  "theme": "quiet",
+  "rating": 1341,
+  "title": "No check, no capture",
+  "source": {
+   "name": "Lichess",
+   "id": "P7NNn",
+   "url": "https://lichess.org/training/P7NNn"
+  }
+ },
+ {
   "id": "p053",
   "fen": "5k1r/pp3p1p/8/8/3N4/8/PB3PPP/6K1 w - - 0 1",
   "moves": [
@@ -707,6 +2281,442 @@
   "theme": "discovered",
   "rating": 1350,
   "title": "Unleash the bishop"
+ },
+ {
+  "id": "lichess-KZqdt",
+  "fen": "6R1/5R2/1p3p2/1K3k2/PP2p3/8/5q2/8 w - - 0 44",
+  "moves": [
+   "f7f6",
+   "f5f6",
+   "g8f8",
+   "f6e5",
+   "f8f2"
+  ],
+  "san": [
+   "Rxf6+",
+   "Kxf6",
+   "Rf8+",
+   "Ke5",
+   "Rxf2"
+  ],
+  "theme": "skewer",
+  "rating": 1358,
+  "title": "Find the skewer",
+  "source": {
+   "name": "Lichess",
+   "id": "KZqdt",
+   "url": "https://lichess.org/training/KZqdt"
+  }
+ },
+ {
+  "id": "lichess-qL9pN",
+  "fen": "3Q4/kpq1r3/p1p2b2/8/5PP1/P1P1PB1K/1P1R1P2/8 b - - 0 38",
+  "moves": [
+   "e7h7",
+   "h3g2",
+   "f6d8"
+  ],
+  "san": [
+   "Rh7+",
+   "Kg2",
+   "Bxd8"
+  ],
+  "theme": "discovered",
+  "rating": 1358,
+  "title": "Move one, attack with two",
+  "source": {
+   "name": "Lichess",
+   "id": "qL9pN",
+   "url": "https://lichess.org/training/qL9pN"
+  }
+ },
+ {
+  "id": "lichess-v4Gvv",
+  "fen": "6k1/6p1/8/3rp3/6Q1/P1Pq1p2/1P3PPP/5RK1 b - - 0 33",
+  "moves": [
+   "d3f1",
+   "g1f1",
+   "d5d1"
+  ],
+  "san": [
+   "Qxf1+",
+   "Kxf1",
+   "Rd1#"
+  ],
+  "theme": "mateIn2",
+  "rating": 1360,
+  "title": "Checkmate in two moves",
+  "source": {
+   "name": "Lichess",
+   "id": "v4Gvv",
+   "url": "https://lichess.org/training/v4Gvv"
+  }
+ },
+ {
+  "id": "lichess-x1Vz3",
+  "fen": "r2q1r1k/5pRn/3pb3/1pp1pN1P/p1P1P3/1P1P1B1P/P5Q1/1K3N2 w - - 3 26",
+  "moves": [
+   "g7h7",
+   "h8h7",
+   "g2g7"
+  ],
+  "san": [
+   "Rxh7+",
+   "Kxh7",
+   "Qg7#"
+  ],
+  "theme": "sacrifice",
+  "rating": 1364,
+  "title": "Sacrifice to win",
+  "source": {
+   "name": "Lichess",
+   "id": "x1Vz3",
+   "url": "https://lichess.org/training/x1Vz3"
+  }
+ },
+ {
+  "id": "lichess-ArH2i",
+  "fen": "8/8/4K3/8/3BkP2/4P3/8/3r4 w - - 1 60",
+  "moves": [
+   "f4f5",
+   "d1c1",
+   "f5f6",
+   "c1c6",
+   "e6e7"
+  ],
+  "san": [
+   "f5",
+   "Rc1",
+   "f6",
+   "Rc6+",
+   "Ke7"
+  ],
+  "theme": "quiet",
+  "rating": 1369,
+  "title": "The quiet move",
+  "source": {
+   "name": "Lichess",
+   "id": "ArH2i",
+   "url": "https://lichess.org/training/ArH2i"
+  }
+ },
+ {
+  "id": "lichess-GgGUi",
+  "fen": "5r2/p3N1pk/7p/8/1q6/1P2R1P1/P2Q3P/4K3 b - - 15 41",
+  "moves": [
+   "f8f1",
+   "e1e2",
+   "f1f2",
+   "e2f2",
+   "b4d2"
+  ],
+  "san": [
+   "Rf1+",
+   "Ke2",
+   "Rf2+",
+   "Kxf2",
+   "Qxd2+"
+  ],
+  "theme": "attraction",
+  "rating": 1372,
+  "title": "Drag it onto the square",
+  "source": {
+   "name": "Lichess",
+   "id": "GgGUi",
+   "url": "https://lichess.org/training/GgGUi"
+  }
+ },
+ {
+  "id": "lichess-j3SOR",
+  "fen": "r5k1/p4ppp/2Qb4/8/3qpP2/P7/2P2KPP/R1B5 w - - 0 25",
+  "moves": [
+   "c1e3",
+   "d4a1",
+   "c6a8",
+   "d6f8",
+   "e3c5"
+  ],
+  "san": [
+   "Be3",
+   "Qxa1",
+   "Qxa8+",
+   "Bf8",
+   "Bc5"
+  ],
+  "theme": "pin",
+  "rating": 1375,
+  "title": "Pinned and helpless",
+  "source": {
+   "name": "Lichess",
+   "id": "j3SOR",
+   "url": "https://lichess.org/training/j3SOR"
+  }
+ },
+ {
+  "id": "lichess-60oh5",
+  "fen": "2q4r/Qp1kb1p1/3p2p1/1N1Pp3/4P1n1/8/PP3PP1/2R2RK1 b - - 4 22",
+  "moves": [
+   "h8h1",
+   "g1h1",
+   "c8h8",
+   "h1g1",
+   "h8h2"
+  ],
+  "san": [
+   "Rh1+",
+   "Kxh1",
+   "Qh8+",
+   "Kg1",
+   "Qh2#"
+  ],
+  "theme": "mateIn3",
+  "rating": 1381,
+  "title": "Mate in three",
+  "source": {
+   "name": "Lichess",
+   "id": "60oh5",
+   "url": "https://lichess.org/training/60oh5"
+  }
+ },
+ {
+  "id": "lichess-tU0A9",
+  "fen": "5B2/7p/8/1p5R/2bkr3/P7/1P4PP/6K1 b - - 2 35",
+  "moves": [
+   "e4e1",
+   "g1f2",
+   "e1f1",
+   "f2g3",
+   "f1f8"
+  ],
+  "san": [
+   "Re1+",
+   "Kf2",
+   "Rf1+",
+   "Kg3",
+   "Rxf8"
+  ],
+  "theme": "skewer",
+  "rating": 1381,
+  "title": "Attack through the king",
+  "source": {
+   "name": "Lichess",
+   "id": "tU0A9",
+   "url": "https://lichess.org/training/tU0A9"
+  }
+ },
+ {
+  "id": "lichess-V4DqV",
+  "fen": "2kr4/Rp3Bpp/2p2n2/8/5B2/P6P/1Pb3PK/r7 w - - 0 24",
+  "moves": [
+   "f7e6",
+   "d8d7",
+   "a7a8"
+  ],
+  "san": [
+   "Be6+",
+   "Rd7",
+   "Ra8#"
+  ],
+  "theme": "mateIn2",
+  "rating": 1382,
+  "title": "Forced mate in 2",
+  "source": {
+   "name": "Lichess",
+   "id": "V4DqV",
+   "url": "https://lichess.org/training/V4DqV"
+  }
+ },
+ {
+  "id": "lichess-IVpbJ",
+  "fen": "3q1k2/1p3ppp/3p4/p3r3/3QP3/6P1/PP3P1P/3R2K1 w - - 3 23",
+  "moves": [
+   "d4e5",
+   "d6e5",
+   "d1d8"
+  ],
+  "san": [
+   "Qxe5",
+   "dxe5",
+   "Rxd8+"
+  ],
+  "theme": "discovered",
+  "rating": 1386,
+  "title": "Unleash the hidden piece",
+  "source": {
+   "name": "Lichess",
+   "id": "IVpbJ",
+   "url": "https://lichess.org/training/IVpbJ"
+  }
+ },
+ {
+  "id": "lichess-KlEnH",
+  "fen": "1Q6/2R5/4pk2/2N1p1p1/2P1P1K1/7r/4n3/8 b - - 3 47",
+  "moves": [
+   "h3g3",
+   "g4h5",
+   "e2f4",
+   "h5h6",
+   "g3h3"
+  ],
+  "san": [
+   "Rg3+",
+   "Kh5",
+   "Nf4+",
+   "Kh6",
+   "Rh3#"
+  ],
+  "theme": "mateIn3",
+  "rating": 1386,
+  "title": "Mate in three",
+  "source": {
+   "name": "Lichess",
+   "id": "KlEnH",
+   "url": "https://lichess.org/training/KlEnH"
+  }
+ },
+ {
+  "id": "lichess-5M3zm",
+  "fen": "r3k2r/pp1b1pp1/3qpb1p/3pn3/3P4/2PB1NP1/PP2QPP1/2KR3R w kq - 0 15",
+  "moves": [
+   "d4e5",
+   "d6b6",
+   "e5f6"
+  ],
+  "san": [
+   "dxe5",
+   "Qb6",
+   "exf6"
+  ],
+  "theme": "fork",
+  "rating": 1390,
+  "title": "Two targets at once",
+  "source": {
+   "name": "Lichess",
+   "id": "5M3zm",
+   "url": "https://lichess.org/training/5M3zm"
+  }
+ },
+ {
+  "id": "lichess-K1mIg",
+  "fen": "8/1pp5/p4p2/3PpP1p/P1P5/1k6/5K1P/8 w - - 0 30",
+  "moves": [
+   "c4c5",
+   "b3a4",
+   "d5d6"
+  ],
+  "san": [
+   "c5",
+   "Kxa4",
+   "d6"
+  ],
+  "theme": "quiet",
+  "rating": 1393,
+  "title": "Quiet killer",
+  "source": {
+   "name": "Lichess",
+   "id": "K1mIg",
+   "url": "https://lichess.org/training/K1mIg"
+  }
+ },
+ {
+  "id": "lichess-j8Gj9",
+  "fen": "2b1r1k1/5p2/2p3p1/4n2p/1PP1P2P/2QN1PP1/3R2K1/1q3B2 b - - 8 40",
+  "moves": [
+   "c8h3",
+   "g2h3",
+   "b1f1"
+  ],
+  "san": [
+   "Bh3+",
+   "Kxh3",
+   "Qxf1+"
+  ],
+  "theme": "deflection",
+  "rating": 1395,
+  "title": "Remove the defender",
+  "source": {
+   "name": "Lichess",
+   "id": "j8Gj9",
+   "url": "https://lichess.org/training/j8Gj9"
+  }
+ },
+ {
+  "id": "lichess-C1bYm",
+  "fen": "1r4k1/p2Q1pp1/7p/1q1p4/8/6P1/PP2RPPK/8 w - - 4 26",
+  "moves": [
+   "e2e8",
+   "b8e8",
+   "d7b5"
+  ],
+  "san": [
+   "Re8+",
+   "Rxe8",
+   "Qxb5"
+  ],
+  "theme": "deflection",
+  "rating": 1396,
+  "title": "Deflect the defender",
+  "source": {
+   "name": "Lichess",
+   "id": "C1bYm",
+   "url": "https://lichess.org/training/C1bYm"
+  }
+ },
+ {
+  "id": "lichess-4azCr",
+  "fen": "5rk1/p1q4p/bpp3p1/3pN1N1/3PpQ2/8/PPP2PPP/6K1 w - - 8 29",
+  "moves": [
+   "f4f8",
+   "g8f8",
+   "g5e6",
+   "f8e7",
+   "e6c7"
+  ],
+  "san": [
+   "Qxf8+",
+   "Kxf8",
+   "Ne6+",
+   "Ke7",
+   "Nxc7"
+  ],
+  "theme": "attraction",
+  "rating": 1399,
+  "title": "Attraction",
+  "source": {
+   "name": "Lichess",
+   "id": "4azCr",
+   "url": "https://lichess.org/training/4azCr"
+  }
+ },
+ {
+  "id": "lichess-IVqd5",
+  "fen": "2r5/2q5/6pk/p2p2Nn/6QP/8/PPP2rR1/1KR5 b - - 7 31",
+  "moves": [
+   "c7c2",
+   "c1c2",
+   "f2f1",
+   "g4d1",
+   "f1d1",
+   "c2c1",
+   "d1c1"
+  ],
+  "san": [
+   "Qxc2+",
+   "Rxc2",
+   "Rf1+",
+   "Qd1",
+   "Rxd1+",
+   "Rc1",
+   "Rdxc1#"
+  ],
+  "theme": "sacrifice",
+  "rating": 1399,
+  "title": "Give material, get more",
+  "source": {
+   "name": "Lichess",
+   "id": "IVqd5",
+   "url": "https://lichess.org/training/IVqd5"
+  }
  },
  {
   "id": "p024",
@@ -726,6 +2736,350 @@
   "title": "Queen sacrifice, smothered mate"
  },
  {
+  "id": "lichess-iA7DR",
+  "fen": "1QQ5/5pkp/3pp1p1/5n2/1q1b4/5P2/5BPP/4R1K1 b - - 0 33",
+  "moves": [
+   "b4e1"
+  ],
+  "san": [
+   "Qxe1#"
+  ],
+  "theme": "pin",
+  "rating": 1416,
+  "title": "Pinned and helpless",
+  "source": {
+   "name": "Lichess",
+   "id": "iA7DR",
+   "url": "https://lichess.org/training/iA7DR"
+  }
+ },
+ {
+  "id": "lichess-uUZ6F",
+  "fen": "r4rk1/5p1p/pn2p3/1pb3p1/3N1n2/1PP2K2/P1B4P/RN4R1 w - - 2 27",
+  "moves": [
+   "g1g5",
+   "f4g6",
+   "g5c5"
+  ],
+  "san": [
+   "Rxg5+",
+   "Ng6",
+   "Rxc5"
+  ],
+  "theme": "fork",
+  "rating": 1416,
+  "title": "Double attack",
+  "source": {
+   "name": "Lichess",
+   "id": "uUZ6F",
+   "url": "https://lichess.org/training/uUZ6F"
+  }
+ },
+ {
+  "id": "lichess-n8ngq",
+  "fen": "7r/2k5/2n5/2N2p2/2N2npp/8/4r1PP/3R3K w - - 2 41",
+  "moves": [
+   "d1d7",
+   "c7c8",
+   "c4b6",
+   "c8b8",
+   "c5a6"
+  ],
+  "san": [
+   "Rd7+",
+   "Kc8",
+   "Nb6+",
+   "Kb8",
+   "Na6#"
+  ],
+  "theme": "mateIn3",
+  "rating": 1418,
+  "title": "Mate in three",
+  "source": {
+   "name": "Lichess",
+   "id": "n8ngq",
+   "url": "https://lichess.org/training/n8ngq"
+  }
+ },
+ {
+  "id": "lichess-PunUN",
+  "fen": "5rk1/6p1/3Q3p/pP1Pp3/P1r2p2/3q1P1P/6P1/2R1R1K1 b - - 0 33",
+  "moves": [
+   "c4c1",
+   "e1c1",
+   "d3e3",
+   "g1h2",
+   "e3c1"
+  ],
+  "san": [
+   "Rxc1",
+   "Rxc1",
+   "Qe3+",
+   "Kh2",
+   "Qxc1"
+  ],
+  "theme": "fork",
+  "rating": 1423,
+  "title": "Double attack",
+  "source": {
+   "name": "Lichess",
+   "id": "PunUN",
+   "url": "https://lichess.org/training/PunUN"
+  }
+ },
+ {
+  "id": "lichess-zvskk",
+  "fen": "2r1r1k1/5pp1/p1Rp3p/1p1N4/8/5KP1/PP3P1P/8 w - - 8 30",
+  "moves": [
+   "c6c8",
+   "e8c8",
+   "d5e7",
+   "g8f8",
+   "e7c8"
+  ],
+  "san": [
+   "Rxc8",
+   "Rxc8",
+   "Ne7+",
+   "Kf8",
+   "Nxc8"
+  ],
+  "theme": "attraction",
+  "rating": 1425,
+  "title": "Bring the target closer",
+  "source": {
+   "name": "Lichess",
+   "id": "zvskk",
+   "url": "https://lichess.org/training/zvskk"
+  }
+ },
+ {
+  "id": "lichess-F2fwF",
+  "fen": "8/3r2p1/1rR2p2/1P2p1k1/R1K1P3/5PPp/7P/8 b - - 2 46",
+  "moves": [
+   "d7d4",
+   "c4b3",
+   "b6b5"
+  ],
+  "san": [
+   "Rd4+",
+   "Kb3",
+   "Rxb5+"
+  ],
+  "theme": "deflection",
+  "rating": 1426,
+  "title": "Pull the defender off",
+  "source": {
+   "name": "Lichess",
+   "id": "F2fwF",
+   "url": "https://lichess.org/training/F2fwF"
+  }
+ },
+ {
+  "id": "lichess-CRsBo",
+  "fen": "2k1r3/1R1b4/5p2/1p1pp3/1P6/P7/4BPP1/6K1 w - - 1 35",
+  "moves": [
+   "b7d7",
+   "c8d7",
+   "e2b5",
+   "d7d8",
+   "b5e8"
+  ],
+  "san": [
+   "Rxd7",
+   "Kxd7",
+   "Bxb5+",
+   "Kd8",
+   "Bxe8"
+  ],
+  "theme": "skewer",
+  "rating": 1430,
+  "title": "X-ray attack",
+  "source": {
+   "name": "Lichess",
+   "id": "CRsBo",
+   "url": "https://lichess.org/training/CRsBo"
+  }
+ },
+ {
+  "id": "lichess-cAKAO",
+  "fen": "5r1k/6p1/1pp3Qp/2q5/r7/7R/1P3PPP/5RK1 b - - 1 29",
+  "moves": [
+   "c5f2",
+   "f1f2",
+   "a4a1",
+   "g6b1",
+   "a1b1",
+   "f2f1",
+   "b1f1"
+  ],
+  "san": [
+   "Qxf2+",
+   "Rxf2",
+   "Ra1+",
+   "Qb1",
+   "Rxb1+",
+   "Rf1",
+   "Rbxf1#"
+  ],
+  "theme": "sacrifice",
+  "rating": 1432,
+  "title": "Give material, get more",
+  "source": {
+   "name": "Lichess",
+   "id": "cAKAO",
+   "url": "https://lichess.org/training/cAKAO"
+  }
+ },
+ {
+  "id": "lichess-P91f3",
+  "fen": "8/8/1Pk5/Kb6/6p1/5pBp/7P/8 w - - 0 56",
+  "moves": [
+   "b6b7",
+   "c6b7",
+   "a5b5",
+   "f3f2",
+   "g3f2"
+  ],
+  "san": [
+   "b7",
+   "Kxb7",
+   "Kxb5",
+   "f2",
+   "Bxf2"
+  ],
+  "theme": "deflection",
+  "rating": 1439,
+  "title": "Lure the guard away",
+  "source": {
+   "name": "Lichess",
+   "id": "P91f3",
+   "url": "https://lichess.org/training/P91f3"
+  }
+ },
+ {
+  "id": "lichess-cbnpY",
+  "fen": "r5k1/ppp1qppp/3p4/4nr2/2P3P1/P3P3/1P1NQP1P/2KR3R b - - 0 19",
+  "moves": [
+   "f5f2",
+   "e2f2",
+   "e5d3",
+   "c1b1",
+   "d3f2"
+  ],
+  "san": [
+   "Rxf2",
+   "Qxf2",
+   "Nd3+",
+   "Kb1",
+   "Nxf2"
+  ],
+  "theme": "attraction",
+  "rating": 1442,
+  "title": "Attraction",
+  "source": {
+   "name": "Lichess",
+   "id": "cbnpY",
+   "url": "https://lichess.org/training/cbnpY"
+  }
+ },
+ {
+  "id": "lichess-gYkep",
+  "fen": "r3k2r/pp1nbpp1/2p1p2p/8/4b3/2P2NP1/PP3PBP/R1BR2K1 w kq - 1 13",
+  "moves": [
+   "d1d7",
+   "e8d7",
+   "f3e5",
+   "d7c7",
+   "g2e4"
+  ],
+  "san": [
+   "Rxd7",
+   "Kxd7",
+   "Ne5+",
+   "Kc7",
+   "Bxe4"
+  ],
+  "theme": "discovered",
+  "rating": 1443,
+  "title": "Discovered attack",
+  "source": {
+   "name": "Lichess",
+   "id": "gYkep",
+   "url": "https://lichess.org/training/gYkep"
+  }
+ },
+ {
+  "id": "lichess-rY6mL",
+  "fen": "6r1/ppb1k1r1/2pp1p2/5P2/4P3/P2R2BP/1P4PK/3R4 b - - 12 31",
+  "moves": [
+   "g7g3",
+   "d3g3",
+   "d6d5"
+  ],
+  "san": [
+   "Rxg3",
+   "Rxg3",
+   "d5"
+  ],
+  "theme": "pin",
+  "rating": 1443,
+  "title": "Use the pin",
+  "source": {
+   "name": "Lichess",
+   "id": "rY6mL",
+   "url": "https://lichess.org/training/rY6mL"
+  }
+ },
+ {
+  "id": "lichess-6n0Vd",
+  "fen": "r5rk/3nBp1p/4pPpQ/1p1p4/1P1P1R2/7P/2q3P1/3R2K1 w - - 0 27",
+  "moves": [
+   "h6h7",
+   "h8h7",
+   "f4h4"
+  ],
+  "san": [
+   "Qxh7+",
+   "Kxh7",
+   "Rh4#"
+  ],
+  "theme": "attraction",
+  "rating": 1449,
+  "title": "Attraction",
+  "source": {
+   "name": "Lichess",
+   "id": "6n0Vd",
+   "url": "https://lichess.org/training/6n0Vd"
+  }
+ },
+ {
+  "id": "lichess-Ahjz8",
+  "fen": "6k1/5p2/p6p/1p4p1/3P2P1/2P1n1PP/1P1NQ2K/2q5 b - - 2 36",
+  "moves": [
+   "c1d2",
+   "e2d2",
+   "e3f1",
+   "h2g2",
+   "f1d2"
+  ],
+  "san": [
+   "Qxd2",
+   "Qxd2",
+   "Nf1+",
+   "Kg2",
+   "Nxd2"
+  ],
+  "theme": "sacrifice",
+  "rating": 1449,
+  "title": "The winning sacrifice",
+  "source": {
+   "name": "Lichess",
+   "id": "Ahjz8",
+   "url": "https://lichess.org/training/Ahjz8"
+  }
+ },
+ {
   "id": "p026",
   "fen": "6k1/8/8/2q5/8/7n/6PP/5R1K b - - 0 1",
   "moves": [
@@ -741,6 +3095,328 @@
   "theme": "mateIn2",
   "rating": 1450,
   "title": "Smothered mate, Black to play"
+ },
+ {
+  "id": "lichess-8dQBw",
+  "fen": "2r3k1/1p3q1p/1n1p2p1/pN1P1p2/P7/1P1Q3P/1bR2PP1/6K1 w - - 0 28",
+  "moves": [
+   "b5d6",
+   "c8c2",
+   "d6f7",
+   "c2c1",
+   "g1h2"
+  ],
+  "san": [
+   "Nxd6",
+   "Rxc2",
+   "Nxf7",
+   "Rc1+",
+   "Kh2"
+  ],
+  "theme": "fork",
+  "rating": 1455,
+  "title": "Double attack",
+  "source": {
+   "name": "Lichess",
+   "id": "8dQBw",
+   "url": "https://lichess.org/training/8dQBw"
+  }
+ },
+ {
+  "id": "lichess-qIKz5",
+  "fen": "8/8/2p1p2p/p1p1Ppk1/P1P5/2P1K1PP/8/8 b - - 3 45",
+  "moves": [
+   "h6h5",
+   "e3f3",
+   "h5h4"
+  ],
+  "san": [
+   "h5",
+   "Kf3",
+   "h4"
+  ],
+  "theme": "quiet",
+  "rating": 1455,
+  "title": "Calm but deadly",
+  "source": {
+   "name": "Lichess",
+   "id": "qIKz5",
+   "url": "https://lichess.org/training/qIKz5"
+  }
+ },
+ {
+  "id": "lichess-dorkj",
+  "fen": "3r2kr/1p2Q3/pPp3pp/P1bq4/5R2/8/2P3PP/5R1K w - - 3 32",
+  "moves": [
+   "f4f8",
+   "d8f8",
+   "f1f8"
+  ],
+  "san": [
+   "Rf8+",
+   "Rxf8",
+   "Rxf8#"
+  ],
+  "theme": "mateIn2",
+  "rating": 1460,
+  "title": "Mate in two",
+  "source": {
+   "name": "Lichess",
+   "id": "dorkj",
+   "url": "https://lichess.org/training/dorkj"
+  }
+ },
+ {
+  "id": "lichess-7C2Ta",
+  "fen": "rnbR2n1/ppp3kp/6pb/8/8/1QP2q2/PP3PrP/K6R w - - 0 19",
+  "moves": [
+   "b3g8",
+   "g7f6",
+   "d8f8",
+   "h6f8",
+   "g8f8",
+   "f6g5",
+   "f8f3"
+  ],
+  "san": [
+   "Qxg8+",
+   "Kf6",
+   "Rf8+",
+   "Bxf8",
+   "Qxf8+",
+   "Kg5",
+   "Qxf3"
+  ],
+  "theme": "skewer",
+  "rating": 1464,
+  "title": "Attack through the king",
+  "source": {
+   "name": "Lichess",
+   "id": "7C2Ta",
+   "url": "https://lichess.org/training/7C2Ta"
+  }
+ },
+ {
+  "id": "lichess-9uduO",
+  "fen": "r2q1rk1/pp1nbppp/2p2n2/5B1P/3P1N2/4BP2/PPP1Q1P1/R3K2R b KQ - 2 15",
+  "moves": [
+   "d8a5",
+   "e3d2",
+   "a5f5"
+  ],
+  "san": [
+   "Qa5+",
+   "Bd2",
+   "Qxf5"
+  ],
+  "theme": "fork",
+  "rating": 1464,
+  "title": "Two targets at once",
+  "source": {
+   "name": "Lichess",
+   "id": "9uduO",
+   "url": "https://lichess.org/training/9uduO"
+  }
+ },
+ {
+  "id": "lichess-sHtEq",
+  "fen": "RQ6/6pk/6qp/8/8/2Pr3b/1P3PPP/5BK1 b - - 2 32",
+  "moves": [
+   "g6g2",
+   "f1g2",
+   "d3d1",
+   "g2f1",
+   "d1f1"
+  ],
+  "san": [
+   "Qxg2+",
+   "Bxg2",
+   "Rd1+",
+   "Bf1",
+   "Rxf1#"
+  ],
+  "theme": "mateIn3",
+  "rating": 1471,
+  "title": "Checkmate in three moves",
+  "source": {
+   "name": "Lichess",
+   "id": "sHtEq",
+   "url": "https://lichess.org/training/sHtEq"
+  }
+ },
+ {
+  "id": "lichess-veaDb",
+  "fen": "2k3r1/1R3p2/p1p1p2p/P1P5/3P4/2P2b2/5Pr1/1R3K2 w - - 2 31",
+  "moves": [
+   "b7b8",
+   "c8d7",
+   "b1b7"
+  ],
+  "san": [
+   "Rb8+",
+   "Kd7",
+   "R1b7#"
+  ],
+  "theme": "mateIn2",
+  "rating": 1473,
+  "title": "Two-move finish",
+  "source": {
+   "name": "Lichess",
+   "id": "veaDb",
+   "url": "https://lichess.org/training/veaDb"
+  }
+ },
+ {
+  "id": "lichess-C28Fg",
+  "fen": "8/5ppk/Q6p/5r2/1P6/7P/4q1P1/R6K b - - 0 45",
+  "moves": [
+   "f5f1",
+   "a1f1",
+   "e2a6"
+  ],
+  "san": [
+   "Rf1+",
+   "Rxf1",
+   "Qxa6"
+  ],
+  "theme": "deflection",
+  "rating": 1475,
+  "title": "Deflect the defender",
+  "source": {
+   "name": "Lichess",
+   "id": "C28Fg",
+   "url": "https://lichess.org/training/C28Fg"
+  }
+ },
+ {
+  "id": "lichess-HcrsA",
+  "fen": "6k1/1p3ppp/p1r5/2b5/5q2/1P1Q1P2/2P3PP/4R2K w - - 0 26",
+  "moves": [
+   "e1e8",
+   "c5f8",
+   "e8f8",
+   "g8f8",
+   "d3d8"
+  ],
+  "san": [
+   "Re8+",
+   "Bf8",
+   "Rxf8+",
+   "Kxf8",
+   "Qd8#"
+  ],
+  "theme": "mateIn3",
+  "rating": 1477,
+  "title": "Forced mate in 3",
+  "source": {
+   "name": "Lichess",
+   "id": "HcrsA",
+   "url": "https://lichess.org/training/HcrsA"
+  }
+ },
+ {
+  "id": "lichess-c7Hwi",
+  "fen": "5k2/1q3p2/2b4p/p3PN2/2p2PPP/P1P1K3/1P1R4/8 w - - 3 35",
+  "moves": [
+   "d2d8",
+   "c6e8",
+   "d8e8",
+   "f8e8",
+   "f5d6",
+   "e8d7",
+   "d6b7"
+  ],
+  "san": [
+   "Rd8+",
+   "Be8",
+   "Rxe8+",
+   "Kxe8",
+   "Nd6+",
+   "Kd7",
+   "Nxb7"
+  ],
+  "theme": "fork",
+  "rating": 1478,
+  "title": "Two targets at once",
+  "source": {
+   "name": "Lichess",
+   "id": "c7Hwi",
+   "url": "https://lichess.org/training/c7Hwi"
+  }
+ },
+ {
+  "id": "lichess-N9cK0",
+  "fen": "5r2/p1p1q1k1/2p2n1p/3pBBbQ/8/1R6/P1P3PP/6K1 w - - 1 25",
+  "moves": [
+   "h5g6",
+   "g7h8",
+   "e5f6",
+   "g5f6",
+   "g6h6"
+  ],
+  "san": [
+   "Qg6+",
+   "Kh8",
+   "Bxf6+",
+   "Bxf6",
+   "Qxh6+"
+  ],
+  "theme": "deflection",
+  "rating": 1490,
+  "title": "Lure the guard away",
+  "source": {
+   "name": "Lichess",
+   "id": "N9cK0",
+   "url": "https://lichess.org/training/N9cK0"
+  }
+ },
+ {
+  "id": "lichess-20IoM",
+  "fen": "b6r/p3kp2/2p1p3/1pN4q/3PQ1p1/4P1P1/PP3P2/2R2K2 b - - 3 27",
+  "moves": [
+   "h5h1",
+   "f1e2",
+   "h1c1"
+  ],
+  "san": [
+   "Qh1+",
+   "Ke2",
+   "Qxc1"
+  ],
+  "theme": "skewer",
+  "rating": 1491,
+  "title": "X-ray attack",
+  "source": {
+   "name": "Lichess",
+   "id": "20IoM",
+   "url": "https://lichess.org/training/20IoM"
+  }
+ },
+ {
+  "id": "lichess-Ip3U7",
+  "fen": "r1bRr1k1/pp3pp1/2q4p/5nB1/8/1Q3N2/P1P2PPP/3R2K1 w - - 0 19",
+  "moves": [
+   "d8e8",
+   "c6e8",
+   "d1d8",
+   "e8d8",
+   "g5d8"
+  ],
+  "san": [
+   "Rxe8+",
+   "Qxe8",
+   "Rd8",
+   "Qxd8",
+   "Bxd8"
+  ],
+  "theme": "pin",
+  "rating": 1492,
+  "title": "Exploit the pin",
+  "source": {
+   "name": "Lichess",
+   "id": "Ip3U7",
+   "url": "https://lichess.org/training/Ip3U7"
+  }
  },
  {
   "id": "p020",
@@ -777,6 +3453,654 @@
   "title": "Anastasia's mate"
  },
  {
+  "id": "lichess-r5Wco",
+  "fen": "2r1r1k1/4qppp/3R3b/1b2P3/1Np2P2/4Q2P/PPB3P1/5RK1 b - - 0 25",
+  "moves": [
+   "e7d6",
+   "e5d6",
+   "e8e3"
+  ],
+  "san": [
+   "Qxd6",
+   "exd6",
+   "Rxe3"
+  ],
+  "theme": "discovered",
+  "rating": 1503,
+  "title": "Discovered attack",
+  "source": {
+   "name": "Lichess",
+   "id": "r5Wco",
+   "url": "https://lichess.org/training/r5Wco"
+  }
+ },
+ {
+  "id": "lichess-bDeLh",
+  "fen": "1r3rk1/3b1ppp/3b4/3p1p2/8/1NP2P2/PP3P1P/1K1R3R w - - 0 20",
+  "moves": [
+   "d1d5",
+   "b8b6",
+   "h1d1",
+   "d6h2",
+   "d5d7"
+  ],
+  "san": [
+   "Rxd5",
+   "Rb6",
+   "Rhd1",
+   "Bxh2",
+   "Rxd7"
+  ],
+  "theme": "quiet",
+  "rating": 1514,
+  "title": "No check, no capture",
+  "source": {
+   "name": "Lichess",
+   "id": "bDeLh",
+   "url": "https://lichess.org/training/bDeLh"
+  }
+ },
+ {
+  "id": "lichess-FORU8",
+  "fen": "r1b2r2/pp1pk1pQ/4pbB1/4q1B1/3p4/2P5/PP4PP/R5K1 w - - 5 21",
+  "moves": [
+   "h7g7",
+   "e7d6",
+   "g7f8"
+  ],
+  "san": [
+   "Qxg7+",
+   "Kd6",
+   "Qxf8+"
+  ],
+  "theme": "pin",
+  "rating": 1514,
+  "title": "Exploit the pin",
+  "source": {
+   "name": "Lichess",
+   "id": "FORU8",
+   "url": "https://lichess.org/training/FORU8"
+  }
+ },
+ {
+  "id": "lichess-1fvzp",
+  "fen": "8/4kp2/2p1pp2/1prp3P/5P2/4PK2/8/5R2 w - - 0 31",
+  "moves": [
+   "h5h6",
+   "e7f8",
+   "f1g1",
+   "c5c2",
+   "h6h7",
+   "c2h2",
+   "g1g8"
+  ],
+  "san": [
+   "h6",
+   "Kf8",
+   "Rg1",
+   "Rc2",
+   "h7",
+   "Rh2",
+   "Rg8+"
+  ],
+  "theme": "quiet",
+  "rating": 1515,
+  "title": "No check, no capture",
+  "source": {
+   "name": "Lichess",
+   "id": "1fvzp",
+   "url": "https://lichess.org/training/1fvzp"
+  }
+ },
+ {
+  "id": "lichess-GZ29X",
+  "fen": "6k1/4B3/8/8/4Q3/1q2bK2/8/8 w - - 0 66",
+  "moves": [
+   "e4g6",
+   "g8h8",
+   "e7f6"
+  ],
+  "san": [
+   "Qg6+",
+   "Kh8",
+   "Bf6#"
+  ],
+  "theme": "mateIn2",
+  "rating": 1516,
+  "title": "Mate in two",
+  "source": {
+   "name": "Lichess",
+   "id": "GZ29X",
+   "url": "https://lichess.org/training/GZ29X"
+  }
+ },
+ {
+  "id": "lichess-zUCtZ",
+  "fen": "r3k2r/p3ppb1/2pp1n2/6p1/N1PN1n2/1P2PQPq/PB3P2/1R1R2K1 b kq - 4 20",
+  "moves": [
+   "h3h2",
+   "g1f1",
+   "h2h1",
+   "f3h1",
+   "h8h1"
+  ],
+  "san": [
+   "Qh2+",
+   "Kf1",
+   "Qh1+",
+   "Qxh1",
+   "Rxh1#"
+  ],
+  "theme": "mateIn3",
+  "rating": 1521,
+  "title": "Mate in three",
+  "source": {
+   "name": "Lichess",
+   "id": "zUCtZ",
+   "url": "https://lichess.org/training/zUCtZ"
+  }
+ },
+ {
+  "id": "lichess-OpV2q",
+  "fen": "7k/2Q5/2p1q2r/3p2R1/1P1Pp3/2P1PpP1/5P2/6K1 b - - 0 41",
+  "moves": [
+   "h6h1",
+   "g1h1",
+   "e6h3",
+   "h1g1",
+   "h3g2"
+  ],
+  "san": [
+   "Rh1+",
+   "Kxh1",
+   "Qh3+",
+   "Kg1",
+   "Qg2#"
+  ],
+  "theme": "attraction",
+  "rating": 1522,
+  "title": "Attraction",
+  "source": {
+   "name": "Lichess",
+   "id": "OpV2q",
+   "url": "https://lichess.org/training/OpV2q"
+  }
+ },
+ {
+  "id": "lichess-6BeJE",
+  "fen": "1rb2r2/3pq2k/p4bpp/1p1Qn3/3NN3/2P1P3/PP3PP1/3RKB1R b K - 7 21",
+  "moves": [
+   "c8b7",
+   "d5c5",
+   "b7e4",
+   "c5e7",
+   "f6e7"
+  ],
+  "san": [
+   "Bb7",
+   "Qc5",
+   "Bxe4",
+   "Qxe7+",
+   "Bxe7"
+  ],
+  "theme": "skewer",
+  "rating": 1528,
+  "title": "Skewer along the line",
+  "source": {
+   "name": "Lichess",
+   "id": "6BeJE",
+   "url": "https://lichess.org/training/6BeJE"
+  }
+ },
+ {
+  "id": "lichess-ieoOl",
+  "fen": "6k1/r3qb1p/p2p1Qp1/8/1pB3P1/8/PPP5/1K3R2 w - - 8 28",
+  "moves": [
+   "c4f7",
+   "e7f7",
+   "f6d8",
+   "g8g7",
+   "f1f7"
+  ],
+  "san": [
+   "Bxf7+",
+   "Qxf7",
+   "Qd8+",
+   "Kg7",
+   "Rxf7+"
+  ],
+  "theme": "discovered",
+  "rating": 1530,
+  "title": "Discovered attack",
+  "source": {
+   "name": "Lichess",
+   "id": "ieoOl",
+   "url": "https://lichess.org/training/ieoOl"
+  }
+ },
+ {
+  "id": "lichess-3Gyj9",
+  "fen": "4rk2/2Q2p1p/3P2p1/8/8/6P1/1p2KP1P/1R5q w - - 7 35",
+  "moves": [
+   "c7e7",
+   "e8e7",
+   "d6e7",
+   "f8e7",
+   "b1h1"
+  ],
+  "san": [
+   "Qe7+",
+   "Rxe7+",
+   "dxe7+",
+   "Kxe7",
+   "Rxh1"
+  ],
+  "theme": "sacrifice",
+  "rating": 1535,
+  "title": "Sacrifice to win",
+  "source": {
+   "name": "Lichess",
+   "id": "3Gyj9",
+   "url": "https://lichess.org/training/3Gyj9"
+  }
+ },
+ {
+  "id": "lichess-PvPtd",
+  "fen": "2k4r/ppp3p1/4N3/3QPn2/4q3/8/PP4PP/3R2K1 b - - 0 22",
+  "moves": [
+   "e4e3",
+   "g1f1",
+   "f5g3",
+   "h2g3",
+   "h8h1"
+  ],
+  "san": [
+   "Qe3+",
+   "Kf1",
+   "Ng3+",
+   "hxg3",
+   "Rh1#"
+  ],
+  "theme": "mateIn3",
+  "rating": 1542,
+  "title": "Three-move hunt",
+  "source": {
+   "name": "Lichess",
+   "id": "PvPtd",
+   "url": "https://lichess.org/training/PvPtd"
+  }
+ },
+ {
+  "id": "lichess-DlYqS",
+  "fen": "krr5/1p3RR1/p1Q5/3p3p/P7/7P/1qP3P1/7K w - - 1 30",
+  "moves": [
+   "c6a6",
+   "b7a6",
+   "f7a7"
+  ],
+  "san": [
+   "Qxa6+",
+   "bxa6",
+   "Ra7#"
+  ],
+  "theme": "sacrifice",
+  "rating": 1545,
+  "title": "The winning sacrifice",
+  "source": {
+   "name": "Lichess",
+   "id": "DlYqS",
+   "url": "https://lichess.org/training/DlYqS"
+  }
+ },
+ {
+  "id": "lichess-RqvK7",
+  "fen": "2k3nr/1p4p1/1p6/pP2p3/P3PnP1/B1PR1p2/5P2/R5KB b - - 0 25",
+  "moves": [
+   "f4e2",
+   "g1f1",
+   "h8h1"
+  ],
+  "san": [
+   "Ne2+",
+   "Kf1",
+   "Rxh1#"
+  ],
+  "theme": "deflection",
+  "rating": 1546,
+  "title": "Pull the defender off",
+  "source": {
+   "name": "Lichess",
+   "id": "RqvK7",
+   "url": "https://lichess.org/training/RqvK7"
+  }
+ },
+ {
+  "id": "lichess-db00o",
+  "fen": "r1b2rk1/pp3ppp/2p5/1q6/4PQ2/1BP5/PP4PP/3RK2R w K - 3 17",
+  "moves": [
+   "f4f7",
+   "f8f7",
+   "d1d8"
+  ],
+  "san": [
+   "Qxf7+",
+   "Rxf7",
+   "Rd8#"
+  ],
+  "theme": "sacrifice",
+  "rating": 1547,
+  "title": "The winning sacrifice",
+  "source": {
+   "name": "Lichess",
+   "id": "db00o",
+   "url": "https://lichess.org/training/db00o"
+  }
+ },
+ {
+  "id": "lichess-AX8Cn",
+  "fen": "8/8/p3k1p1/1p2P3/1P1pK3/P2P4/8/8 b - - 2 42",
+  "moves": [
+   "g6g5",
+   "e4d4",
+   "g5g4",
+   "d4e4",
+   "g4g3",
+   "e4f3",
+   "e6e5"
+  ],
+  "san": [
+   "g5",
+   "Kxd4",
+   "g4",
+   "Ke4",
+   "g3",
+   "Kf3",
+   "Kxe5"
+  ],
+  "theme": "quiet",
+  "rating": 1548,
+  "title": "Calm but deadly",
+  "source": {
+   "name": "Lichess",
+   "id": "AX8Cn",
+   "url": "https://lichess.org/training/AX8Cn"
+  }
+ },
+ {
+  "id": "lichess-Pfwsj",
+  "fen": "8/1R3pk1/1p3rp1/p1pB3p/P1PnP2P/6P1/2P3K1/8 w - - 1 40",
+  "moves": [
+   "e4e5",
+   "f6f5",
+   "e5e6",
+   "d4e6",
+   "d5e6"
+  ],
+  "san": [
+   "e5",
+   "Rf5",
+   "e6",
+   "Nxe6",
+   "Bxe6"
+  ],
+  "theme": "pin",
+  "rating": 1549,
+  "title": "Exploit the pin",
+  "source": {
+   "name": "Lichess",
+   "id": "Pfwsj",
+   "url": "https://lichess.org/training/Pfwsj"
+  }
+ },
+ {
+  "id": "lichess-MkC7Y",
+  "fen": "6k1/p2q2p1/1p2N1p1/r2P3p/2PQP2P/2p5/P1Pn4/K3R2R b - - 0 33",
+  "moves": [
+   "a5a2",
+   "a1a2",
+   "d7a4"
+  ],
+  "san": [
+   "Rxa2+",
+   "Kxa2",
+   "Qa4#"
+  ],
+  "theme": "sacrifice",
+  "rating": 1552,
+  "title": "Give material, get more",
+  "source": {
+   "name": "Lichess",
+   "id": "MkC7Y",
+   "url": "https://lichess.org/training/MkC7Y"
+  }
+ },
+ {
+  "id": "lichess-TwLYr",
+  "fen": "r1b1k2r/pp3p2/6p1/3pbpPp/3q4/6BP/P2N1P2/R2Q1RK1 w kq - 0 19",
+  "moves": [
+   "g3e5",
+   "d4e5",
+   "f1e1",
+   "e5e1",
+   "d1e1"
+  ],
+  "san": [
+   "Bxe5",
+   "Qxe5",
+   "Re1",
+   "Qxe1+",
+   "Qxe1+"
+  ],
+  "theme": "pin",
+  "rating": 1554,
+  "title": "Use the pin",
+  "source": {
+   "name": "Lichess",
+   "id": "TwLYr",
+   "url": "https://lichess.org/training/TwLYr"
+  }
+ },
+ {
+  "id": "lichess-YeNMN",
+  "fen": "8/1P2p3/8/3kbPp1/4r1P1/R7/2K5/8 w - - 0 48",
+  "moves": [
+   "a3a5",
+   "d5c6",
+   "a5e5",
+   "e4b4",
+   "e5e7"
+  ],
+  "san": [
+   "Ra5+",
+   "Kc6",
+   "Rxe5",
+   "Rb4",
+   "Rxe7"
+  ],
+  "theme": "deflection",
+  "rating": 1554,
+  "title": "Pull the defender off",
+  "source": {
+   "name": "Lichess",
+   "id": "YeNMN",
+   "url": "https://lichess.org/training/YeNMN"
+  }
+ },
+ {
+  "id": "lichess-E4yrV",
+  "fen": "4Qn2/p4Npk/1p5p/3p4/Pq1PbB2/4P2P/5PP1/6K1 b - - 0 26",
+  "moves": [
+   "b4e1",
+   "g1h2",
+   "e1f2",
+   "f7g5",
+   "h6g5"
+  ],
+  "san": [
+   "Qe1+",
+   "Kh2",
+   "Qxf2",
+   "Ng5+",
+   "hxg5"
+  ],
+  "theme": "deflection",
+  "rating": 1561,
+  "title": "Deflect the defender",
+  "source": {
+   "name": "Lichess",
+   "id": "E4yrV",
+   "url": "https://lichess.org/training/E4yrV"
+  }
+ },
+ {
+  "id": "lichess-dSktH",
+  "fen": "r6r/4Qpk1/3p1np1/p2P3P/2pq1P2/8/2P5/2K3RR w - - 2 37",
+  "moves": [
+   "g1g6",
+   "g7h7",
+   "e7f7"
+  ],
+  "san": [
+   "Rxg6+",
+   "Kh7",
+   "Qxf7#"
+  ],
+  "theme": "mateIn2",
+  "rating": 1570,
+  "title": "Two-move finish",
+  "source": {
+   "name": "Lichess",
+   "id": "dSktH",
+   "url": "https://lichess.org/training/dSktH"
+  }
+ },
+ {
+  "id": "lichess-fQISk",
+  "fen": "8/p1p5/2p5/1p2k2p/7P/2PPK1P1/P7/8 b - - 1 36",
+  "moves": [
+   "c6c5",
+   "d3d4",
+   "c5d4"
+  ],
+  "san": [
+   "c5",
+   "d4+",
+   "cxd4+"
+  ],
+  "theme": "quiet",
+  "rating": 1572,
+  "title": "Calm but deadly",
+  "source": {
+   "name": "Lichess",
+   "id": "fQISk",
+   "url": "https://lichess.org/training/fQISk"
+  }
+ },
+ {
+  "id": "lichess-mHKGR",
+  "fen": "8/1p6/p7/P1Pb3k/6Rp/5P1K/8/8 b - - 8 58",
+  "moves": [
+   "d5e6",
+   "h3h2",
+   "e6g4",
+   "f3g4",
+   "h5g4"
+  ],
+  "san": [
+   "Be6",
+   "Kh2",
+   "Bxg4",
+   "fxg4+",
+   "Kxg4"
+  ],
+  "theme": "pin",
+  "rating": 1575,
+  "title": "Pin to win",
+  "source": {
+   "name": "Lichess",
+   "id": "mHKGR",
+   "url": "https://lichess.org/training/mHKGR"
+  }
+ },
+ {
+  "id": "lichess-2ByIS",
+  "fen": "8/8/7Q/8/4bp1P/2P3P1/5k1K/8 b - - 0 57",
+  "moves": [
+   "f4g3",
+   "h2h3",
+   "e4f5"
+  ],
+  "san": [
+   "fxg3+",
+   "Kh3",
+   "Bf5#"
+  ],
+  "theme": "mateIn2",
+  "rating": 1583,
+  "title": "Checkmate in two moves",
+  "source": {
+   "name": "Lichess",
+   "id": "2ByIS",
+   "url": "https://lichess.org/training/2ByIS"
+  }
+ },
+ {
+  "id": "lichess-tl1Cn",
+  "fen": "2r1kb1r/ppp2ppp/4qn2/1N2p3/2Q5/B7/P4PPP/R4RK1 w k - 4 16",
+  "moves": [
+   "b5c7",
+   "c8c7",
+   "c4c7",
+   "f8a3",
+   "c7b8",
+   "e8e7",
+   "b8h8"
+  ],
+  "san": [
+   "Nxc7+",
+   "Rxc7",
+   "Qxc7",
+   "Bxa3",
+   "Qb8+",
+   "Ke7",
+   "Qxh8"
+  ],
+  "theme": "fork",
+  "rating": 1586,
+  "title": "Two targets at once",
+  "source": {
+   "name": "Lichess",
+   "id": "tl1Cn",
+   "url": "https://lichess.org/training/tl1Cn"
+  }
+ },
+ {
+  "id": "lichess-k3gy3",
+  "fen": "2r2rk1/5p1p/3pnBpQ/p3p3/1p1qP3/1P3KP1/P1P3P1/5R2 w - - 13 32",
+  "moves": [
+   "h6h7",
+   "g8h7",
+   "f1h1",
+   "h7g8",
+   "h1h8"
+  ],
+  "san": [
+   "Qxh7+",
+   "Kxh7",
+   "Rh1+",
+   "Kg8",
+   "Rh8#"
+  ],
+  "theme": "mateIn3",
+  "rating": 1590,
+  "title": "Checkmate in three moves",
+  "source": {
+   "name": "Lichess",
+   "id": "k3gy3",
+   "url": "https://lichess.org/training/k3gy3"
+  }
+ },
+ {
   "id": "p021",
   "fen": "2kr1b1r/pp1n1ppp/2n1p3/8/5B2/5Q2/PPP1BPPP/RN2K2R w KQ - 0 1",
   "moves": [
@@ -792,6 +4116,1388 @@
   "theme": "mateIn2",
   "rating": 1600,
   "title": "Boden's mate"
+ },
+ {
+  "id": "lichess-uY0t0",
+  "fen": "r1b1r1k1/pp3ppp/2P2q2/2b1n3/3N4/2N5/PPP1BPPP/R2Q1RK1 b - - 0 12",
+  "moves": [
+   "c5d4",
+   "d1d4",
+   "e5f3",
+   "e2f3",
+   "f6d4"
+  ],
+  "san": [
+   "Bxd4",
+   "Qxd4",
+   "Nf3+",
+   "Bxf3",
+   "Qxd4"
+  ],
+  "theme": "attraction",
+  "rating": 1607,
+  "title": "Attraction",
+  "source": {
+   "name": "Lichess",
+   "id": "uY0t0",
+   "url": "https://lichess.org/training/uY0t0"
+  }
+ },
+ {
+  "id": "lichess-MdmSU",
+  "fen": "r3r1k1/1b1q2pp/p2bN3/1ppB1p2/8/P2P1Q1P/1PPB1PP1/R3R1K1 b - - 0 22",
+  "moves": [
+   "b7d5",
+   "f3d5",
+   "d6h2",
+   "g1h2",
+   "d7d5"
+  ],
+  "san": [
+   "Bxd5",
+   "Qxd5",
+   "Bh2+",
+   "Kxh2",
+   "Qxd5"
+  ],
+  "theme": "discovered",
+  "rating": 1610,
+  "title": "Discovered attack",
+  "source": {
+   "name": "Lichess",
+   "id": "MdmSU",
+   "url": "https://lichess.org/training/MdmSU"
+  }
+ },
+ {
+  "id": "lichess-nHtpl",
+  "fen": "r1bq2kr/pppn2b1/7p/6p1/4P3/2PB2P1/PP4PP/RN1Q1RK1 w - - 1 14",
+  "moves": [
+   "d1b3",
+   "g8h7",
+   "e4e5"
+  ],
+  "san": [
+   "Qb3+",
+   "Kh7",
+   "e5#"
+  ],
+  "theme": "discovered",
+  "rating": 1612,
+  "title": "Move one, attack with two",
+  "source": {
+   "name": "Lichess",
+   "id": "nHtpl",
+   "url": "https://lichess.org/training/nHtpl"
+  }
+ },
+ {
+  "id": "lichess-kO5ds",
+  "fen": "8/6p1/2p2k1p/1p1p4/1P1P1Pb1/2K3P1/r1B4P/1R6 b - - 12 35",
+  "moves": [
+   "a2c2",
+   "c3c2",
+   "g4f5",
+   "c2c1",
+   "f5b1"
+  ],
+  "san": [
+   "Rxc2+",
+   "Kxc2",
+   "Bf5+",
+   "Kc1",
+   "Bxb1"
+  ],
+  "theme": "skewer",
+  "rating": 1618,
+  "title": "Find the skewer",
+  "source": {
+   "name": "Lichess",
+   "id": "kO5ds",
+   "url": "https://lichess.org/training/kO5ds"
+  }
+ },
+ {
+  "id": "lichess-lrwha",
+  "fen": "4k2r/p6p/1p2p1p1/2n1R3/2r5/2B5/P4PPP/1R4K1 w k - 0 27",
+  "moves": [
+   "e5c5",
+   "c4c5",
+   "c3h8"
+  ],
+  "san": [
+   "Rxc5",
+   "Rxc5",
+   "Bxh8"
+  ],
+  "theme": "discovered",
+  "rating": 1620,
+  "title": "Discovered attack",
+  "source": {
+   "name": "Lichess",
+   "id": "lrwha",
+   "url": "https://lichess.org/training/lrwha"
+  }
+ },
+ {
+  "id": "lichess-bhvcV",
+  "fen": "8/5k2/4p3/3pP1R1/3P2P1/b1r1B2P/4K3/8 b - - 0 55",
+  "moves": [
+   "c3e3",
+   "e2e3",
+   "a3c1",
+   "e3e2",
+   "c1g5"
+  ],
+  "san": [
+   "Rxe3+",
+   "Kxe3",
+   "Bc1+",
+   "Ke2",
+   "Bxg5"
+  ],
+  "theme": "skewer",
+  "rating": 1621,
+  "title": "X-ray attack",
+  "source": {
+   "name": "Lichess",
+   "id": "bhvcV",
+   "url": "https://lichess.org/training/bhvcV"
+  }
+ },
+ {
+  "id": "lichess-lWePM",
+  "fen": "8/1Q4B1/p1p5/k1P2pK1/8/5b2/8/7q w - - 0 63",
+  "moves": [
+   "g7c3",
+   "a5a4",
+   "b7b4"
+  ],
+  "san": [
+   "Bc3+",
+   "Ka4",
+   "Qb4#"
+  ],
+  "theme": "mateIn2",
+  "rating": 1624,
+  "title": "Checkmate in two moves",
+  "source": {
+   "name": "Lichess",
+   "id": "lWePM",
+   "url": "https://lichess.org/training/lWePM"
+  }
+ },
+ {
+  "id": "lichess-0B74s",
+  "fen": "rn1qk2r/pp2ppbp/1n4p1/4P3/2BP2b1/2N2N2/PP4PP/R1BQK2R w KQkq - 3 11",
+  "moves": [
+   "c4f7",
+   "e8f7",
+   "f3g5"
+  ],
+  "san": [
+   "Bxf7+",
+   "Kxf7",
+   "Ng5+"
+  ],
+  "theme": "attraction",
+  "rating": 1626,
+  "title": "Attraction",
+  "source": {
+   "name": "Lichess",
+   "id": "0B74s",
+   "url": "https://lichess.org/training/0B74s"
+  }
+ },
+ {
+  "id": "lichess-lRjjb",
+  "fen": "1r1qk2r/pp3ppp/4bn2/3p4/1bpP4/2N1PN1P/PP3PP1/R2QKB1R w KQk - 0 10",
+  "moves": [
+   "d1a4",
+   "b7b5",
+   "a4b4",
+   "a7a5",
+   "b4c5"
+  ],
+  "san": [
+   "Qa4+",
+   "b5",
+   "Qxb4",
+   "a5",
+   "Qc5"
+  ],
+  "theme": "fork",
+  "rating": 1631,
+  "title": "Double attack",
+  "source": {
+   "name": "Lichess",
+   "id": "lRjjb",
+   "url": "https://lichess.org/training/lRjjb"
+  }
+ },
+ {
+  "id": "lichess-GwUNa",
+  "fen": "8/8/pK6/1p6/8/P7/1Pk5/8 w - - 2 45",
+  "moves": [
+   "b2b4",
+   "c2b3",
+   "b6a6",
+   "b3a4",
+   "a6b6"
+  ],
+  "san": [
+   "b4",
+   "Kb3",
+   "Kxa6",
+   "Ka4",
+   "Kb6"
+  ],
+  "theme": "quiet",
+  "rating": 1633,
+  "title": "The quiet move",
+  "source": {
+   "name": "Lichess",
+   "id": "GwUNa",
+   "url": "https://lichess.org/training/GwUNa"
+  }
+ },
+ {
+  "id": "lichess-nWNgg",
+  "fen": "2r5/8/k7/1p3p2/3PPP2/5K2/7R/8 b - - 0 52",
+  "moves": [
+   "c8c3",
+   "f3e2",
+   "c3c2",
+   "e2d3",
+   "c2h2"
+  ],
+  "san": [
+   "Rc3+",
+   "Ke2",
+   "Rc2+",
+   "Kd3",
+   "Rxh2"
+  ],
+  "theme": "skewer",
+  "rating": 1633,
+  "title": "X-ray attack",
+  "source": {
+   "name": "Lichess",
+   "id": "nWNgg",
+   "url": "https://lichess.org/training/nWNgg"
+  }
+ },
+ {
+  "id": "lichess-dQ6ev",
+  "fen": "4r2k/7p/5p2/2PQ4/1P3P2/5BPb/P1qp1P1P/R2R2K1 b - - 2 35",
+  "moves": [
+   "c2d1",
+   "a1d1",
+   "e8e1",
+   "d1e1",
+   "d2e1q"
+  ],
+  "san": [
+   "Qxd1+",
+   "Rxd1",
+   "Re1+",
+   "Rxe1",
+   "dxe1=Q#"
+  ],
+  "theme": "mateIn3",
+  "rating": 1643,
+  "title": "Mate in three",
+  "source": {
+   "name": "Lichess",
+   "id": "dQ6ev",
+   "url": "https://lichess.org/training/dQ6ev"
+  }
+ },
+ {
+  "id": "lichess-gJ9DR",
+  "fen": "r4rk1/1ppqnppb/p2b1n1B/3P4/P1BQ4/2N2N1P/1P3PP1/R3R1K1 b - - 0 15",
+  "moves": [
+   "e7f5",
+   "d4f6",
+   "g7f6"
+  ],
+  "san": [
+   "Nf5",
+   "Qxf6",
+   "gxf6"
+  ],
+  "theme": "fork",
+  "rating": 1643,
+  "title": "Two targets at once",
+  "source": {
+   "name": "Lichess",
+   "id": "gJ9DR",
+   "url": "https://lichess.org/training/gJ9DR"
+  }
+ },
+ {
+  "id": "lichess-8fHn7",
+  "fen": "r2r2k1/1b4q1/p5Q1/1p3p2/8/P3P3/1P3PPP/2R2RK1 w - - 2 30",
+  "moves": [
+   "g6g7",
+   "g8g7",
+   "c1c7",
+   "g7f6",
+   "c7b7"
+  ],
+  "san": [
+   "Qxg7+",
+   "Kxg7",
+   "Rc7+",
+   "Kf6",
+   "Rxb7"
+  ],
+  "theme": "attraction",
+  "rating": 1648,
+  "title": "Drag it onto the square",
+  "source": {
+   "name": "Lichess",
+   "id": "8fHn7",
+   "url": "https://lichess.org/training/8fHn7"
+  }
+ },
+ {
+  "id": "lichess-XOhuu",
+  "fen": "8/R1p2p2/6np/3P1k2/2P5/1B5K/P5rP/8 b - - 2 39",
+  "moves": [
+   "g6f4",
+   "h3h4",
+   "g2g4"
+  ],
+  "san": [
+   "Nf4+",
+   "Kh4",
+   "Rg4#"
+  ],
+  "theme": "mateIn2",
+  "rating": 1653,
+  "title": "Forced mate in 2",
+  "source": {
+   "name": "Lichess",
+   "id": "XOhuu",
+   "url": "https://lichess.org/training/XOhuu"
+  }
+ },
+ {
+  "id": "lichess-Q73jM",
+  "fen": "8/6p1/6p1/1KNp1kp1/3Pn3/4P2P/5r2/5R2 w - - 0 45",
+  "moves": [
+   "c5e4",
+   "f2f1",
+   "e4g3",
+   "f5e6",
+   "g3f1"
+  ],
+  "san": [
+   "Nxe4",
+   "Rxf1",
+   "Ng3+",
+   "Ke6",
+   "Nxf1"
+  ],
+  "theme": "sacrifice",
+  "rating": 1657,
+  "title": "Sacrifice to win",
+  "source": {
+   "name": "Lichess",
+   "id": "Q73jM",
+   "url": "https://lichess.org/training/Q73jM"
+  }
+ },
+ {
+  "id": "lichess-WYppL",
+  "fen": "8/4R1pk/3R4/5b1p/7P/5KP1/1r6/8 b - - 1 47",
+  "moves": [
+   "f5g4",
+   "f3f4",
+   "b2f2",
+   "f4e4",
+   "f2e2",
+   "e4d3",
+   "e2e7"
+  ],
+  "san": [
+   "Bg4+",
+   "Kf4",
+   "Rf2+",
+   "Ke4",
+   "Re2+",
+   "Kd3",
+   "Rxe7"
+  ],
+  "theme": "skewer",
+  "rating": 1659,
+  "title": "Find the skewer",
+  "source": {
+   "name": "Lichess",
+   "id": "WYppL",
+   "url": "https://lichess.org/training/WYppL"
+  }
+ },
+ {
+  "id": "lichess-1ynCh",
+  "fen": "5r1k/3R3p/2p1np2/4p3/pr3P2/4q2P/B5Q1/3K2R1 w - - 0 35",
+  "moves": [
+   "d7h7",
+   "h8h7",
+   "g2g6",
+   "h7h8",
+   "g6h6"
+  ],
+  "san": [
+   "Rxh7+",
+   "Kxh7",
+   "Qg6+",
+   "Kh8",
+   "Qh6#"
+  ],
+  "theme": "sacrifice",
+  "rating": 1660,
+  "title": "The winning sacrifice",
+  "source": {
+   "name": "Lichess",
+   "id": "1ynCh",
+   "url": "https://lichess.org/training/1ynCh"
+  }
+ },
+ {
+  "id": "lichess-jnCCs",
+  "fen": "7k/pp4p1/3b1q1p/2p1n3/P2pP2P/1P4pb/2P3N1/R1BQNBK1 b - - 0 28",
+  "moves": [
+   "f6f2",
+   "g1h1",
+   "f2f1"
+  ],
+  "san": [
+   "Qf2+",
+   "Kh1",
+   "Qxf1#"
+  ],
+  "theme": "mateIn2",
+  "rating": 1662,
+  "title": "Checkmate in two moves",
+  "source": {
+   "name": "Lichess",
+   "id": "jnCCs",
+   "url": "https://lichess.org/training/jnCCs"
+  }
+ },
+ {
+  "id": "lichess-0YLaM",
+  "fen": "8/5kpp/p4p2/3qP3/B1pr4/4Q3/P4P1P/4R1K1 b - - 2 35",
+  "moves": [
+   "d4g4",
+   "g1f1",
+   "d5g2",
+   "f1e2",
+   "g4e4"
+  ],
+  "san": [
+   "Rg4+",
+   "Kf1",
+   "Qg2+",
+   "Ke2",
+   "Re4"
+  ],
+  "theme": "pin",
+  "rating": 1664,
+  "title": "Pin to win",
+  "source": {
+   "name": "Lichess",
+   "id": "0YLaM",
+   "url": "https://lichess.org/training/0YLaM"
+  }
+ },
+ {
+  "id": "lichess-4syBi",
+  "fen": "4rrk1/pp3q1p/1n1p4/8/3Q1p2/5RPP/PP6/5RK1 w - - 3 27",
+  "moves": [
+   "f3f4",
+   "f7g6",
+   "f4g4",
+   "f8f1",
+   "g1f1"
+  ],
+  "san": [
+   "Rxf4",
+   "Qg6",
+   "Rg4",
+   "Rxf1+",
+   "Kxf1"
+  ],
+  "theme": "pin",
+  "rating": 1665,
+  "title": "Pinned and helpless",
+  "source": {
+   "name": "Lichess",
+   "id": "4syBi",
+   "url": "https://lichess.org/training/4syBi"
+  }
+ },
+ {
+  "id": "lichess-VDu2k",
+  "fen": "8/6k1/p4p2/1P3K2/P1Q2P1p/7P/6q1/8 b - - 1 48",
+  "moves": [
+   "g2g6",
+   "f5e6",
+   "g6f7",
+   "e6d6",
+   "f7c4"
+  ],
+  "san": [
+   "Qg6+",
+   "Ke6",
+   "Qf7+",
+   "Kd6",
+   "Qxc4"
+  ],
+  "theme": "skewer",
+  "rating": 1665,
+  "title": "Skewer along the line",
+  "source": {
+   "name": "Lichess",
+   "id": "VDu2k",
+   "url": "https://lichess.org/training/VDu2k"
+  }
+ },
+ {
+  "id": "lichess-x8V23",
+  "fen": "4r1k1/p2b4/1pnN3p/2p3pq/P3P3/BP2P1P1/2P2RQ1/6K1 b - - 7 34",
+  "moves": [
+   "h5d1",
+   "f2f1",
+   "d1d6"
+  ],
+  "san": [
+   "Qd1+",
+   "Rf1",
+   "Qxd6"
+  ],
+  "theme": "fork",
+  "rating": 1671,
+  "title": "Find the fork",
+  "source": {
+   "name": "Lichess",
+   "id": "x8V23",
+   "url": "https://lichess.org/training/x8V23"
+  }
+ },
+ {
+  "id": "lichess-nBQ1z",
+  "fen": "1r2rb2/1qk3p1/p3p1Q1/2p1P1B1/2Pp2P1/P2B3P/1P6/n4RK1 w - - 5 32",
+  "moves": [
+   "f1f7",
+   "c7b6",
+   "f7b7"
+  ],
+  "san": [
+   "Rf7+",
+   "Kb6",
+   "Rxb7+"
+  ],
+  "theme": "skewer",
+  "rating": 1674,
+  "title": "Find the skewer",
+  "source": {
+   "name": "Lichess",
+   "id": "nBQ1z",
+   "url": "https://lichess.org/training/nBQ1z"
+  }
+ },
+ {
+  "id": "lichess-zNrB3",
+  "fen": "r2qr1k1/ppp3pp/8/2b1np2/6b1/1P1P1NP1/PBP2P1P/R2QR1KB b - - 4 16",
+  "moves": [
+   "e5f3",
+   "h1f3",
+   "e8e1",
+   "d1e1",
+   "g4f3",
+   "e1e6",
+   "g8h8"
+  ],
+  "san": [
+   "Nxf3+",
+   "Bxf3",
+   "Rxe1+",
+   "Qxe1",
+   "Bxf3",
+   "Qe6+",
+   "Kh8"
+  ],
+  "theme": "discovered",
+  "rating": 1674,
+  "title": "Unleash the hidden piece",
+  "source": {
+   "name": "Lichess",
+   "id": "zNrB3",
+   "url": "https://lichess.org/training/zNrB3"
+  }
+ },
+ {
+  "id": "lichess-tb7sa",
+  "fen": "1kr5/pppQ3R/8/3p4/3n3p/P2q1P2/1P6/K1R5 w - - 6 28",
+  "moves": [
+   "d7c7",
+   "c8c7",
+   "h7h8",
+   "c7c8",
+   "c1c8"
+  ],
+  "san": [
+   "Qxc7+",
+   "Rxc7",
+   "Rh8+",
+   "Rc8",
+   "Rcxc8#"
+  ],
+  "theme": "mateIn3",
+  "rating": 1683,
+  "title": "Checkmate in three moves",
+  "source": {
+   "name": "Lichess",
+   "id": "tb7sa",
+   "url": "https://lichess.org/training/tb7sa"
+  }
+ },
+ {
+  "id": "lichess-6eu6g",
+  "fen": "2r3k1/4R1pp/p1pQ1pb1/3q4/8/2B2P1P/1P4P1/6K1 w - - 13 33",
+  "moves": [
+   "e7g7",
+   "g8g7",
+   "d6f6"
+  ],
+  "san": [
+   "Rxg7+",
+   "Kxg7",
+   "Qxf6+"
+  ],
+  "theme": "attraction",
+  "rating": 1688,
+  "title": "Bring the target closer",
+  "source": {
+   "name": "Lichess",
+   "id": "6eu6g",
+   "url": "https://lichess.org/training/6eu6g"
+  }
+ },
+ {
+  "id": "lichess-ZMIWn",
+  "fen": "3r2k1/2R2p2/p5p1/1p3q1p/1P2p2P/P3P1P1/2Q2PK1/8 b - - 4 31",
+  "moves": [
+   "f5f3",
+   "g2h2",
+   "d8d1",
+   "c7c8",
+   "g8h7",
+   "c2d1",
+   "f3d1"
+  ],
+  "san": [
+   "Qf3+",
+   "Kh2",
+   "Rd1",
+   "Rc8+",
+   "Kh7",
+   "Qxd1",
+   "Qxd1"
+  ],
+  "theme": "quiet",
+  "rating": 1688,
+  "title": "No check, no capture",
+  "source": {
+   "name": "Lichess",
+   "id": "ZMIWn",
+   "url": "https://lichess.org/training/ZMIWn"
+  }
+ },
+ {
+  "id": "lichess-C8LUI",
+  "fen": "3r1rk1/5p2/p5p1/3q3p/1p6/2PB3Q/PPKN4/6R1 w - - 0 34",
+  "moves": [
+   "g1g6",
+   "f7g6",
+   "d3c4",
+   "d5c4",
+   "d2c4"
+  ],
+  "san": [
+   "Rxg6+",
+   "fxg6",
+   "Bc4",
+   "Qxc4",
+   "Nxc4"
+  ],
+  "theme": "pin",
+  "rating": 1689,
+  "title": "Pin to win",
+  "source": {
+   "name": "Lichess",
+   "id": "C8LUI",
+   "url": "https://lichess.org/training/C8LUI"
+  }
+ },
+ {
+  "id": "lichess-SXqRY",
+  "fen": "2b2rk1/p5pp/3p1p2/2pN3r/2P1P3/1P1Q1PqP/P3R1P1/4R2K b - - 2 32",
+  "moves": [
+   "c8h3",
+   "h1g1",
+   "h3g2",
+   "e2g2",
+   "g3e1"
+  ],
+  "san": [
+   "Bxh3",
+   "Kg1",
+   "Bxg2",
+   "Rxg2",
+   "Qxe1+"
+  ],
+  "theme": "deflection",
+  "rating": 1694,
+  "title": "Pull the defender off",
+  "source": {
+   "name": "Lichess",
+   "id": "SXqRY",
+   "url": "https://lichess.org/training/SXqRY"
+  }
+ },
+ {
+  "id": "lichess-3oXzT",
+  "fen": "r1b2r2/3kpB2/2pp4/p5p1/3qP1P1/2N2QP1/PPP2R2/6K1 w - - 1 22",
+  "moves": [
+   "f7e6",
+   "d7e6",
+   "f3f8"
+  ],
+  "san": [
+   "Be6+",
+   "Kxe6",
+   "Qxf8"
+  ],
+  "theme": "discovered",
+  "rating": 1699,
+  "title": "Discovered attack",
+  "source": {
+   "name": "Lichess",
+   "id": "3oXzT",
+   "url": "https://lichess.org/training/3oXzT"
+  }
+ },
+ {
+  "id": "lichess-y4z0e",
+  "fen": "1r2k3/Q2R1pp1/2P1p1p1/8/1q6/1p5P/P4PP1/1K6 w - - 0 33",
+  "moves": [
+   "d7e7",
+   "b4e7",
+   "a7b8"
+  ],
+  "san": [
+   "Re7+",
+   "Qxe7",
+   "Qxb8+"
+  ],
+  "theme": "deflection",
+  "rating": 1699,
+  "title": "Remove the defender",
+  "source": {
+   "name": "Lichess",
+   "id": "y4z0e",
+   "url": "https://lichess.org/training/y4z0e"
+  }
+ },
+ {
+  "id": "lichess-huvR5",
+  "fen": "5r2/p3rk2/R4n2/2n3B1/2Pp4/6N1/P4PPP/6K1 w - - 0 25",
+  "moves": [
+   "a6f6",
+   "f7g8",
+   "f6f8",
+   "g8f8",
+   "g5e7"
+  ],
+  "san": [
+   "Rxf6+",
+   "Kg8",
+   "Rxf8+",
+   "Kxf8",
+   "Bxe7+"
+  ],
+  "theme": "discovered",
+  "rating": 1708,
+  "title": "Move one, attack with two",
+  "source": {
+   "name": "Lichess",
+   "id": "huvR5",
+   "url": "https://lichess.org/training/huvR5"
+  }
+ },
+ {
+  "id": "lichess-AatPy",
+  "fen": "rn3rk1/pp1qpp1p/6p1/2p1B3/3PR2Q/2P5/PP3PPP/R2K4 w - - 0 18",
+  "moves": [
+   "h4h7",
+   "g8h7",
+   "e4h4",
+   "h7g8",
+   "h4h8"
+  ],
+  "san": [
+   "Qxh7+",
+   "Kxh7",
+   "Rh4+",
+   "Kg8",
+   "Rh8#"
+  ],
+  "theme": "mateIn3",
+  "rating": 1724,
+  "title": "Forced mate in 3",
+  "source": {
+   "name": "Lichess",
+   "id": "AatPy",
+   "url": "https://lichess.org/training/AatPy"
+  }
+ },
+ {
+  "id": "lichess-q3d3r",
+  "fen": "r4r2/pbpn2kq/1p1pp3/5Pp1/3P2p1/2PB2P1/PPQN1P1N/4RRK1 b - - 0 17",
+  "moves": [
+   "h7h2",
+   "g1h2",
+   "f8h8",
+   "h2g1",
+   "h8h1"
+  ],
+  "san": [
+   "Qxh2+",
+   "Kxh2",
+   "Rh8+",
+   "Kg1",
+   "Rh1#"
+  ],
+  "theme": "sacrifice",
+  "rating": 1731,
+  "title": "Give material, get more",
+  "source": {
+   "name": "Lichess",
+   "id": "q3d3r",
+   "url": "https://lichess.org/training/q3d3r"
+  }
+ },
+ {
+  "id": "lichess-sW3zC",
+  "fen": "8/1r4kp/3p2p1/3N4/2P1pP2/5nPb/2Q5/7K b - - 4 37",
+  "moves": [
+   "h3g2",
+   "h1g2",
+   "f3e1",
+   "g2g1",
+   "e1c2"
+  ],
+  "san": [
+   "Bg2+",
+   "Kxg2",
+   "Ne1+",
+   "Kg1",
+   "Nxc2"
+  ],
+  "theme": "attraction",
+  "rating": 1740,
+  "title": "Lure it into the net",
+  "source": {
+   "name": "Lichess",
+   "id": "sW3zC",
+   "url": "https://lichess.org/training/sW3zC"
+  }
+ },
+ {
+  "id": "lichess-0h0jL",
+  "fen": "2rq2k1/3p1rpp/n7/p2PPB1P/1p5N/2p5/PP3Q2/2K3R1 w - - 0 26",
+  "moves": [
+   "f5h7",
+   "g8h7",
+   "f2f7",
+   "d8f8",
+   "f7g6"
+  ],
+  "san": [
+   "Bxh7+",
+   "Kxh7",
+   "Qxf7",
+   "Qf8",
+   "Qg6+"
+  ],
+  "theme": "deflection",
+  "rating": 1747,
+  "title": "Remove the defender",
+  "source": {
+   "name": "Lichess",
+   "id": "0h0jL",
+   "url": "https://lichess.org/training/0h0jL"
+  }
+ },
+ {
+  "id": "lichess-oLAC3",
+  "fen": "2r3rk/p2b1p2/7P/3P4/1q1b1p2/3B4/1P4Q1/1K4RR w - - 5 32",
+  "moves": [
+   "g2g7",
+   "g8g7",
+   "h6g7",
+   "h8g8",
+   "d3h7"
+  ],
+  "san": [
+   "Qg7+",
+   "Rxg7",
+   "hxg7+",
+   "Kg8",
+   "Bh7#"
+  ],
+  "theme": "mateIn3",
+  "rating": 1749,
+  "title": "Mate in three",
+  "source": {
+   "name": "Lichess",
+   "id": "oLAC3",
+   "url": "https://lichess.org/training/oLAC3"
+  }
+ },
+ {
+  "id": "lichess-tRZqb",
+  "fen": "r4r1R/p6R/2p1P1p1/1p1n1k2/P1p5/2P5/3B2P1/2K5 w - - 0 29",
+  "moves": [
+   "h8f8",
+   "a8f8",
+   "h7f7",
+   "f5e6",
+   "f7f8"
+  ],
+  "san": [
+   "Rxf8+",
+   "Rxf8",
+   "Rf7+",
+   "Kxe6",
+   "Rxf8"
+  ],
+  "theme": "attraction",
+  "rating": 1753,
+  "title": "Bring the target closer",
+  "source": {
+   "name": "Lichess",
+   "id": "tRZqb",
+   "url": "https://lichess.org/training/tRZqb"
+  }
+ },
+ {
+  "id": "lichess-hNG32",
+  "fen": "8/8/3n1K2/3B2P1/1k6/p7/8/8 b - - 0 64",
+  "moves": [
+   "d6c4",
+   "g5g6",
+   "a3a2",
+   "g6g7",
+   "a2a1q"
+  ],
+  "san": [
+   "Nc4",
+   "g6",
+   "a2",
+   "g7",
+   "a1=Q+"
+  ],
+  "theme": "quiet",
+  "rating": 1755,
+  "title": "Calm but deadly",
+  "source": {
+   "name": "Lichess",
+   "id": "hNG32",
+   "url": "https://lichess.org/training/hNG32"
+  }
+ },
+ {
+  "id": "lichess-mdGvm",
+  "fen": "3q1k2/p3b3/1pQ1R1r1/3p2p1/1P1P2Np/P2N1PnP/6P1/6K1 b - - 0 27",
+  "moves": [
+   "g3e2",
+   "g1f2",
+   "e2d4",
+   "e6g6",
+   "d4c6"
+  ],
+  "san": [
+   "Ne2+",
+   "Kf2",
+   "Nxd4",
+   "Rxg6",
+   "Nxc6"
+  ],
+  "theme": "fork",
+  "rating": 1758,
+  "title": "Fork and win",
+  "source": {
+   "name": "Lichess",
+   "id": "mdGvm",
+   "url": "https://lichess.org/training/mdGvm"
+  }
+ },
+ {
+  "id": "lichess-diUxS",
+  "fen": "8/8/8/P5kp/R4p2/1P2pP2/r7/4K3 b - - 2 56",
+  "moves": [
+   "a2a4",
+   "b3a4",
+   "h5h4",
+   "a5a6",
+   "h4h3",
+   "e1e2",
+   "h3h2",
+   "a6a7",
+   "h2h1q"
+  ],
+  "san": [
+   "Rxa4",
+   "bxa4",
+   "h4",
+   "a6",
+   "h3",
+   "Ke2",
+   "h2",
+   "a7",
+   "h1=Q"
+  ],
+  "theme": "quiet",
+  "rating": 1759,
+  "title": "Quiet killer",
+  "source": {
+   "name": "Lichess",
+   "id": "diUxS",
+   "url": "https://lichess.org/training/diUxS"
+  }
+ },
+ {
+  "id": "lichess-krx5a",
+  "fen": "1n6/1p2r3/2PN1kp1/1p3p2/3Pp3/4P1P1/8/R5K1 w - - 0 34",
+  "moves": [
+   "c6c7",
+   "e7c7",
+   "d6e8",
+   "f6f7",
+   "e8c7"
+  ],
+  "san": [
+   "c7",
+   "Rxc7",
+   "Ne8+",
+   "Kf7",
+   "Nxc7"
+  ],
+  "theme": "fork",
+  "rating": 1760,
+  "title": "Find the fork",
+  "source": {
+   "name": "Lichess",
+   "id": "krx5a",
+   "url": "https://lichess.org/training/krx5a"
+  }
+ },
+ {
+  "id": "lichess-NoIQt",
+  "fen": "rn1qkb1r/1b3pp1/p3B3/1p2P3/3N2Q1/2P5/P1P3pP/R1B1K2R w KQkq - 0 16",
+  "moves": [
+   "e6f7",
+   "e8f7",
+   "g4e6"
+  ],
+  "san": [
+   "Bxf7+",
+   "Kxf7",
+   "Qe6#"
+  ],
+  "theme": "mateIn2",
+  "rating": 1760,
+  "title": "Checkmate in two moves",
+  "source": {
+   "name": "Lichess",
+   "id": "NoIQt",
+   "url": "https://lichess.org/training/NoIQt"
+  }
+ },
+ {
+  "id": "lichess-Cbr5o",
+  "fen": "8/7r/4p1p1/4K1k1/8/8/8/5R2 w - - 0 62",
+  "moves": [
+   "f1g1",
+   "g5h6",
+   "e5f6",
+   "h6h5",
+   "g1h1",
+   "h5g4",
+   "h1h7"
+  ],
+  "san": [
+   "Rg1+",
+   "Kh6",
+   "Kf6",
+   "Kh5",
+   "Rh1+",
+   "Kg4",
+   "Rxh7"
+  ],
+  "theme": "skewer",
+  "rating": 1761,
+  "title": "X-ray attack",
+  "source": {
+   "name": "Lichess",
+   "id": "Cbr5o",
+   "url": "https://lichess.org/training/Cbr5o"
+  }
+ },
+ {
+  "id": "lichess-98Fum",
+  "fen": "8/8/6p1/p2k2Kp/Pp5P/1Pp3P1/2P5/8 b - - 8 48",
+  "moves": [
+   "d5e4",
+   "g5g6",
+   "e4e3",
+   "g6h5",
+   "e3d2",
+   "g3g4",
+   "d2c2"
+  ],
+  "san": [
+   "Ke4",
+   "Kxg6",
+   "Ke3",
+   "Kxh5",
+   "Kd2",
+   "g4",
+   "Kxc2"
+  ],
+  "theme": "sacrifice",
+  "rating": 1769,
+  "title": "The winning sacrifice",
+  "source": {
+   "name": "Lichess",
+   "id": "98Fum",
+   "url": "https://lichess.org/training/98Fum"
+  }
+ },
+ {
+  "id": "lichess-Z7RgI",
+  "fen": "2r5/3r1pkp/R1bB2p1/1p2p3/8/7P/1P3PP1/3R2K1 w - - 1 31",
+  "moves": [
+   "a6c6",
+   "c8c6",
+   "d6e5",
+   "g7f8",
+   "d1d7"
+  ],
+  "san": [
+   "Rxc6",
+   "Rxc6",
+   "Bxe5+",
+   "Kf8",
+   "Rxd7"
+  ],
+  "theme": "discovered",
+  "rating": 1777,
+  "title": "Open the line",
+  "source": {
+   "name": "Lichess",
+   "id": "Z7RgI",
+   "url": "https://lichess.org/training/Z7RgI"
+  }
+ },
+ {
+  "id": "lichess-9395v",
+  "fen": "r7/4prk1/2p3p1/p3P2Q/q2P3P/2p5/1P4R1/1K4N1 w - - 0 29",
+  "moves": [
+   "g2g6",
+   "g7f8",
+   "h5h8"
+  ],
+  "san": [
+   "Rxg6+",
+   "Kf8",
+   "Qh8#"
+  ],
+  "theme": "mateIn2",
+  "rating": 1778,
+  "title": "Mate in two",
+  "source": {
+   "name": "Lichess",
+   "id": "9395v",
+   "url": "https://lichess.org/training/9395v"
+  }
+ },
+ {
+  "id": "lichess-P7eKY",
+  "fen": "1r3k2/5pnQ/1pbqpbp1/p1p5/2PpBP2/3P4/1P1B2RP/4R2K w - - 8 31",
+  "moves": [
+   "e4c6",
+   "d6c6",
+   "h7h8",
+   "f8e7",
+   "h8b8"
+  ],
+  "san": [
+   "Bxc6",
+   "Qxc6",
+   "Qh8+",
+   "Ke7",
+   "Qxb8"
+  ],
+  "theme": "skewer",
+  "rating": 1778,
+  "title": "Find the skewer",
+  "source": {
+   "name": "Lichess",
+   "id": "P7eKY",
+   "url": "https://lichess.org/training/P7eKY"
+  }
+ },
+ {
+  "id": "lichess-tm2w3",
+  "fen": "r2qr1k1/2p2p1p/p4np1/bp4B1/8/PPp3QP/1P3PP1/R2R2K1 w - - 0 20",
+  "moves": [
+   "d1d8",
+   "a8d8",
+   "g5f6",
+   "c3c2",
+   "f6d8"
+  ],
+  "san": [
+   "Rxd8",
+   "Raxd8",
+   "Bxf6",
+   "c2",
+   "Bxd8"
+  ],
+  "theme": "attraction",
+  "rating": 1780,
+  "title": "Drag it onto the square",
+  "source": {
+   "name": "Lichess",
+   "id": "tm2w3",
+   "url": "https://lichess.org/training/tm2w3"
+  }
+ },
+ {
+  "id": "lichess-qn9td",
+  "fen": "3rkr2/pp3p1p/q1b1p2Q/7B/P1Pb4/1P6/6PP/RN3R1K w - - 3 20",
+  "moves": [
+   "h6e6"
+  ],
+  "san": [
+   "Qxe6#"
+  ],
+  "theme": "pin",
+  "rating": 1789,
+  "title": "Exploit the pin",
+  "source": {
+   "name": "Lichess",
+   "id": "qn9td",
+   "url": "https://lichess.org/training/qn9td"
+  }
+ },
+ {
+  "id": "lichess-lLn0m",
+  "fen": "r2qk2r/pQ2bp1p/4n2B/5p2/6p1/2N5/PP3PPP/R3NbK1 w kq - 0 17",
+  "moves": [
+   "b7c6",
+   "d8d7",
+   "c6a8"
+  ],
+  "san": [
+   "Qc6+",
+   "Qd7",
+   "Qxa8+"
+  ],
+  "theme": "deflection",
+  "rating": 1791,
+  "title": "Lure the guard away",
+  "source": {
+   "name": "Lichess",
+   "id": "lLn0m",
+   "url": "https://lichess.org/training/lLn0m"
+  }
+ },
+ {
+  "id": "lichess-wqZzO",
+  "fen": "r1b1k2r/1pqn1pp1/p2b3p/3pn1N1/P4Q2/3B4/1PP2PPP/R1B1R1K1 w kq - 0 16",
+  "moves": [
+   "f4f7",
+   "e8d8",
+   "g5e6"
+  ],
+  "san": [
+   "Qxf7+",
+   "Kd8",
+   "Ne6#"
+  ],
+  "theme": "mateIn2",
+  "rating": 1791,
+  "title": "Forced mate in 2",
+  "source": {
+   "name": "Lichess",
+   "id": "wqZzO",
+   "url": "https://lichess.org/training/wqZzO"
+  }
+ },
+ {
+  "id": "lichess-WgoD9",
+  "fen": "5rk1/1p3ppp/1p1Pp1b1/1N2n1q1/p1P5/2Q5/PP2B1PP/5RK1 w - - 0 23",
+  "moves": [
+   "h2h4",
+   "g5h4",
+   "c3e5"
+  ],
+  "san": [
+   "h4",
+   "Qxh4",
+   "Qxe5"
+  ],
+  "theme": "deflection",
+  "rating": 1797,
+  "title": "Deflect the defender",
+  "source": {
+   "name": "Lichess",
+   "id": "WgoD9",
+   "url": "https://lichess.org/training/WgoD9"
+  }
+ },
+ {
+  "id": "lichess-xL6c1",
+  "fen": "1r1r4/p6k/2p2Q2/2n2p2/2BP1q2/P5P1/P2R1P1P/2K4R b - - 0 28",
+  "moves": [
+   "f4d2",
+   "c1d2",
+   "c5e4",
+   "d2c1",
+   "e4f6"
+  ],
+  "san": [
+   "Qxd2+",
+   "Kxd2",
+   "Ne4+",
+   "Kc1",
+   "Nxf6"
+  ],
+  "theme": "sacrifice",
+  "rating": 1800,
+  "title": "Bold sacrifice",
+  "source": {
+   "name": "Lichess",
+   "id": "xL6c1",
+   "url": "https://lichess.org/training/xL6c1"
+  }
  },
  {
   "id": "p028",
@@ -813,5 +5519,2883 @@
   "theme": "mateIn3",
   "rating": 1800,
   "title": "Réti vs Tartakower"
+ },
+ {
+  "id": "lichess-lBons",
+  "fen": "8/1p6/5p2/p3p1K1/1pPpP1P1/1P1P1k2/P7/8 w - - 0 41",
+  "moves": [
+   "g5f6",
+   "f3e2",
+   "g4g5",
+   "e2d3",
+   "g5g6",
+   "d3e4",
+   "g6g7"
+  ],
+  "san": [
+   "Kxf6",
+   "Ke2",
+   "g5",
+   "Kxd3",
+   "g6",
+   "Kxe4",
+   "g7"
+  ],
+  "theme": "quiet",
+  "rating": 1801,
+  "title": "The quiet move",
+  "source": {
+   "name": "Lichess",
+   "id": "lBons",
+   "url": "https://lichess.org/training/lBons"
+  }
+ },
+ {
+  "id": "lichess-FJrtE",
+  "fen": "6k1/3b1pp1/4p2p/4q3/1Q1p2n1/2N5/P1r1BPPP/3RK2R b K - 1 19",
+  "moves": [
+   "d4c3",
+   "b4g4",
+   "d7b5",
+   "d1d8",
+   "g8h7"
+  ],
+  "san": [
+   "dxc3",
+   "Qxg4",
+   "Bb5",
+   "Rd8+",
+   "Kh7"
+  ],
+  "theme": "pin",
+  "rating": 1802,
+  "title": "Pinned and helpless",
+  "source": {
+   "name": "Lichess",
+   "id": "FJrtE",
+   "url": "https://lichess.org/training/FJrtE"
+  }
+ },
+ {
+  "id": "lichess-sbTjo",
+  "fen": "r3k1r1/1p1bqp2/1ppP4/7n/2B1P1pp/5N1P/PP1Q1PP1/R3R1K1 b q - 0 23",
+  "moves": [
+   "g4f3",
+   "d6e7",
+   "g8g2",
+   "g1h1",
+   "h5g3",
+   "f2g3",
+   "g2d2"
+  ],
+  "san": [
+   "gxf3",
+   "dxe7",
+   "Rxg2+",
+   "Kh1",
+   "Ng3+",
+   "fxg3",
+   "Rxd2"
+  ],
+  "theme": "discovered",
+  "rating": 1806,
+  "title": "Discovered attack",
+  "source": {
+   "name": "Lichess",
+   "id": "sbTjo",
+   "url": "https://lichess.org/training/sbTjo"
+  }
+ },
+ {
+  "id": "lichess-wwkyR",
+  "fen": "4r1kN/3b2pR/p3rp2/1p1p2p1/2qP1PP1/P1P5/2Q2K2/2R5 w - - 3 38",
+  "moves": [
+   "h7g7",
+   "g8g7",
+   "c2g6",
+   "g7h8",
+   "c1h1"
+  ],
+  "san": [
+   "Rxg7+",
+   "Kxg7",
+   "Qg6+",
+   "Kxh8",
+   "Rh1#"
+  ],
+  "theme": "mateIn3",
+  "rating": 1806,
+  "title": "Mate in three",
+  "source": {
+   "name": "Lichess",
+   "id": "wwkyR",
+   "url": "https://lichess.org/training/wwkyR"
+  }
+ },
+ {
+  "id": "lichess-7CZ8v",
+  "fen": "Q6r/2Q2pk1/6p1/2p4r/1p1p2q1/1P1P3P/2P3P1/R5RK b - - 0 42",
+  "moves": [
+   "h5h3",
+   "g2h3",
+   "g4h3",
+   "c7h2",
+   "h3h2"
+  ],
+  "san": [
+   "Rxh3+",
+   "gxh3",
+   "Qxh3+",
+   "Qh2",
+   "Qxh2#"
+  ],
+  "theme": "mateIn3",
+  "rating": 1814,
+  "title": "Three-move hunt",
+  "source": {
+   "name": "Lichess",
+   "id": "7CZ8v",
+   "url": "https://lichess.org/training/7CZ8v"
+  }
+ },
+ {
+  "id": "lichess-U0sjO",
+  "fen": "r5k1/ppp3p1/5n1p/2bNp2q/3nP1b1/3P1R1P/PPPB2P1/R2Q3K w - - 9 17",
+  "moves": [
+   "d5f6",
+   "g7f6",
+   "f3g3"
+  ],
+  "san": [
+   "Nxf6+",
+   "gxf6",
+   "Rg3"
+  ],
+  "theme": "pin",
+  "rating": 1817,
+  "title": "Pinned and helpless",
+  "source": {
+   "name": "Lichess",
+   "id": "U0sjO",
+   "url": "https://lichess.org/training/U0sjO"
+  }
+ },
+ {
+  "id": "lichess-MH4vs",
+  "fen": "4r2k/2p4p/4q1p1/p4b2/1p1bN3/1P5P/P1BQ1PP1/4R1K1 b - - 1 28",
+  "moves": [
+   "d4c3",
+   "d2d1",
+   "c3e1"
+  ],
+  "san": [
+   "Bc3",
+   "Qd1",
+   "Bxe1"
+  ],
+  "theme": "skewer",
+  "rating": 1819,
+  "title": "Find the skewer",
+  "source": {
+   "name": "Lichess",
+   "id": "MH4vs",
+   "url": "https://lichess.org/training/MH4vs"
+  }
+ },
+ {
+  "id": "lichess-2fkrA",
+  "fen": "3B4/5P2/p7/8/4K3/8/kp6/8 b - - 0 55",
+  "moves": [
+   "b2b1q",
+   "e4e5",
+   "b1b8",
+   "d8c7",
+   "b8c7"
+  ],
+  "san": [
+   "b1=Q+",
+   "Ke5",
+   "Qb8+",
+   "Bc7",
+   "Qxc7+"
+  ],
+  "theme": "fork",
+  "rating": 1830,
+  "title": "Double attack",
+  "source": {
+   "name": "Lichess",
+   "id": "2fkrA",
+   "url": "https://lichess.org/training/2fkrA"
+  }
+ },
+ {
+  "id": "lichess-2lNOT",
+  "fen": "r2q2rk/1pp2p1p/1p1p1n2/4pPB1/2B1P3/3P1P1b/PPPQ1R1K/R7 b - - 4 16",
+  "moves": [
+   "g8g5",
+   "d2g5",
+   "f6g4",
+   "g5g4",
+   "h3g4"
+  ],
+  "san": [
+   "Rxg5",
+   "Qxg5",
+   "Ng4+",
+   "Qxg4",
+   "Bxg4"
+  ],
+  "theme": "sacrifice",
+  "rating": 1833,
+  "title": "The winning sacrifice",
+  "source": {
+   "name": "Lichess",
+   "id": "2lNOT",
+   "url": "https://lichess.org/training/2lNOT"
+  }
+ },
+ {
+  "id": "lichess-pWI1H",
+  "fen": "8/7p/p1p4P/1p1k2p1/3P1pP1/1P1K1P2/P7/8 w - b6 0 44",
+  "moves": [
+   "b3b4",
+   "d5d6",
+   "d3e4",
+   "d6e6",
+   "a2a3",
+   "e6d6",
+   "e4f5"
+  ],
+  "san": [
+   "b4",
+   "Kd6",
+   "Ke4",
+   "Ke6",
+   "a3",
+   "Kd6",
+   "Kf5"
+  ],
+  "theme": "quiet",
+  "rating": 1837,
+  "title": "No check, no capture",
+  "source": {
+   "name": "Lichess",
+   "id": "pWI1H",
+   "url": "https://lichess.org/training/pWI1H"
+  }
+ },
+ {
+  "id": "lichess-9iUNj",
+  "fen": "k2r3r/pR4pp/2P1p3/3nq3/8/1Q5P/PP2b1P1/2R4K w - - 0 24",
+  "moves": [
+   "b7a7",
+   "a8a7",
+   "b3b7"
+  ],
+  "san": [
+   "Rxa7+",
+   "Kxa7",
+   "Qb7#"
+  ],
+  "theme": "attraction",
+  "rating": 1840,
+  "title": "Drag it onto the square",
+  "source": {
+   "name": "Lichess",
+   "id": "9iUNj",
+   "url": "https://lichess.org/training/9iUNj"
+  }
+ },
+ {
+  "id": "lichess-8vsBp",
+  "fen": "r1q1r1k1/pp1b1ppp/2p2nn1/6N1/5b2/1B5P/PPP1Q1P1/R1B2R1K w - - 2 22",
+  "moves": [
+   "b3f7",
+   "g8h8",
+   "f7e8",
+   "c8e8",
+   "e2e8",
+   "a8e8",
+   "c1f4"
+  ],
+  "san": [
+   "Bxf7+",
+   "Kh8",
+   "Bxe8",
+   "Qxe8",
+   "Qxe8+",
+   "Rxe8",
+   "Bxf4"
+  ],
+  "theme": "fork",
+  "rating": 1841,
+  "title": "Find the fork",
+  "source": {
+   "name": "Lichess",
+   "id": "8vsBp",
+   "url": "https://lichess.org/training/8vsBp"
+  }
+ },
+ {
+  "id": "lichess-mrWNG",
+  "fen": "r2q4/pp3r1k/1n3ppP/2N1p3/6Q1/3N3P/4PPK1/3R4 w - - 1 29",
+  "moves": [
+   "d3e5",
+   "f6e5",
+   "d1d8"
+  ],
+  "san": [
+   "Nxe5",
+   "fxe5",
+   "Rxd8"
+  ],
+  "theme": "discovered",
+  "rating": 1842,
+  "title": "Open the line",
+  "source": {
+   "name": "Lichess",
+   "id": "mrWNG",
+   "url": "https://lichess.org/training/mrWNG"
+  }
+ },
+ {
+  "id": "lichess-plTlg",
+  "fen": "8/p4k2/1p5q/3Nbn2/2p1b1Q1/8/PP4PP/5R1K w - - 1 37",
+  "moves": [
+   "f1f5",
+   "e4f5",
+   "g4f5",
+   "f7g8",
+   "d5e7",
+   "g8g7",
+   "f5e5"
+  ],
+  "san": [
+   "Rxf5+",
+   "Bxf5",
+   "Qxf5+",
+   "Kg8",
+   "Ne7+",
+   "Kg7",
+   "Qxe5+"
+  ],
+  "theme": "fork",
+  "rating": 1844,
+  "title": "Find the fork",
+  "source": {
+   "name": "Lichess",
+   "id": "plTlg",
+   "url": "https://lichess.org/training/plTlg"
+  }
+ },
+ {
+  "id": "lichess-EsEqx",
+  "fen": "k3q3/p4ppr/2n2np1/8/2p2B2/3r1QP1/6PP/1R3RK1 w - - 2 28",
+  "moves": [
+   "f3c6",
+   "e8c6",
+   "b1b8"
+  ],
+  "san": [
+   "Qxc6+",
+   "Qxc6",
+   "Rb8#"
+  ],
+  "theme": "mateIn2",
+  "rating": 1845,
+  "title": "Two-move finish",
+  "source": {
+   "name": "Lichess",
+   "id": "EsEqx",
+   "url": "https://lichess.org/training/EsEqx"
+  }
+ },
+ {
+  "id": "lichess-8pLLw",
+  "fen": "8/7p/4b1pP/5kP1/7K/1B6/8/8 w - - 7 70",
+  "moves": [
+   "b3c2",
+   "f5f4",
+   "c2g6"
+  ],
+  "san": [
+   "Bc2+",
+   "Kf4",
+   "Bxg6"
+  ],
+  "theme": "deflection",
+  "rating": 1853,
+  "title": "Lure the guard away",
+  "source": {
+   "name": "Lichess",
+   "id": "8pLLw",
+   "url": "https://lichess.org/training/8pLLw"
+  }
+ },
+ {
+  "id": "lichess-b2WJF",
+  "fen": "8/1q3p1k/p1R1b1pp/4P3/3Q4/P3P3/1rR3PP/6K1 b - - 1 37",
+  "moves": [
+   "b2c2",
+   "c6c2",
+   "b7b1",
+   "g1f2",
+   "b1c2"
+  ],
+  "san": [
+   "Rxc2",
+   "Rxc2",
+   "Qb1+",
+   "Kf2",
+   "Qxc2+"
+  ],
+  "theme": "attraction",
+  "rating": 1854,
+  "title": "Drag it onto the square",
+  "source": {
+   "name": "Lichess",
+   "id": "b2WJF",
+   "url": "https://lichess.org/training/b2WJF"
+  }
+ },
+ {
+  "id": "lichess-1zoCe",
+  "fen": "r1b2rk1/3p1Npp/p1p1p3/3nP3/8/q2BP3/P5PP/3Q1RK1 w - - 1 17",
+  "moves": [
+   "d3h7",
+   "g8h7",
+   "d1h5",
+   "h7g8",
+   "h5h8"
+  ],
+  "san": [
+   "Bxh7+",
+   "Kxh7",
+   "Qh5+",
+   "Kg8",
+   "Qh8#"
+  ],
+  "theme": "mateIn3",
+  "rating": 1862,
+  "title": "Mate in three",
+  "source": {
+   "name": "Lichess",
+   "id": "1zoCe",
+   "url": "https://lichess.org/training/1zoCe"
+  }
+ },
+ {
+  "id": "lichess-FCJQZ",
+  "fen": "r5k1/pp1b1qb1/5pQB/2pPp2P/8/4R3/PP3PP1/6K1 w - - 2 25",
+  "moves": [
+   "e3g3",
+   "f7g6",
+   "g3g6"
+  ],
+  "san": [
+   "Rg3",
+   "Qxg6",
+   "Rxg6"
+  ],
+  "theme": "quiet",
+  "rating": 1868,
+  "title": "The quiet move",
+  "source": {
+   "name": "Lichess",
+   "id": "FCJQZ",
+   "url": "https://lichess.org/training/FCJQZ"
+  }
+ },
+ {
+  "id": "lichess-FdVAK",
+  "fen": "3r1rk1/5p1p/p3b1p1/1p2q3/nP5Q/B2B4/P4PPP/3R1RK1 w - - 0 28",
+  "moves": [
+   "d3g6",
+   "h7g6",
+   "d1d8",
+   "f8d8",
+   "h4d8"
+  ],
+  "san": [
+   "Bxg6",
+   "hxg6",
+   "Rxd8",
+   "Rxd8",
+   "Qxd8+"
+  ],
+  "theme": "discovered",
+  "rating": 1874,
+  "title": "Discovered attack",
+  "source": {
+   "name": "Lichess",
+   "id": "FdVAK",
+   "url": "https://lichess.org/training/FdVAK"
+  }
+ },
+ {
+  "id": "lichess-sL5wM",
+  "fen": "2r2k2/2p2pp1/p6p/p2NP2P/P3Q3/q1p2KR1/5P2/8 b - - 7 37",
+  "moves": [
+   "c3c2",
+   "f3g2",
+   "a3g3",
+   "f2g3",
+   "c2c1q",
+   "e4h7",
+   "c1d2"
+  ],
+  "san": [
+   "c2+",
+   "Kg2",
+   "Qxg3+",
+   "fxg3",
+   "c1=Q",
+   "Qh7",
+   "Qd2+"
+  ],
+  "theme": "discovered",
+  "rating": 1885,
+  "title": "Move one, attack with two",
+  "source": {
+   "name": "Lichess",
+   "id": "sL5wM",
+   "url": "https://lichess.org/training/sL5wM"
+  }
+ },
+ {
+  "id": "lichess-STro2",
+  "fen": "5b2/pbk4p/8/1p1rpN2/2p4P/P7/1P2BPr1/R2R1K2 w - - 1 28",
+  "moves": [
+   "d1d5",
+   "b7d5",
+   "f5e3",
+   "g2h2",
+   "e3d5"
+  ],
+  "san": [
+   "Rxd5",
+   "Bxd5",
+   "Ne3",
+   "Rh2",
+   "Nxd5+"
+  ],
+  "theme": "fork",
+  "rating": 1886,
+  "title": "Two targets at once",
+  "source": {
+   "name": "Lichess",
+   "id": "STro2",
+   "url": "https://lichess.org/training/STro2"
+  }
+ },
+ {
+  "id": "lichess-iUW1M",
+  "fen": "k6r/1R6/p1P1np2/P1q1p3/1B2P3/3P1NPr/5Q1P/4K3 b - - 4 31",
+  "moves": [
+   "c5c1",
+   "e1e2",
+   "e6d4",
+   "f3d4",
+   "h3h2"
+  ],
+  "san": [
+   "Qc1+",
+   "Ke2",
+   "Nd4+",
+   "Nxd4",
+   "Rxh2"
+  ],
+  "theme": "deflection",
+  "rating": 1887,
+  "title": "Lure the guard away",
+  "source": {
+   "name": "Lichess",
+   "id": "iUW1M",
+   "url": "https://lichess.org/training/iUW1M"
+  }
+ },
+ {
+  "id": "lichess-PbC8J",
+  "fen": "r4r2/1b4pk/2n1p2p/2PpPq1B/5P1Q/Pp2n3/1P2N3/2K3RR w - - 3 28",
+  "moves": [
+   "h5g6",
+   "f5g6",
+   "g1g6",
+   "h7g6",
+   "h4g3",
+   "g6h7",
+   "g3e3"
+  ],
+  "san": [
+   "Bg6+",
+   "Qxg6",
+   "Rxg6",
+   "Kxg6",
+   "Qg3+",
+   "Kh7",
+   "Qxe3"
+  ],
+  "theme": "attraction",
+  "rating": 1894,
+  "title": "Drag it onto the square",
+  "source": {
+   "name": "Lichess",
+   "id": "PbC8J",
+   "url": "https://lichess.org/training/PbC8J"
+  }
+ },
+ {
+  "id": "lichess-MMGj7",
+  "fen": "r5k1/p4qp1/1p2p3/2p3Q1/4Pr2/P1B2p1P/1PP2Pn1/4R1KB w - - 1 29",
+  "moves": [
+   "h1g2",
+   "f3g2",
+   "c3g7",
+   "f7g7",
+   "g5f4"
+  ],
+  "san": [
+   "Bxg2",
+   "fxg2",
+   "Bxg7",
+   "Qxg7",
+   "Qxf4"
+  ],
+  "theme": "deflection",
+  "rating": 1899,
+  "title": "Deflect the defender",
+  "source": {
+   "name": "Lichess",
+   "id": "MMGj7",
+   "url": "https://lichess.org/training/MMGj7"
+  }
+ },
+ {
+  "id": "lichess-iHcuh",
+  "fen": "2k2r2/1pp5/p3p3/PP1p4/3P2q1/2P2rPp/RR3P1K/5Q2 b - - 5 27",
+  "moves": [
+   "f3g3",
+   "f2g3",
+   "f8f1"
+  ],
+  "san": [
+   "Rxg3",
+   "fxg3",
+   "Rxf1"
+  ],
+  "theme": "discovered",
+  "rating": 1904,
+  "title": "Open the line",
+  "source": {
+   "name": "Lichess",
+   "id": "iHcuh",
+   "url": "https://lichess.org/training/iHcuh"
+  }
+ },
+ {
+  "id": "lichess-7bTRm",
+  "fen": "4r1k1/pp2q2p/2p2Q2/5bp1/2P1B3/1P2K2P/PB4P1/R6R b - - 0 24",
+  "moves": [
+   "e7e4",
+   "e3f2",
+   "e4e3",
+   "f2f1",
+   "f5d3"
+  ],
+  "san": [
+   "Qxe4+",
+   "Kf2",
+   "Qe3+",
+   "Kf1",
+   "Bd3#"
+  ],
+  "theme": "mateIn3",
+  "rating": 1914,
+  "title": "Three-move hunt",
+  "source": {
+   "name": "Lichess",
+   "id": "7bTRm",
+   "url": "https://lichess.org/training/7bTRm"
+  }
+ },
+ {
+  "id": "lichess-xQBXd",
+  "fen": "3r3r/4Q3/4p1k1/4Pq1p/2P3p1/8/PP3P1P/3R1R1K b - - 1 33",
+  "moves": [
+   "d8d1",
+   "f1d1",
+   "f5f3",
+   "h1g1",
+   "f3d1"
+  ],
+  "san": [
+   "Rxd1",
+   "Rxd1",
+   "Qf3+",
+   "Kg1",
+   "Qxd1+"
+  ],
+  "theme": "fork",
+  "rating": 1919,
+  "title": "Fork and win",
+  "source": {
+   "name": "Lichess",
+   "id": "xQBXd",
+   "url": "https://lichess.org/training/xQBXd"
+  }
+ },
+ {
+  "id": "lichess-MWan8",
+  "fen": "4rk2/p2q4/4rBQp/2p4n/3ppP2/3P3P/PP4P1/4R1K1 w - - 1 29",
+  "moves": [
+   "g6h6",
+   "f8f7",
+   "h6h7",
+   "f7f6",
+   "h7d7"
+  ],
+  "san": [
+   "Qxh6+",
+   "Kf7",
+   "Qh7+",
+   "Kxf6",
+   "Qxd7"
+  ],
+  "theme": "skewer",
+  "rating": 1921,
+  "title": "X-ray attack",
+  "source": {
+   "name": "Lichess",
+   "id": "MWan8",
+   "url": "https://lichess.org/training/MWan8"
+  }
+ },
+ {
+  "id": "lichess-TMKK1",
+  "fen": "5Q2/5P1k/1p5p/p1p4B/3qp3/1K6/PP6/R7 b - - 0 38",
+  "moves": [
+   "d4d3",
+   "b3a4",
+   "d3c4",
+   "b2b4",
+   "c4b4"
+  ],
+  "san": [
+   "Qd3+",
+   "Ka4",
+   "Qc4+",
+   "b4",
+   "Qxb4#"
+  ],
+  "theme": "mateIn3",
+  "rating": 1921,
+  "title": "Mate in three",
+  "source": {
+   "name": "Lichess",
+   "id": "TMKK1",
+   "url": "https://lichess.org/training/TMKK1"
+  }
+ },
+ {
+  "id": "lichess-o48LU",
+  "fen": "6r1/3k3r/2p1p3/5p2/3Q4/P4P1q/2PP1RP1/1R4K1 b - - 4 31",
+  "moves": [
+   "d7c8",
+   "g1f1",
+   "h3h1",
+   "f1e2",
+   "h1b1"
+  ],
+  "san": [
+   "Kc8",
+   "Kf1",
+   "Qh1+",
+   "Ke2",
+   "Qxb1"
+  ],
+  "theme": "skewer",
+  "rating": 1925,
+  "title": "Skewer along the line",
+  "source": {
+   "name": "Lichess",
+   "id": "o48LU",
+   "url": "https://lichess.org/training/o48LU"
+  }
+ },
+ {
+  "id": "lichess-oQfGf",
+  "fen": "4q2k/6p1/p2p3p/1p1Q4/P7/4P3/1r1n2PP/R2R2K1 b - - 4 28",
+  "moves": [
+   "e8e3",
+   "g1h1",
+   "d2e4",
+   "d1f1",
+   "e4f2"
+  ],
+  "san": [
+   "Qxe3+",
+   "Kh1",
+   "Ne4",
+   "Rf1",
+   "Nf2+"
+  ],
+  "theme": "quiet",
+  "rating": 1927,
+  "title": "Quiet killer",
+  "source": {
+   "name": "Lichess",
+   "id": "oQfGf",
+   "url": "https://lichess.org/training/oQfGf"
+  }
+ },
+ {
+  "id": "lichess-ZToWP",
+  "fen": "2r2r1k/pb2bppB/1p6/3p3Q/1Pq5/P3PN2/5PPP/2nR1K2 w - - 2 23",
+  "moves": [
+   "h7d3",
+   "h8g8",
+   "h5h7"
+  ],
+  "san": [
+   "Bd3+",
+   "Kg8",
+   "Qh7#"
+  ],
+  "theme": "mateIn2",
+  "rating": 1927,
+  "title": "Mate in two",
+  "source": {
+   "name": "Lichess",
+   "id": "ZToWP",
+   "url": "https://lichess.org/training/ZToWP"
+  }
+ },
+ {
+  "id": "lichess-1VEwT",
+  "fen": "2kr1b1r/1ppbq1p1/p2p3n/1N1Pp3/P1P1Pp1n/1Q1B1p2/1P1B1P2/2KR3R w - - 2 18",
+  "moves": [
+   "b5a7",
+   "c8b8",
+   "a7c6",
+   "d7c6",
+   "d5c6",
+   "b7b6",
+   "a4a5",
+   "e7e8",
+   "a5b6",
+   "e8c6",
+   "b6c7"
+  ],
+  "san": [
+   "Na7+",
+   "Kb8",
+   "Nc6+",
+   "Bxc6",
+   "dxc6",
+   "b6",
+   "a5",
+   "Qe8",
+   "axb6",
+   "Qxc6",
+   "bxc7+"
+  ],
+  "theme": "pin",
+  "rating": 1931,
+  "title": "Pinned and helpless",
+  "source": {
+   "name": "Lichess",
+   "id": "1VEwT",
+   "url": "https://lichess.org/training/1VEwT"
+  }
+ },
+ {
+  "id": "lichess-uss0D",
+  "fen": "3r4/2k2r1p/p1p1n1pP/PpP1P3/1P1pKPR1/3R4/4B3/8 b - - 4 48",
+  "moves": [
+   "f7f4",
+   "g4f4",
+   "e6g5"
+  ],
+  "san": [
+   "Rxf4+",
+   "Rxf4",
+   "Ng5#"
+  ],
+  "theme": "mateIn2",
+  "rating": 1936,
+  "title": "Forced mate in 2",
+  "source": {
+   "name": "Lichess",
+   "id": "uss0D",
+   "url": "https://lichess.org/training/uss0D"
+  }
+ },
+ {
+  "id": "lichess-Lgoun",
+  "fen": "5rk1/1p4p1/p1p4p/P6q/7R/3P2Pb/1PPQ2BP/7K b - - 4 28",
+  "moves": [
+   "h3g2",
+   "h1g2",
+   "h5f3"
+  ],
+  "san": [
+   "Bxg2+",
+   "Kxg2",
+   "Qf3+"
+  ],
+  "theme": "attraction",
+  "rating": 1940,
+  "title": "Drag it onto the square",
+  "source": {
+   "name": "Lichess",
+   "id": "Lgoun",
+   "url": "https://lichess.org/training/Lgoun"
+  }
+ },
+ {
+  "id": "lichess-TIsxC",
+  "fen": "r3kb1r/1b1n1ppp/p3pn2/1p2N3/3q4/P1NB3P/1P3PP1/R1BQ1RK1 w kq - 0 13",
+  "moves": [
+   "e5f7",
+   "e8f7",
+   "d3g6",
+   "h7g6",
+   "d1d4"
+  ],
+  "san": [
+   "Nxf7",
+   "Kxf7",
+   "Bg6+",
+   "hxg6",
+   "Qxd4"
+  ],
+  "theme": "sacrifice",
+  "rating": 1942,
+  "title": "Give material, get more",
+  "source": {
+   "name": "Lichess",
+   "id": "TIsxC",
+   "url": "https://lichess.org/training/TIsxC"
+  }
+ },
+ {
+  "id": "lichess-25s5G",
+  "fen": "2r1k3/p5RR/2p2r2/1n6/8/4PP2/5P1P/5K2 w - - 7 33",
+  "moves": [
+   "g7g8",
+   "f6f8",
+   "g8f8",
+   "e8f8",
+   "h7h8",
+   "f8f7",
+   "h8c8"
+  ],
+  "san": [
+   "Rg8+",
+   "Rf8",
+   "Rxf8+",
+   "Kxf8",
+   "Rh8+",
+   "Kf7",
+   "Rxc8"
+  ],
+  "theme": "skewer",
+  "rating": 1943,
+  "title": "Skewer along the line",
+  "source": {
+   "name": "Lichess",
+   "id": "25s5G",
+   "url": "https://lichess.org/training/25s5G"
+  }
+ },
+ {
+  "id": "lichess-58mXl",
+  "fen": "rnb1r1k1/pp3qpp/8/3p4/5Q2/5N2/PB3PPP/4RK1R w - - 5 16",
+  "moves": [
+   "f4f7",
+   "g8f7",
+   "f3g5",
+   "f7g6",
+   "e1e8"
+  ],
+  "san": [
+   "Qxf7+",
+   "Kxf7",
+   "Ng5+",
+   "Kg6",
+   "Rxe8"
+  ],
+  "theme": "attraction",
+  "rating": 1945,
+  "title": "Lure it into the net",
+  "source": {
+   "name": "Lichess",
+   "id": "58mXl",
+   "url": "https://lichess.org/training/58mXl"
+  }
+ },
+ {
+  "id": "lichess-S4nUD",
+  "fen": "3r2k1/1p4P1/p4pR1/1b6/8/4B2P/5PQ1/q4BK1 b - - 2 35",
+  "moves": [
+   "b5f1",
+   "g2f1",
+   "d8d1",
+   "f1d1",
+   "a1d1"
+  ],
+  "san": [
+   "Bxf1",
+   "Qxf1",
+   "Rd1",
+   "Qxd1",
+   "Qxd1+"
+  ],
+  "theme": "pin",
+  "rating": 1949,
+  "title": "Exploit the pin",
+  "source": {
+   "name": "Lichess",
+   "id": "S4nUD",
+   "url": "https://lichess.org/training/S4nUD"
+  }
+ },
+ {
+  "id": "lichess-ExAMs",
+  "fen": "5r1k/p4ppp/1p3n2/3pr3/4q3/1BP1PRQ1/PP4PP/5RK1 w - - 3 23",
+  "moves": [
+   "b3c2",
+   "e4c2",
+   "g3e5"
+  ],
+  "san": [
+   "Bc2",
+   "Qxc2",
+   "Qxe5"
+  ],
+  "theme": "deflection",
+  "rating": 1952,
+  "title": "Deflect the defender",
+  "source": {
+   "name": "Lichess",
+   "id": "ExAMs",
+   "url": "https://lichess.org/training/ExAMs"
+  }
+ },
+ {
+  "id": "lichess-xUbVo",
+  "fen": "8/2R4p/1n1p1p1k/5Pp1/2BPr3/5N2/1r5P/7K w - - 1 35",
+  "moves": [
+   "c4g8",
+   "h6h5",
+   "h2h3",
+   "e4e1",
+   "f3e1"
+  ],
+  "san": [
+   "Bg8",
+   "Kh5",
+   "h3",
+   "Re1+",
+   "Nxe1"
+  ],
+  "theme": "quiet",
+  "rating": 1957,
+  "title": "The quiet move",
+  "source": {
+   "name": "Lichess",
+   "id": "xUbVo",
+   "url": "https://lichess.org/training/xUbVo"
+  }
+ },
+ {
+  "id": "lichess-oV1o6",
+  "fen": "3r2k1/2RP2pp/1p2pp1b/8/1P2qP1P/P2R2Q1/5P1K/8 b - - 0 40",
+  "moves": [
+   "h6f4",
+   "c7c8",
+   "f4g3",
+   "d3g3",
+   "e4h4",
+   "h2g1",
+   "f6f5",
+   "c8d8",
+   "h4d8"
+  ],
+  "san": [
+   "Bxf4",
+   "Rc8",
+   "Bxg3+",
+   "Rxg3",
+   "Qxh4+",
+   "Kg1",
+   "f5",
+   "Rxd8+",
+   "Qxd8"
+  ],
+  "theme": "pin",
+  "rating": 1958,
+  "title": "Pinned and helpless",
+  "source": {
+   "name": "Lichess",
+   "id": "oV1o6",
+   "url": "https://lichess.org/training/oV1o6"
+  }
+ },
+ {
+  "id": "lichess-QzjhM",
+  "fen": "2kn1R1r/1p4q1/p1p1p3/P1PpP3/3P2p1/2P3p1/2NBQ1P1/1R4K1 b - - 0 27",
+  "moves": [
+   "h8h1",
+   "g1h1",
+   "g7h7",
+   "d2h6",
+   "h7h6",
+   "h1g1",
+   "h6h2",
+   "g1f1",
+   "h2h1"
+  ],
+  "san": [
+   "Rh1+",
+   "Kxh1",
+   "Qh7+",
+   "Bh6",
+   "Qxh6+",
+   "Kg1",
+   "Qh2+",
+   "Kf1",
+   "Qh1#"
+  ],
+  "theme": "fork",
+  "rating": 1961,
+  "title": "Double attack",
+  "source": {
+   "name": "Lichess",
+   "id": "QzjhM",
+   "url": "https://lichess.org/training/QzjhM"
+  }
+ },
+ {
+  "id": "lichess-348V0",
+  "fen": "8/1p4p1/1PkpBp1p/P1r1bP2/1K6/3R2P1/7P/8 w - - 1 46",
+  "moves": [
+   "e6d5",
+   "c5d5",
+   "d3d5",
+   "c6d5",
+   "a5a6",
+   "b7a6",
+   "b6b7",
+   "d5e4",
+   "b7b8q"
+  ],
+  "san": [
+   "Bd5+",
+   "Rxd5",
+   "Rxd5",
+   "Kxd5",
+   "a6",
+   "bxa6",
+   "b7",
+   "Ke4",
+   "b8=Q"
+  ],
+  "theme": "sacrifice",
+  "rating": 1964,
+  "title": "The winning sacrifice",
+  "source": {
+   "name": "Lichess",
+   "id": "348V0",
+   "url": "https://lichess.org/training/348V0"
+  }
+ },
+ {
+  "id": "lichess-Axq9M",
+  "fen": "8/8/5ppp/4k3/2p1P1P1/4K2P/1P6/8 b - g3 0 45",
+  "moves": [
+   "g6g5",
+   "e3f3",
+   "e5d4",
+   "f3e2",
+   "d4e4"
+  ],
+  "san": [
+   "g5",
+   "Kf3",
+   "Kd4",
+   "Ke2",
+   "Kxe4"
+  ],
+  "theme": "quiet",
+  "rating": 1965,
+  "title": "Calm but deadly",
+  "source": {
+   "name": "Lichess",
+   "id": "Axq9M",
+   "url": "https://lichess.org/training/Axq9M"
+  }
+ },
+ {
+  "id": "lichess-r4MCH",
+  "fen": "5rk1/p2qb1pp/1p6/1Pp1p3/P1Pp2n1/B2P2PP/5PK1/R2Q1R2 b - - 0 23",
+  "moves": [
+   "f8f2",
+   "f1f2",
+   "g4e3",
+   "g2h2",
+   "e3d1"
+  ],
+  "san": [
+   "Rxf2+",
+   "Rxf2",
+   "Ne3+",
+   "Kh2",
+   "Nxd1"
+  ],
+  "theme": "sacrifice",
+  "rating": 1970,
+  "title": "Bold sacrifice",
+  "source": {
+   "name": "Lichess",
+   "id": "r4MCH",
+   "url": "https://lichess.org/training/r4MCH"
+  }
+ },
+ {
+  "id": "lichess-A60PN",
+  "fen": "r3kb1r/6p1/p1Pp2q1/4p1n1/4P2p/1B1PR3/PP3P1N/R2Q2K1 b kq - 0 22",
+  "moves": [
+   "g5h3",
+   "g1f1",
+   "g6g1",
+   "f1e2",
+   "g1f2"
+  ],
+  "san": [
+   "Nh3+",
+   "Kf1",
+   "Qg1+",
+   "Ke2",
+   "Qxf2#"
+  ],
+  "theme": "mateIn3",
+  "rating": 1971,
+  "title": "Checkmate in three moves",
+  "source": {
+   "name": "Lichess",
+   "id": "A60PN",
+   "url": "https://lichess.org/training/A60PN"
+  }
+ },
+ {
+  "id": "lichess-wtgWa",
+  "fen": "6k1/5Np1/1p2Q2p/3n4/2pq4/7P/1P3PPK/8 w - - 0 37",
+  "moves": [
+   "f7g5",
+   "g8h8",
+   "e6c8"
+  ],
+  "san": [
+   "Ng5+",
+   "Kh8",
+   "Qc8#"
+  ],
+  "theme": "mateIn2",
+  "rating": 1972,
+  "title": "Mate in two",
+  "source": {
+   "name": "Lichess",
+   "id": "wtgWa",
+   "url": "https://lichess.org/training/wtgWa"
+  }
+ },
+ {
+  "id": "lichess-VKlKt",
+  "fen": "1r5k/p5pp/5p2/5R1q/3PQ1n1/4P1P1/Pr2N1B1/4RK2 b - - 6 26",
+  "moves": [
+   "h5f5",
+   "e4f5",
+   "g4e3",
+   "f1f2",
+   "e3f5"
+  ],
+  "san": [
+   "Qxf5+",
+   "Qxf5",
+   "Nxe3+",
+   "Kf2",
+   "Nxf5"
+  ],
+  "theme": "fork",
+  "rating": 1983,
+  "title": "Two targets at once",
+  "source": {
+   "name": "Lichess",
+   "id": "VKlKt",
+   "url": "https://lichess.org/training/VKlKt"
+  }
+ },
+ {
+  "id": "lichess-149qX",
+  "fen": "5rk1/p2q2pp/1p3p2/3p1p2/1PrQN2N/P5PP/4PPB1/6K1 w - - 1 24",
+  "moves": [
+   "e4f6",
+   "f8f6",
+   "g2d5",
+   "g8f8",
+   "d4c4"
+  ],
+  "san": [
+   "Nxf6+",
+   "Rxf6",
+   "Bxd5+",
+   "Kf8",
+   "Qxc4"
+  ],
+  "theme": "fork",
+  "rating": 1987,
+  "title": "Find the fork",
+  "source": {
+   "name": "Lichess",
+   "id": "149qX",
+   "url": "https://lichess.org/training/149qX"
+  }
+ },
+ {
+  "id": "lichess-H3iMm",
+  "fen": "7k/1b1R2p1/p3Qp1p/1p6/5p1N/P6P/1Pq2bP1/7K w - - 0 32",
+  "moves": [
+   "d7d8",
+   "h8h7",
+   "e6g8"
+  ],
+  "san": [
+   "Rd8+",
+   "Kh7",
+   "Qg8#"
+  ],
+  "theme": "mateIn2",
+  "rating": 1992,
+  "title": "Two-move finish",
+  "source": {
+   "name": "Lichess",
+   "id": "H3iMm",
+   "url": "https://lichess.org/training/H3iMm"
+  }
+ },
+ {
+  "id": "lichess-srxRY",
+  "fen": "r4rk1/pp4p1/1nnp3p/2P1p2q/8/2P1BNPb/PP1Q1PBP/R4RK1 b - - 0 18",
+  "moves": [
+   "h3g2",
+   "g1g2",
+   "h5f3"
+  ],
+  "san": [
+   "Bxg2",
+   "Kxg2",
+   "Qxf3+"
+  ],
+  "theme": "attraction",
+  "rating": 1996,
+  "title": "Attraction",
+  "source": {
+   "name": "Lichess",
+   "id": "srxRY",
+   "url": "https://lichess.org/training/srxRY"
+  }
+ },
+ {
+  "id": "lichess-R2EZO",
+  "fen": "r2r1k2/pbq2ppQ/1p2p3/1Bp5/3b2N1/2P4P/PP3PP1/3R1RK1 b - - 0 22",
+  "moves": [
+   "c7g3",
+   "h7h8",
+   "f8e7",
+   "h8h4",
+   "g3h4"
+  ],
+  "san": [
+   "Qg3",
+   "Qh8+",
+   "Ke7",
+   "Qh4+",
+   "Qxh4"
+  ],
+  "theme": "pin",
+  "rating": 1997,
+  "title": "Use the pin",
+  "source": {
+   "name": "Lichess",
+   "id": "R2EZO",
+   "url": "https://lichess.org/training/R2EZO"
+  }
+ },
+ {
+  "id": "lichess-Rl0bg",
+  "fen": "r4r1k/ppq1b1pp/6p1/3p4/3P2n1/1B1Q1N1P/PPP3P1/R4RK1 b - - 0 19",
+  "moves": [
+   "f8f3",
+   "f1f3",
+   "c7h2",
+   "g1f1",
+   "h2h1",
+   "f1e2",
+   "h1g2",
+   "e2d1",
+   "g4f2",
+   "f3f2",
+   "g2f2"
+  ],
+  "san": [
+   "Rxf3",
+   "Rxf3",
+   "Qh2+",
+   "Kf1",
+   "Qh1+",
+   "Ke2",
+   "Qxg2+",
+   "Kd1",
+   "Nf2+",
+   "Rxf2",
+   "Qxf2"
+  ],
+  "theme": "deflection",
+  "rating": 2002,
+  "title": "Lure the guard away",
+  "source": {
+   "name": "Lichess",
+   "id": "Rl0bg",
+   "url": "https://lichess.org/training/Rl0bg"
+  }
+ },
+ {
+  "id": "lichess-mXhCi",
+  "fen": "8/8/2P1pK2/3k1b2/5P2/B5p1/8/8 w - - 2 54",
+  "moves": [
+   "c6c7",
+   "g3g2",
+   "a3c5",
+   "d5c5",
+   "c7c8q"
+  ],
+  "san": [
+   "c7",
+   "g2",
+   "Bc5",
+   "Kxc5",
+   "c8=Q+"
+  ],
+  "theme": "quiet",
+  "rating": 2004,
+  "title": "Quiet killer",
+  "source": {
+   "name": "Lichess",
+   "id": "mXhCi",
+   "url": "https://lichess.org/training/mXhCi"
+  }
+ },
+ {
+  "id": "lichess-q4M2z",
+  "fen": "r3r1k1/2p2bbR/3p4/p2B4/Pp2P1P1/5P2/1qP4Q/3K3R w - - 0 25",
+  "moves": [
+   "h7h8",
+   "g7h8",
+   "h2h7",
+   "g8f8",
+   "h7f7"
+  ],
+  "san": [
+   "Rh8+",
+   "Bxh8",
+   "Qh7+",
+   "Kf8",
+   "Qxf7#"
+  ],
+  "theme": "mateIn3",
+  "rating": 2012,
+  "title": "Mate in three",
+  "source": {
+   "name": "Lichess",
+   "id": "q4M2z",
+   "url": "https://lichess.org/training/q4M2z"
+  }
+ },
+ {
+  "id": "lichess-UFlVA",
+  "fen": "4r3/5p2/3q1k2/3pp3/1p4P1/1P2QP2/P7/1KR5 w - - 2 45",
+  "moves": [
+   "c1c6",
+   "d6c6",
+   "e3h6",
+   "f6e7",
+   "h6c6"
+  ],
+  "san": [
+   "Rc6",
+   "Qxc6",
+   "Qh6+",
+   "Ke7",
+   "Qxc6"
+  ],
+  "theme": "skewer",
+  "rating": 2013,
+  "title": "Find the skewer",
+  "source": {
+   "name": "Lichess",
+   "id": "UFlVA",
+   "url": "https://lichess.org/training/UFlVA"
+  }
+ },
+ {
+  "id": "lichess-RCRoH",
+  "fen": "2r2rk1/pp1q1ppp/2n1p3/1Q1pN3/3P4/2R1P3/PP3PPP/2R3K1 b - - 6 16",
+  "moves": [
+   "c6e5",
+   "b5d7",
+   "c8c3",
+   "d7c7",
+   "c3c7"
+  ],
+  "san": [
+   "Nxe5",
+   "Qxd7",
+   "Rxc3",
+   "Qc7",
+   "Rxc7"
+  ],
+  "theme": "discovered",
+  "rating": 2014,
+  "title": "Discovered attack",
+  "source": {
+   "name": "Lichess",
+   "id": "RCRoH",
+   "url": "https://lichess.org/training/RCRoH"
+  }
+ },
+ {
+  "id": "lichess-26gWI",
+  "fen": "2r3k1/5p1p/p3pQn1/P2rP3/1p3P2/6P1/1qp2PK1/2R4R w - - 2 45",
+  "moves": [
+   "h1h7",
+   "g8h7",
+   "f6f7",
+   "h7h6",
+   "c1h1",
+   "g6h4",
+   "h1h4"
+  ],
+  "san": [
+   "Rxh7",
+   "Kxh7",
+   "Qxf7+",
+   "Kh6",
+   "Rh1+",
+   "Nh4+",
+   "Rxh4#"
+  ],
+  "theme": "attraction",
+  "rating": 2018,
+  "title": "Drag it onto the square",
+  "source": {
+   "name": "Lichess",
+   "id": "26gWI",
+   "url": "https://lichess.org/training/26gWI"
+  }
+ },
+ {
+  "id": "lichess-kVNM3",
+  "fen": "2r1k2r/pp3pQ1/4p3/1qbpP3/5P2/P1P5/1P1N2PP/R1B4K b k - 0 19",
+  "moves": [
+   "b5e2",
+   "g7h8",
+   "e8d7",
+   "h8c8",
+   "d7c8"
+  ],
+  "san": [
+   "Qe2",
+   "Qxh8+",
+   "Kd7",
+   "Qxc8+",
+   "Kxc8"
+  ],
+  "theme": "sacrifice",
+  "rating": 2021,
+  "title": "Give material, get more",
+  "source": {
+   "name": "Lichess",
+   "id": "kVNM3",
+   "url": "https://lichess.org/training/kVNM3"
+  }
+ },
+ {
+  "id": "lichess-lpTwC",
+  "fen": "1r3r1k/pq2NQbp/6p1/2p3N1/b6P/1P6/P1P3P1/2KR3R b - - 0 21",
+  "moves": [
+   "g7b2",
+   "c1b2",
+   "f8f7",
+   "g5f7",
+   "h8g7",
+   "d1e1",
+   "g7f7"
+  ],
+  "san": [
+   "Bb2+",
+   "Kxb2",
+   "Rxf7",
+   "Nxf7+",
+   "Kg7",
+   "Rde1",
+   "Kxf7"
+  ],
+  "theme": "pin",
+  "rating": 2022,
+  "title": "Exploit the pin",
+  "source": {
+   "name": "Lichess",
+   "id": "lpTwC",
+   "url": "https://lichess.org/training/lpTwC"
+  }
+ },
+ {
+  "id": "lichess-RGQLo",
+  "fen": "2r1k2r/7p/4qp1b/4p3/2NpP3/p2B4/Q1P2P2/1R2K3 w k - 4 31",
+  "moves": [
+   "b1b6",
+   "c8c6",
+   "b6b8",
+   "e8f7",
+   "b8h8"
+  ],
+  "san": [
+   "Rb6",
+   "Rc6",
+   "Rb8+",
+   "Kf7",
+   "Rxh8"
+  ],
+  "theme": "skewer",
+  "rating": 2025,
+  "title": "Attack through the king",
+  "source": {
+   "name": "Lichess",
+   "id": "RGQLo",
+   "url": "https://lichess.org/training/RGQLo"
+  }
+ },
+ {
+  "id": "lichess-EVQ6q",
+  "fen": "8/6p1/p7/1p1k1p2/3B4/P2PK2P/6P1/8 b - - 0 38",
+  "moves": [
+   "f5f4",
+   "e3f4",
+   "d5d4",
+   "g2g4",
+   "a6a5",
+   "g4g5",
+   "b5b4"
+  ],
+  "san": [
+   "f4+",
+   "Kxf4",
+   "Kxd4",
+   "g4",
+   "a5",
+   "g5",
+   "b4"
+  ],
+  "theme": "deflection",
+  "rating": 2026,
+  "title": "Pull the defender off",
+  "source": {
+   "name": "Lichess",
+   "id": "EVQ6q",
+   "url": "https://lichess.org/training/EVQ6q"
+  }
+ },
+ {
+  "id": "lichess-g3mYp",
+  "fen": "8/3N2kp/p4rp1/5b2/2P5/2Q1p3/7q/3RKR2 b - - 1 35",
+  "moves": [
+   "h2g3",
+   "e1e2",
+   "f5g4",
+   "e2d3",
+   "e3e2"
+  ],
+  "san": [
+   "Qg3+",
+   "Ke2",
+   "Bg4+",
+   "Kd3",
+   "e2+"
+  ],
+  "theme": "discovered",
+  "rating": 2031,
+  "title": "Discovered attack",
+  "source": {
+   "name": "Lichess",
+   "id": "g3mYp",
+   "url": "https://lichess.org/training/g3mYp"
+  }
+ },
+ {
+  "id": "lichess-m4yvJ",
+  "fen": "8/2p5/2p2p2/1PPb2p1/p2K4/P3Bk2/8/8 w - - 1 51",
+  "moves": [
+   "b5b6",
+   "c7b6",
+   "c5b6",
+   "d5e4",
+   "d4c5",
+   "f3e3",
+   "b6b7"
+  ],
+  "san": [
+   "b6",
+   "cxb6",
+   "cxb6",
+   "Be4",
+   "Kc5",
+   "Kxe3",
+   "b7"
+  ],
+  "theme": "sacrifice",
+  "rating": 2035,
+  "title": "Sacrifice to win",
+  "source": {
+   "name": "Lichess",
+   "id": "m4yvJ",
+   "url": "https://lichess.org/training/m4yvJ"
+  }
+ },
+ {
+  "id": "lichess-B6Y7s",
+  "fen": "1k3b1r/1pp3p1/p1nr2q1/3Q4/4Bp2/1R1P2P1/PPP2P2/4R1K1 w - - 0 25",
+  "moves": [
+   "b3b7",
+   "b8b7",
+   "d5b3",
+   "b7a7",
+   "e4g6"
+  ],
+  "san": [
+   "Rxb7+",
+   "Kxb7",
+   "Qb3+",
+   "Ka7",
+   "Bxg6"
+  ],
+  "theme": "attraction",
+  "rating": 2038,
+  "title": "Drag it onto the square",
+  "source": {
+   "name": "Lichess",
+   "id": "B6Y7s",
+   "url": "https://lichess.org/training/B6Y7s"
+  }
+ },
+ {
+  "id": "lichess-5C678",
+  "fen": "1r3rk1/p2b4/2n4p/3p4/5pqp/1PP2N2/P2NBQ1K/R7 w - - 0 30",
+  "moves": [
+   "a1g1",
+   "g4g3",
+   "h2h1"
+  ],
+  "san": [
+   "Rg1",
+   "Qg3+",
+   "Kh1"
+  ],
+  "theme": "pin",
+  "rating": 2039,
+  "title": "Pinned and helpless",
+  "source": {
+   "name": "Lichess",
+   "id": "5C678",
+   "url": "https://lichess.org/training/5C678"
+  }
+ },
+ {
+  "id": "lichess-gMuLG",
+  "fen": "1k6/1p2b1P1/4p2Q/3pP3/3P1PK1/4B3/8/5q2 b - - 2 38",
+  "moves": [
+   "f1g2",
+   "g4h5",
+   "g2h3",
+   "h5g6",
+   "h3f5"
+  ],
+  "san": [
+   "Qg2+",
+   "Kh5",
+   "Qh3+",
+   "Kg6",
+   "Qf5#"
+  ],
+  "theme": "mateIn3",
+  "rating": 2042,
+  "title": "Three-move hunt",
+  "source": {
+   "name": "Lichess",
+   "id": "gMuLG",
+   "url": "https://lichess.org/training/gMuLG"
+  }
+ },
+ {
+  "id": "lichess-QLchm",
+  "fen": "2kr3r/p4ppb/1b5p/1Q3P2/3q1Bn1/8/PP1N3P/5R1K w - - 0 25",
+  "moves": [
+   "b5c6",
+   "b6c7",
+   "c6c7"
+  ],
+  "san": [
+   "Qc6+",
+   "Bc7",
+   "Qxc7#"
+  ],
+  "theme": "mateIn2",
+  "rating": 2042,
+  "title": "Forced mate in 2",
+  "source": {
+   "name": "Lichess",
+   "id": "QLchm",
+   "url": "https://lichess.org/training/QLchm"
+  }
+ },
+ {
+  "id": "lichess-htHiP",
+  "fen": "5rk1/1p3ppp/1p1Q4/r1n5/1n2PPP1/1PP5/1P2B2P/2KR3R b - - 0 21",
+  "moves": [
+   "c5b3",
+   "c1b1",
+   "a5a1"
+  ],
+  "san": [
+   "Nxb3+",
+   "Kb1",
+   "Ra1#"
+  ],
+  "theme": "mateIn2",
+  "rating": 2051,
+  "title": "Forced mate in 2",
+  "source": {
+   "name": "Lichess",
+   "id": "htHiP",
+   "url": "https://lichess.org/training/htHiP"
+  }
+ },
+ {
+  "id": "lichess-Iubno",
+  "fen": "3rr1k1/ppp2pp1/4b2p/2q3NQ/3n4/3B4/PPP3PP/4RRK1 w - - 10 21",
+  "moves": [
+   "d3h7",
+   "g8h8",
+   "g5f7",
+   "h8h7",
+   "h5c5"
+  ],
+  "san": [
+   "Bh7+",
+   "Kh8",
+   "Nxf7+",
+   "Kxh7",
+   "Qxc5"
+  ],
+  "theme": "deflection",
+  "rating": 2054,
+  "title": "Pull the defender off",
+  "source": {
+   "name": "Lichess",
+   "id": "Iubno",
+   "url": "https://lichess.org/training/Iubno"
+  }
+ },
+ {
+  "id": "lichess-QVYWN",
+  "fen": "r2qnk2/pp1bb1pQ/4p3/3pP1P1/2p2r2/2P1P3/PP3PP1/R3K2R w KQ - 2 18",
+  "moves": [
+   "h7h8",
+   "f8f7",
+   "g5g6",
+   "f7g6",
+   "h8h5"
+  ],
+  "san": [
+   "Qh8+",
+   "Kf7",
+   "g6+",
+   "Kxg6",
+   "Qh5#"
+  ],
+  "theme": "mateIn3",
+  "rating": 2061,
+  "title": "Checkmate in three moves",
+  "source": {
+   "name": "Lichess",
+   "id": "QVYWN",
+   "url": "https://lichess.org/training/QVYWN"
+  }
+ },
+ {
+  "id": "lichess-rBm98",
+  "fen": "1r3rk1/1bp2pp1/p1n1p2p/bpNnP3/3P4/3BBN2/P4PPP/1RR3K1 w - - 6 21",
+  "moves": [
+   "c5b7",
+   "b8b7",
+   "c1c6"
+  ],
+  "san": [
+   "Nxb7",
+   "Rxb7",
+   "Rxc6"
+  ],
+  "theme": "discovered",
+  "rating": 2061,
+  "title": "Move one, attack with two",
+  "source": {
+   "name": "Lichess",
+   "id": "rBm98",
+   "url": "https://lichess.org/training/rBm98"
+  }
+ },
+ {
+  "id": "lichess-iymoI",
+  "fen": "2r3r1/4kppp/p2pp3/1p6/3N4/4qPQ1/PPP3PP/3R3K w - - 3 21",
+  "moves": [
+   "d4f5",
+   "e6f5",
+   "g3d6",
+   "e7e8",
+   "d6d7",
+   "e8f8",
+   "d7c8"
+  ],
+  "san": [
+   "Nf5+",
+   "exf5",
+   "Qxd6+",
+   "Ke8",
+   "Qd7+",
+   "Kf8",
+   "Qxc8+"
+  ],
+  "theme": "sacrifice",
+  "rating": 2069,
+  "title": "Give material, get more",
+  "source": {
+   "name": "Lichess",
+   "id": "iymoI",
+   "url": "https://lichess.org/training/iymoI"
+  }
+ },
+ {
+  "id": "lichess-Ku9oM",
+  "fen": "6k1/1p3p2/2p4p/3b4/PP1B1Pp1/2P3P1/7r/4RK2 w - - 0 33",
+  "moves": [
+   "e1e8",
+   "g8h7",
+   "f4f5",
+   "h2h1",
+   "f1f2"
+  ],
+  "san": [
+   "Re8+",
+   "Kh7",
+   "f5",
+   "Rh1+",
+   "Kf2"
+  ],
+  "theme": "quiet",
+  "rating": 2074,
+  "title": "Quiet killer",
+  "source": {
+   "name": "Lichess",
+   "id": "Ku9oM",
+   "url": "https://lichess.org/training/Ku9oM"
+  }
+ },
+ {
+  "id": "lichess-XZDQL",
+  "fen": "6k1/5r2/2R4p/P2pP1q1/3Pn3/7Q/6PP/5BK1 b - - 0 35",
+  "moves": [
+   "f7f1",
+   "g1f1",
+   "g5f4",
+   "h3f3",
+   "e4d2",
+   "f1e2",
+   "d2f3"
+  ],
+  "san": [
+   "Rxf1+",
+   "Kxf1",
+   "Qf4+",
+   "Qf3",
+   "Nd2+",
+   "Ke2",
+   "Nxf3"
+  ],
+  "theme": "fork",
+  "rating": 2074,
+  "title": "Fork and win",
+  "source": {
+   "name": "Lichess",
+   "id": "XZDQL",
+   "url": "https://lichess.org/training/XZDQL"
+  }
+ },
+ {
+  "id": "lichess-aBOnb",
+  "fen": "8/5k2/p7/1pB4K/1P6/6P1/6n1/8 w - - 0 48",
+  "moves": [
+   "c5f2",
+   "f7e6",
+   "h5g4"
+  ],
+  "san": [
+   "Bf2",
+   "Ke6",
+   "Kg4"
+  ],
+  "theme": "quiet",
+  "rating": 2078,
+  "title": "The quiet move",
+  "source": {
+   "name": "Lichess",
+   "id": "aBOnb",
+   "url": "https://lichess.org/training/aBOnb"
+  }
+ },
+ {
+  "id": "lichess-wLkEK",
+  "fen": "5kr1/2R3p1/6P1/1N6/8/1PP1r2p/1PK5/8 w - - 0 49",
+  "moves": [
+   "b5d6",
+   "e3f3",
+   "c7c8",
+   "f8e7",
+   "c8g8"
+  ],
+  "san": [
+   "Nd6",
+   "Rf3",
+   "Rc8+",
+   "Ke7",
+   "Rxg8"
+  ],
+  "theme": "skewer",
+  "rating": 2085,
+  "title": "Find the skewer",
+  "source": {
+   "name": "Lichess",
+   "id": "wLkEK",
+   "url": "https://lichess.org/training/wLkEK"
+  }
+ },
+ {
+  "id": "lichess-evo99",
+  "fen": "8/4R3/pp2p2r/1k6/1P3P2/P1R5/4K3/r7 b - - 0 54",
+  "moves": [
+   "a1a2",
+   "e2f3",
+   "h6h3",
+   "f3g4",
+   "h3c3"
+  ],
+  "san": [
+   "Ra2+",
+   "Kf3",
+   "Rh3+",
+   "Kg4",
+   "Rxc3"
+  ],
+  "theme": "skewer",
+  "rating": 2096,
+  "title": "Skewer along the line",
+  "source": {
+   "name": "Lichess",
+   "id": "evo99",
+   "url": "https://lichess.org/training/evo99"
+  }
+ },
+ {
+  "id": "lichess-2iug6",
+  "fen": "8/4p3/2pp2p1/p3k1Pp/P1P1P2P/1P1K4/8/8 b - - 1 45",
+  "moves": [
+   "c6c5",
+   "d3e3",
+   "e7e6",
+   "e3d3",
+   "e5f4"
+  ],
+  "san": [
+   "c5",
+   "Ke3",
+   "e6",
+   "Kd3",
+   "Kf4"
+  ],
+  "theme": "quiet",
+  "rating": 2097,
+  "title": "No check, no capture",
+  "source": {
+   "name": "Lichess",
+   "id": "2iug6",
+   "url": "https://lichess.org/training/2iug6"
+  }
+ },
+ {
+  "id": "lichess-jSEBv",
+  "fen": "8/4k2p/1P2P1p1/3K4/8/4R2P/1r2p3/8 b - - 0 58",
+  "moves": [
+   "b2b6",
+   "e3e2",
+   "b6d6",
+   "d5c5",
+   "d6e6"
+  ],
+  "san": [
+   "Rxb6",
+   "Rxe2",
+   "Rd6+",
+   "Kc5",
+   "Rxe6"
+  ],
+  "theme": "deflection",
+  "rating": 2105,
+  "title": "Remove the defender",
+  "source": {
+   "name": "Lichess",
+   "id": "jSEBv",
+   "url": "https://lichess.org/training/jSEBv"
+  }
+ },
+ {
+  "id": "lichess-Ecumq",
+  "fen": "2r3k1/pp2brpp/2q5/2p1p3/3n4/3PBPPN/PP2P1KP/R1Q1R3 b - - 0 18",
+  "moves": [
+   "d4e2",
+   "e1e2",
+   "c6f3",
+   "g2g1",
+   "f3e2"
+  ],
+  "san": [
+   "Nxe2",
+   "Rxe2",
+   "Qxf3+",
+   "Kg1",
+   "Qxe2"
+  ],
+  "theme": "attraction",
+  "rating": 2111,
+  "title": "Drag it onto the square",
+  "source": {
+   "name": "Lichess",
+   "id": "Ecumq",
+   "url": "https://lichess.org/training/Ecumq"
+  }
+ },
+ {
+  "id": "lichess-sNgyL",
+  "fen": "r3n1k1/4pr1p/pq1pN1pQ/1p4P1/3p4/8/PPP5/1NK2R1b w - - 0 23",
+  "moves": [
+   "h6f8",
+   "f7f8",
+   "f1f8"
+  ],
+  "san": [
+   "Qf8+",
+   "Rxf8",
+   "Rxf8#"
+  ],
+  "theme": "mateIn2",
+  "rating": 2116,
+  "title": "Checkmate in two moves",
+  "source": {
+   "name": "Lichess",
+   "id": "sNgyL",
+   "url": "https://lichess.org/training/sNgyL"
+  }
+ },
+ {
+  "id": "lichess-i6QS9",
+  "fen": "8/p3Qb2/2N2Pk1/3P2p1/2p5/P3K3/7q/8 w - - 1 48",
+  "moves": [
+   "c6e5",
+   "g6f5",
+   "e7d7",
+   "f5e5",
+   "d7c7",
+   "e5f6",
+   "c7h2"
+  ],
+  "san": [
+   "Ne5+",
+   "Kf5",
+   "Qd7+",
+   "Kxe5",
+   "Qc7+",
+   "Kxf6",
+   "Qxh2"
+  ],
+  "theme": "skewer",
+  "rating": 2117,
+  "title": "Skewer along the line",
+  "source": {
+   "name": "Lichess",
+   "id": "i6QS9",
+   "url": "https://lichess.org/training/i6QS9"
+  }
+ },
+ {
+  "id": "lichess-rWnkd",
+  "fen": "r3kb1r/p3pp1p/2p2np1/8/3p1P2/P1N1BR2/1qP3PP/R3Q2K w kq - 0 15",
+  "moves": [
+   "e3d4",
+   "f8g7",
+   "c3d5",
+   "f6d5",
+   "d4b2"
+  ],
+  "san": [
+   "Bxd4",
+   "Bg7",
+   "Nd5",
+   "Nxd5",
+   "Bxb2"
+  ],
+  "theme": "discovered",
+  "rating": 2117,
+  "title": "Discovered attack",
+  "source": {
+   "name": "Lichess",
+   "id": "rWnkd",
+   "url": "https://lichess.org/training/rWnkd"
+  }
+ },
+ {
+  "id": "lichess-WRHtt",
+  "fen": "7k/5Pq1/p6p/8/2pR1QKP/1pr5/8/8 w - - 1 41",
+  "moves": [
+   "g4h5",
+   "c3f3",
+   "d4d8",
+   "h8h7",
+   "f4e4",
+   "f3f5",
+   "e4f5",
+   "g7g6",
+   "f5g6"
+  ],
+  "san": [
+   "Kh5",
+   "Rf3",
+   "Rd8+",
+   "Kh7",
+   "Qe4+",
+   "Rf5+",
+   "Qxf5+",
+   "Qg6+",
+   "Qxg6#"
+  ],
+  "theme": "fork",
+  "rating": 2117,
+  "title": "Fork and win",
+  "source": {
+   "name": "Lichess",
+   "id": "WRHtt",
+   "url": "https://lichess.org/training/WRHtt"
+  }
+ },
+ {
+  "id": "lichess-oxWkB",
+  "fen": "1k6/1p3Rpp/1R2N1n1/3Pp3/7b/r7/3K2P1/6r1 w - - 16 37",
+  "moves": [
+   "f7b7",
+   "b8c8",
+   "b7c7"
+  ],
+  "san": [
+   "Rfxb7+",
+   "Kc8",
+   "Rc7#"
+  ],
+  "theme": "mateIn2",
+  "rating": 2119,
+  "title": "Forced mate in 2",
+  "source": {
+   "name": "Lichess",
+   "id": "oxWkB",
+   "url": "https://lichess.org/training/oxWkB"
+  }
+ },
+ {
+  "id": "lichess-0NviY",
+  "fen": "2r3k1/1b1p1p1p/1p2p1pB/pP2P3/2q2P2/6P1/P2QN2P/4R1K1 b - - 4 27",
+  "moves": [
+   "c4e4",
+   "e2d4",
+   "e4h1",
+   "g1f2",
+   "h1h2"
+  ],
+  "san": [
+   "Qe4",
+   "Nd4",
+   "Qh1+",
+   "Kf2",
+   "Qxh2+"
+  ],
+  "theme": "deflection",
+  "rating": 2120,
+  "title": "Remove the defender",
+  "source": {
+   "name": "Lichess",
+   "id": "0NviY",
+   "url": "https://lichess.org/training/0NviY"
+  }
+ },
+ {
+  "id": "lichess-j18Kz",
+  "fen": "3R4/5p2/4p1kp/6p1/3Q4/qP4P1/P1r2r1P/R5K1 w - - 4 29",
+  "moves": [
+   "d8g8",
+   "g6h5",
+   "d4h4",
+   "g5h4",
+   "g3g4"
+  ],
+  "san": [
+   "Rg8+",
+   "Kh5",
+   "Qh4+",
+   "gxh4",
+   "g4#"
+  ],
+  "theme": "mateIn3",
+  "rating": 2125,
+  "title": "Three-move hunt",
+  "source": {
+   "name": "Lichess",
+   "id": "j18Kz",
+   "url": "https://lichess.org/training/j18Kz"
+  }
+ },
+ {
+  "id": "lichess-aX79S",
+  "fen": "4rr2/pp1b1p1k/2n3p1/2pN3p/2PpB3/P2P2q1/1P1Q4/2K4R w - - 0 28",
+  "moves": [
+   "h1h5",
+   "h7g8",
+   "h5h8",
+   "g8h8",
+   "d2h6",
+   "h8g8",
+   "d5f6"
+  ],
+  "san": [
+   "Rxh5+",
+   "Kg8",
+   "Rh8+",
+   "Kxh8",
+   "Qh6+",
+   "Kg8",
+   "Nf6#"
+  ],
+  "theme": "sacrifice",
+  "rating": 2126,
+  "title": "Bold sacrifice",
+  "source": {
+   "name": "Lichess",
+   "id": "aX79S",
+   "url": "https://lichess.org/training/aX79S"
+  }
+ },
+ {
+  "id": "lichess-qc5Sv",
+  "fen": "5r2/5pk1/p1bNp1pp/1p1nP3/4BPQ1/4r2P/P5PK/8 w - - 4 33",
+  "moves": [
+   "f4f5",
+   "e6f5",
+   "d6f5"
+  ],
+  "san": [
+   "f5",
+   "exf5",
+   "Nxf5+"
+  ],
+  "theme": "pin",
+  "rating": 2129,
+  "title": "Exploit the pin",
+  "source": {
+   "name": "Lichess",
+   "id": "qc5Sv",
+   "url": "https://lichess.org/training/qc5Sv"
+  }
+ },
+ {
+  "id": "lichess-e1rq9",
+  "fen": "r1bqk2r/pp1nbpp1/4pn1p/6N1/3p3P/3B1N2/PPP1QPP1/R1B2K1R w kq - 0 11",
+  "moves": [
+   "g5e6",
+   "f7e6",
+   "d3g6",
+   "e8f8",
+   "e2e6",
+   "d7e5",
+   "e6e5"
+  ],
+  "san": [
+   "Nxe6",
+   "fxe6",
+   "Bg6+",
+   "Kf8",
+   "Qxe6",
+   "Ne5",
+   "Qxe5"
+  ],
+  "theme": "sacrifice",
+  "rating": 2130,
+  "title": "Bold sacrifice",
+  "source": {
+   "name": "Lichess",
+   "id": "e1rq9",
+   "url": "https://lichess.org/training/e1rq9"
+  }
+ },
+ {
+  "id": "lichess-7ROba",
+  "fen": "7r/3qkppp/4p3/8/4P3/3Q3P/P2NKPP1/2r2B1R b - - 1 30",
+  "moves": [
+   "d7d3",
+   "e2d3",
+   "h8d8",
+   "d3e2",
+   "c1c2"
+  ],
+  "san": [
+   "Qxd3+",
+   "Kxd3",
+   "Rd8+",
+   "Ke2",
+   "Rc2"
+  ],
+  "theme": "attraction",
+  "rating": 2131,
+  "title": "Bring the target closer",
+  "source": {
+   "name": "Lichess",
+   "id": "7ROba",
+   "url": "https://lichess.org/training/7ROba"
+  }
+ },
+ {
+  "id": "lichess-6Fav2",
+  "fen": "4R1rk/p7/7p/3Q3p/2pN2b1/2P5/PP3q2/4R2K b - - 2 33",
+  "moves": [
+   "g4f3",
+   "d5f3",
+   "f2h4",
+   "f3h3",
+   "h4h3"
+  ],
+  "san": [
+   "Bf3+",
+   "Qxf3",
+   "Qh4+",
+   "Qh3",
+   "Qxh3#"
+  ],
+  "theme": "mateIn3",
+  "rating": 2133,
+  "title": "Checkmate in three moves",
+  "source": {
+   "name": "Lichess",
+   "id": "6Fav2",
+   "url": "https://lichess.org/training/6Fav2"
+  }
+ },
+ {
+  "id": "lichess-fXSVN",
+  "fen": "rn1q1rk1/ppp1n1pp/4b3/3p4/8/3B1N2/P2N1PPP/R2Q1RK1 w - - 0 16",
+  "moves": [
+   "d3h7",
+   "g8h7",
+   "f3g5",
+   "h7g8",
+   "g5e6"
+  ],
+  "san": [
+   "Bxh7+",
+   "Kxh7",
+   "Ng5+",
+   "Kg8",
+   "Nxe6"
+  ],
+  "theme": "attraction",
+  "rating": 2134,
+  "title": "Bring the target closer",
+  "source": {
+   "name": "Lichess",
+   "id": "fXSVN",
+   "url": "https://lichess.org/training/fXSVN"
+  }
+ },
+ {
+  "id": "lichess-ImA4J",
+  "fen": "8/7p/8/6p1/Kpk3P1/7P/P7/8 b - - 0 45",
+  "moves": [
+   "h7h6",
+   "a4a5",
+   "b4b3",
+   "a2b3",
+   "c4b3"
+  ],
+  "san": [
+   "h6",
+   "Ka5",
+   "b3",
+   "axb3+",
+   "Kxb3"
+  ],
+  "theme": "quiet",
+  "rating": 2141,
+  "title": "Quiet killer",
+  "source": {
+   "name": "Lichess",
+   "id": "ImA4J",
+   "url": "https://lichess.org/training/ImA4J"
+  }
+ },
+ {
+  "id": "lichess-L3OR2",
+  "fen": "r2q1r2/5pk1/2ppp1p1/8/p3P2P/P4b2/1PPQN3/2K3RR w - - 2 21",
+  "moves": [
+   "d2c3",
+   "d8f6",
+   "c3f6",
+   "g7f6",
+   "g1f1",
+   "f6e7",
+   "f1f3"
+  ],
+  "san": [
+   "Qc3+",
+   "Qf6",
+   "Qxf6+",
+   "Kxf6",
+   "Rf1",
+   "Ke7",
+   "Rxf3"
+  ],
+  "theme": "fork",
+  "rating": 2143,
+  "title": "Two targets at once",
+  "source": {
+   "name": "Lichess",
+   "id": "L3OR2",
+   "url": "https://lichess.org/training/L3OR2"
+  }
+ },
+ {
+  "id": "lichess-fMqPQ",
+  "fen": "1k1r3r/pp2bp2/1qb4p/4Pp2/P1N2Pp1/2Q5/6PP/RNB2R1K b - - 3 20",
+  "moves": [
+   "b6f2",
+   "f1f2",
+   "d8d1",
+   "c3e1",
+   "d1e1",
+   "f2f1",
+   "e1f1"
+  ],
+  "san": [
+   "Qf2",
+   "Rxf2",
+   "Rd1+",
+   "Qe1",
+   "Rxe1+",
+   "Rf1",
+   "Rxf1#"
+  ],
+  "theme": "fork",
+  "rating": 2150,
+  "title": "Fork and win",
+  "source": {
+   "name": "Lichess",
+   "id": "fMqPQ",
+   "url": "https://lichess.org/training/fMqPQ"
+  }
+ },
+ {
+  "id": "lichess-wJ5H1",
+  "fen": "8/8/5p2/1R2rk1p/PK6/8/8/8 w - - 0 49",
+  "moves": [
+   "a4a5",
+   "e5b5",
+   "b4b5",
+   "h5h4",
+   "a5a6",
+   "h4h3",
+   "a6a7"
+  ],
+  "san": [
+   "a5",
+   "Rxb5+",
+   "Kxb5",
+   "h4",
+   "a6",
+   "h3",
+   "a7"
+  ],
+  "theme": "quiet",
+  "rating": 2153,
+  "title": "Quiet killer",
+  "source": {
+   "name": "Lichess",
+   "id": "wJ5H1",
+   "url": "https://lichess.org/training/wJ5H1"
+  }
+ },
+ {
+  "id": "lichess-uPBmK",
+  "fen": "2r1r1k1/4b1pR/3p1pP1/3P1P2/2q5/Pp1Q4/1P6/1KBR4 b - - 0 32",
+  "moves": [
+   "c4c2",
+   "b1a1",
+   "c2d3",
+   "d1h1",
+   "c8c1"
+  ],
+  "san": [
+   "Qc2+",
+   "Ka1",
+   "Qxd3",
+   "Rdh1",
+   "Rxc1+"
+  ],
+  "theme": "discovered",
+  "rating": 2163,
+  "title": "Unleash the hidden piece",
+  "source": {
+   "name": "Lichess",
+   "id": "uPBmK",
+   "url": "https://lichess.org/training/uPBmK"
+  }
+ },
+ {
+  "id": "lichess-3b8Gm",
+  "fen": "r4k2/pp4p1/1bp3r1/P7/2B1P3/2P5/1P2RPp1/R5K1 b - - 0 28",
+  "moves": [
+   "f8e7",
+   "a5b6",
+   "a8h8",
+   "f2f3",
+   "h8h1",
+   "g1f2",
+   "h1a1"
+  ],
+  "san": [
+   "Ke7",
+   "axb6",
+   "Rh8",
+   "f3",
+   "Rh1+",
+   "Kf2",
+   "Rxa1"
+  ],
+  "theme": "skewer",
+  "rating": 2164,
+  "title": "Attack through the king",
+  "source": {
+   "name": "Lichess",
+   "id": "3b8Gm",
+   "url": "https://lichess.org/training/3b8Gm"
+  }
+ },
+ {
+  "id": "lichess-MeFmZ",
+  "fen": "2b2k2/r5b1/pp3n2/3pQ3/7q/2PB3P/3N1RK1/4R3 b - - 3 33",
+  "moves": [
+   "c8h3",
+   "g2g1",
+   "h4f2",
+   "g1f2",
+   "f6g4"
+  ],
+  "san": [
+   "Bxh3+",
+   "Kg1",
+   "Qxf2+",
+   "Kxf2",
+   "Ng4+"
+  ],
+  "theme": "sacrifice",
+  "rating": 2168,
+  "title": "The winning sacrifice",
+  "source": {
+   "name": "Lichess",
+   "id": "MeFmZ",
+   "url": "https://lichess.org/training/MeFmZ"
+  }
+ },
+ {
+  "id": "lichess-pFnDI",
+  "fen": "2kr3r/1pp4p/p3p1pB/3pP2n/2qP4/1QP5/P4P1P/1R2K1R1 w - - 2 20",
+  "moves": [
+   "b3b7",
+   "c8d7",
+   "b1b6",
+   "c4c3",
+   "h6d2"
+  ],
+  "san": [
+   "Qxb7+",
+   "Kd7",
+   "Rb6",
+   "Qxc3+",
+   "Bd2"
+  ],
+  "theme": "pin",
+  "rating": 2172,
+  "title": "Pin to win",
+  "source": {
+   "name": "Lichess",
+   "id": "pFnDI",
+   "url": "https://lichess.org/training/pFnDI"
+  }
+ },
+ {
+  "id": "lichess-kNFxC",
+  "fen": "r1b1R3/1pp5/5R2/2k1Np2/p6q/K1P1p3/PP2Bn2/8 w - - 4 38",
+  "moves": [
+   "e5d7",
+   "c8d7",
+   "e8e5"
+  ],
+  "san": [
+   "Nd7+",
+   "Bxd7",
+   "Re5#"
+  ],
+  "theme": "mateIn2",
+  "rating": 2177,
+  "title": "Mate in two",
+  "source": {
+   "name": "Lichess",
+   "id": "kNFxC",
+   "url": "https://lichess.org/training/kNFxC"
+  }
+ },
+ {
+  "id": "lichess-lK3Wb",
+  "fen": "5rk1/pppb4/3p2P1/7p/2P1rP2/5Nq1/PP2B1P1/R1B2QK1 b - - 2 29",
+  "moves": [
+   "f8e8",
+   "e2d3",
+   "e4e1",
+   "f3e1",
+   "e8e1"
+  ],
+  "san": [
+   "Rfe8",
+   "Bd3",
+   "Re1",
+   "Nxe1",
+   "Rxe1"
+  ],
+  "theme": "pin",
+  "rating": 2181,
+  "title": "Pin to win",
+  "source": {
+   "name": "Lichess",
+   "id": "lK3Wb",
+   "url": "https://lichess.org/training/lK3Wb"
+  }
+ },
+ {
+  "id": "lichess-sPAYU",
+  "fen": "6r1/R3Bp2/4p1b1/1r2k1P1/4p1pP/3p4/8/5RK1 w - - 1 30",
+  "moves": [
+   "a7d7",
+   "e4e3",
+   "e7f6",
+   "e5e4",
+   "d7d4"
+  ],
+  "san": [
+   "Rd7",
+   "e3",
+   "Bf6+",
+   "Ke4",
+   "Rd4#"
+  ],
+  "theme": "mateIn3",
+  "rating": 2185,
+  "title": "Mate in three",
+  "source": {
+   "name": "Lichess",
+   "id": "sPAYU",
+   "url": "https://lichess.org/training/sPAYU"
+  }
+ },
+ {
+  "id": "lichess-65gKs",
+  "fen": "8/p2P2p1/7k/7p/2N2p2/2PQp1q1/P3K3/8 b - - 2 42",
+  "moves": [
+   "f4f3",
+   "e2d1",
+   "e3e2",
+   "d1c2",
+   "e2e1n"
+  ],
+  "san": [
+   "f3+",
+   "Kd1",
+   "e2+",
+   "Kc2",
+   "e1=N+"
+  ],
+  "theme": "deflection",
+  "rating": 2193,
+  "title": "Deflect the defender",
+  "source": {
+   "name": "Lichess",
+   "id": "65gKs",
+   "url": "https://lichess.org/training/65gKs"
+  }
+ },
+ {
+  "id": "lichess-tGbrj",
+  "fen": "r2qk2r/ppp1bppp/2n1bn2/1B2Q3/8/2N5/PPPB1PPP/R3K1NR b KQkq - 0 9",
+  "moves": [
+   "d8d2",
+   "e1d2",
+   "e8c8",
+   "d2c1",
+   "c6e5"
+  ],
+  "san": [
+   "Qxd2+",
+   "Kxd2",
+   "O-O-O+",
+   "Kc1",
+   "Nxe5"
+  ],
+  "theme": "discovered",
+  "rating": 2197,
+  "title": "Unleash the hidden piece",
+  "source": {
+   "name": "Lichess",
+   "id": "tGbrj",
+   "url": "https://lichess.org/training/tGbrj"
+  }
  }
 ]

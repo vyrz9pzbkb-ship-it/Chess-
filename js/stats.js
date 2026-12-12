@@ -5,6 +5,7 @@ import { BOT_ELOS } from './levels.js';
 const THEME_LABEL = {
   mateIn1: 'Mate in 1', mateIn2: 'Mate in 2', mateIn3: 'Mate in 3', fork: 'Fork', pin: 'Pin',
   skewer: 'Skewer', hanging: 'Hanging piece', discovered: 'Discovered attack',
+  sacrifice: 'Sacrifice', deflection: 'Deflection', attraction: 'Attraction', quiet: 'Quiet move',
 };
 
 const stat = (v, l) => el('div', { class: 'stat' }, el('div', { class: 'v' }, String(v)), el('div', { class: 'l' }, l));
