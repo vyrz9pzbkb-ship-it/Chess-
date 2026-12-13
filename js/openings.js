@@ -71,7 +71,7 @@ function renderMoves(current, opts = {}) {
     box.append(el('div', { class: cls, onclick: mode === 'learn' ? () => goTo(i + 1) : null }, moves[i].san));
   }
   const cur = box.querySelector('.cur');
-  if (cur) cur.scrollIntoView({ block: 'nearest' });
+  if (cur) box.scrollTop = Math.max(0, cur.offsetTop - box.offsetTop - box.clientHeight / 2);   // list only, not the page
 }
 
 /* ---------- selection ---------- */

@@ -34,7 +34,7 @@ export class Engine {
 
   /**
    * Analyse a position. Jobs are serialised so callers never interleave.
-   * opts: {depth, movetime, multipv, skill, elo}
+   * opts: {depth, movetime, multipv, skill, elo, onInfo(lines, depth), cancelled()}
    * resolves {bestmove, lines:[{move, score:{cp}|{mate}, pv:[], depth}]}
    * Scores are from the side to move's point of view.
    */
@@ -44,8 +44,21 @@ export class Engine {
     return job;
   }
 
-  async _analyse(fen, { depth = 12, movetime = 0, multipv = 1, skill = 20, elo = 0 } = {}) {
+  /**
+   * Live analysis (Analysis page): sends "stop" to the running search, then analyses
+   * `fen` and calls onUpdate(lines, depth) as Stockfish reports each new depth. A newer
+   * call makes the older ones stop and skip, so only the latest position is searched.
+   */
+  live(fen, opts, onUpdate) {
+    const gen = this.liveGen = (this.liveGen || 0) + 1;
+    this.stop();
+    const current = () => gen === this.liveGen;
+    return this.analyse(fen, { ...opts, cancelled: () => !current(), onInfo: (lines, d) => { if (current()) onUpdate(lines, d); } });
+  }
+
+  async _analyse(fen, { depth = 12, movetime = 0, multipv = 1, skill = 20, elo = 0, onInfo: report = null, cancelled = null } = {}) {
     await this.ready;
+    if (cancelled && cancelled()) return null;
     this.send('setoption name MultiPV value ' + multipv);
     this.send('setoption name Skill Level value ' + skill);
     // elo: play at a limited rating (Stockfish supports 1320 and up); 0 = full strength
@@ -60,7 +73,9 @@ export class Engine {
       if (!m) return;
       const pv = m[5].trim().split(/\s+/);
       lines[+m[2] - 1] = { depth: +m[1], score: { [m[3]]: +m[4] }, pv, move: pv[0] };
+      if (report) report(lines.filter(Boolean).map(x => ({ ...x })), +m[1]);
     };
+    if (cancelled && cancelled()) return null;      // a newer position arrived while we got ready
     this.listeners.add(onInfo);
     let go = 'go depth ' + depth;
     if (movetime) go += ' movetime ' + movetime;
