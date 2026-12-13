@@ -31,6 +31,7 @@
             <button data-op="london" aria-pressed="true">London (White)</button>
             <button data-op="ruy" aria-pressed="false">Ruy Lopez (White)</button>
             <button data-op="caro" aria-pressed="false">Caro-Kann (Black)</button>
+            <button data-op="slav" aria-pressed="false">Caro + Eslava (Pretas)</button>
           </div>
           <p class="small muted" id="op-blurb" style="margin:10px 0 12px">&nbsp;</p>
           <label class="field"><span>Stockfish strength after the opening</span>
@@ -49,7 +50,7 @@
 
         <div class="panel hidden" id="learn">
           <h3>Learn: <span id="learn-name"></span></h3>
-          <p class="small muted" style="margin:0 0 10px">You always play these moves in this order. Only a real threat changes the plan.</p>
+          <p class="small muted" id="learn-intro" style="margin:0 0 10px">You always play these moves in this order. Only a real threat changes the plan.</p>
           <div class="note" id="learn-note" style="min-height:0"></div>
           <div class="btn-row" style="margin-top:12px">
             <button class="btn" id="learn-prev" aria-label="Previous move">&#9664;</button>
@@ -64,8 +65,10 @@
             <h3 style="margin-top:16px">Watch out for</h3>
             <ul class="plan-examples" id="learn-tips"></ul>
           </div>
-          <h3 style="margin-top:16px">When the plan changes</h3>
-          <ul class="plan-examples" id="learn-changes"></ul>
+          <div id="learn-changes-wrap">
+            <h3 style="margin-top:16px">When the plan changes</h3>
+            <ul class="plan-examples" id="learn-changes"></ul>
+          </div>
           <div class="btn-row" style="margin-top:12px">
             <button class="btn primary" id="learn-quiz">Start the quiz</button>
             <button class="btn" id="learn-back">Back</button>

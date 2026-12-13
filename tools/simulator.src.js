@@ -23,6 +23,12 @@ exports.OPENINGS = {
     name: 'Ruy Lopez', side: 'w',
     blurb: 'You play White and always build the same setup: e4, Nf3, Bb5, (Ba4 if ...a6), O-O, Re1, (Bb3 if ...b5), c3, h3, d4.',
   },
+  // explicit: the lines spell out YOUR moves too (no fixed setup order); each one is checked with chess.js
+  slav: {
+    name: 'Caro-Kann + Eslava (sistema c6/d5)', side: 'b', explicit: true,
+    blurb: 'Jogas com as pretas o sistema c6/d5: a Caro-Kann contra 1.e4 e a Eslava contra 1.d4. O bispo sai para f5 (ou g4) antes de ...e6.',
+    learnNote: 'A estrutura que procuras em todas as linhas. A ordem muda conforme as brancas: segue as linhas no treino.',
+  },
 };
 
 // The fixed move order. `uci` identifies the move; `why` is shown in Learn mode
@@ -63,8 +69,56 @@ exports.SETUP.ruy = [
   { uci: 'd2d4', san: 'd4', why: 'Now push d4: your centre is built and the setup is complete.' },
 ];
 
+// Caro-Kann + Eslava: the c6/d5 structure, shown move by move in Learn mode.
+exports.SETUP.slav = [
+  { uci: 'c7c6', san: 'c6', why: 'c6 prepara d5 e apoia o centro: é a base do sistema c6/d5.' },
+  { uci: 'd7d5', san: 'd5', why: 'd5 ocupa o centro.' },
+  { uci: 'c8f5', san: 'Bf5', why: 'O bispo sai para f5 ANTES de e6, para não ficar preso atrás dos peões.' },
+  { uci: 'e7e6', san: 'e6', why: 'Agora e6: o bispo já está fora da cadeia de peões.' },
+  { uci: 'g8f6', san: 'Nf6', why: 'O cavalo desenvolve e luta pela casa e4.' },
+  { uci: 'b8d7', san: 'Nbd7', why: 'O outro cavalo vai para d7, deixando c6 para o peão.' },
+];
+
+// Explanations for your moves in explicit openings, by move (a {? ...} note in the
+// line overrides them). Shown when you play something else.
+exports.NOTES = {
+  slav: {
+    c6: 'c6 prepara d5 e apoia o centro: é a base do sistema c6/d5.',
+    d5: 'd5 ocupa o centro.',
+    Bf5: 'O bispo sai para f5 antes de e6, para não ficar preso atrás dos peões.',
+    e6: 'e6 completa a estrutura c6-d5-e6 e abre caminho ao bispo de f8.',
+    Nd7: 'O cavalo vai para d7: controla e5 e deixa c6 livre para o peão.',
+    Nbd7: 'O último cavalo vai para d7: o desenvolvimento fica completo.',
+    Ne7: 'Com o peão branco em e5, a casa f6 está tomada: o cavalo vai para e7.',
+    dxe4: 'Troca em e4: a seguir o bispo sai para f5 com ganho de tempo.',
+    Bg6: 'O bispo está atacado: recua para g6, na mesma diagonal.',
+    h6: 'h6 dá a casa h7 ao bispo, para o h5 das brancas não o prender.',
+    Bh7: 'O bispo recua para h7, longe do peão de h5.',
+    Bxd3: 'Troca os bispos: o bispo de d3 era a melhor peça de ataque das brancas.',
+    cxd5: 'Recaptura com o peão c: ficas com um peão no centro e a coluna c semiaberta.',
+    Nc6: 'Desenvolve o cavalo e pressiona d4.',
+    Nf6: 'Desenvolve o cavalo e luta pela casa e4.',
+    Bg4: 'O bispo sai ativo antes de e6 e crava o cavalo.',
+    Qd7: 'A dama defende b7, que a dama branca em b3 está a atacar.',
+    Be7: 'Desenvolve o bispo e prepara o roque.',
+    Bxf3: 'Troca o bispo pelo cavalo em vez de perder tempo a recuar.',
+    dxc4: 'Aceita o peão: as brancas gastam tempo a recuperá-lo e o teu bispo sai para f5.',
+    Bb4: 'O bispo crava o cavalo de c3 e prepara o roque.',
+  },
+};
+
 // Short warnings shown in Learn mode.
 exports.TIPS = {
+  slav: [
+    'Avanço: bispo sai antes do e6, depois pressiona o centro com c5.',
+    'Clássica: bispo recua para g6/h7 quando o cavalo ataca; não deixa o h5 prender o bispo.',
+    'Troca: desenvolve rápido (Nc6, Nf6, Bg4) e defende b7 com Qd7 quando a dama branca o ataca.',
+    'Panov: contra o c4, joga Nf6 e e6 e desenvolve; o peão isolado de d4 vai ser o teu alvo.',
+    'Dois Cavalos: crava o cavalo com Bg4 e troca-o; depois e6 e Nf6 dão uma posição sólida.',
+    'Eslava: mesma ideia da Caro-Kann: c6, d5, bispo em f5 antes de e6.',
+    'Eslava com e3: o bispo das brancas fica preso atrás de e3; tira o teu para f5 já.',
+    'Contra a London: mesma estrutura (c6, Bf5, e6); se as brancas oferecem a troca com Bd3, troca e desenvolve.',
+  ],
   ruy: [
     'Pawn grab: after 3...a6, Bxc6 dxc6 Nxe5? does NOT win a pawn, because ...Qd4 hits the knight and e4 and Black takes the pawn back.',
     'Noah\'s Ark trap: after ...b5, Black can play ...c5 and ...c4 to trap a bishop on b3. Play c3 in time so it can drop back to c2.',
@@ -88,6 +142,16 @@ exports.PLANS = {
     { title: 'Hold the centre with d4', text: 'With c3 and d4 you get two pawns in the middle. Keep them there: if Black hits e4 or d4, defend rather than trade.' },
     { title: 'Knight tour Nbd2-f1-g3', text: 'Your b1 knight goes d2, f1 and g3 (or e3), then to f5 or h5 to attack the black king. Your bishop on b3 or c2 helps.' },
     { title: 'Queenside play with a4', text: 'If Black has played ...b5, a4 attacks that pawn and opens the a-file for your rook.' },
+  ],
+  slavcaro: [
+    { title: 'Rutura com ...c5', text: 'A tua cadeia de peões aponta para a ala da dama. Ataca o centro branco com ...c5, apoiado por ...Nc6 e ...Qb6.' },
+    { title: 'Bispo bom, rei seguro', text: 'O teu bispo de casas brancas está fora da cadeia. Faz o roque, mantém a posição fechada e procura um final com melhor estrutura.' },
+    { title: 'Alvo: o peão de d4', text: 'Nas estruturas com peão isolado (Panov, Troca), coloca peças em d5 e pressiona d4 com ...Nc6, ...Bb4 e as torres na coluna d.' },
+  ],
+  slav: [
+    { title: 'Rutura com ...c5 ou ...e5', text: 'Depois do roque, liberta a posição com ...c5 (ou ...e5, preparado com ...Qc7 e ...Re8).' },
+    { title: 'Bispo ativo em f5 ou g4', text: 'O teu bispo saiu antes de ...e6: troca-o pelo bispo branco de d3 ou usa-o para controlar e4.' },
+    { title: 'Ala da dama', text: 'Se as brancas jogam c4, mantém d5 sólido com ...c6 e ...e6 e expande com ...b5 quando o peão c4 cair ou for trocado.' },
   ],
   blacklondon: [
     { title: 'Knight to e4', text: 'Your setup mirrors the London. Put a knight on e4 (backed by ...f5 if needed), then ...Qf6 or ...Qh4 and ...g5 against a kingside-castled king.' },
@@ -371,4 +435,29 @@ exports.LINES = [
     `b6 {@ Owen's Defence | Black's bishop will attack e4 from b7. Take the centre with d4 and defend e4 with your bishop on d3.}
      >>d4{Change of plan: against an unusual first move, take the whole centre with d4.}
      Bb7 {! The bishop on b7 attacks your e4 pawn.}`],
+  /* =========== Caro-Kann + Eslava (you are Black; explicit lines, both sides) =========== */
+  ['slav', 'slavcaro', 4, 'Avanço (3.e5)',
+    `e4 c6 d4 d5 e5 {! O peão de e5 tira a casa f6 ao teu cavalo.} Bf5 Nf3 e6 Be2 Nd7 O-O Ne7`,
+    'Bispo sai antes do e6, depois pressiona o centro com c5.'],
+  ['slav', 'slavcaro', 4, 'Clássica (3.Nc3 dxe4)',
+    `e4 c6 d4 d5 Nc3 dxe4 Nxe4 Bf5 Ng3 {! O cavalo ataca o teu bispo em f5.} Bg6 h4 {! h4-h5 ameaça prender o bispo.} h6 Nf3 Nd7 h5 Bh7 Bd3 Bxd3 Qxd3 e6`,
+    'Bispo recua para g6/h7 quando o cavalo ataca; não deixa o h5 prender o bispo.'],
+  ['slav', 'slavcaro', 3, 'Troca (3.exd5)',
+    `e4 c6 d4 d5 exd5 cxd5 Bd3 Nc6 c3 Nf6 Bf4 Bg4 Qb3 {! A dama ataca b7 e d5.} Qd7`,
+    'Desenvolve rápido (Nc6, Nf6, Bg4) e defende b7 com Qd7 quando a dama branca o ataca.'],
+  ['slav', 'slavcaro', 2, 'Panov (4.c4)',
+    `e4 c6 d4 d5 exd5 cxd5 c4 {! O c4 ataca o teu peão de d5 outra vez.} Nf6 Nc3 e6 {? e6 apoia d5; o bispo de c8 fica atrás, mas a posição é sólida.} Nf3 Be7`,
+    'Contra o c4, joga Nf6 e e6 e desenvolve; o peão isolado de d4 vai ser o teu alvo.'],
+  ['slav', 'slavcaro', 2, 'Dois Cavalos (2.Nc3, 3.Nf3)',
+    `e4 c6 Nc3 d5 Nf3 Bg4 h3 {! O h3 pergunta ao bispo o que quer fazer.} Bxf3 Qxf3 e6 d4 Nf6`,
+    'Crava o cavalo com Bg4 e troca-o; depois e6 e Nf6 dão uma posição sólida.'],
+  ['slav', 'slav', 4, 'Eslava principal (4.Nc3 dxc4)',
+    `d4 d5 c4 {! O c4 ataca o teu peão de d5.} c6 {? Defende d5 com c6: o bispo de c8 continua livre para sair para f5.} Nf3 Nf6 Nc3 dxc4 a4 {! O a4 impede o ...b5 que segurava o peão de c4.} Bf5 e3 e6 Bxc4 Bb4 O-O Nbd7`,
+    'Mesma ideia da Caro-Kann: c6, d5, bispo em f5 antes de e6.'],
+  ['slav', 'slav', 3, 'Eslava com e3',
+    `d4 d5 c4 c6 e3 Bf5 Nc3 e6 Nf3 Nd7`,
+    'Com e3 o bispo das brancas fica preso atrás dos peões: tira o teu para f5 já, depois e6 e Nd7.'],
+  ['slav', 'slav', 3, 'Contra a London (2.Bf4)',
+    `d4 d5 Bf4 c6 e3 Bf5 Nf3 e6 Bd3 {! As brancas oferecem a troca dos bispos de casas brancas.} Bxd3 Qxd3 Nf6 O-O Nbd7`,
+    'Mesma estrutura contra a London: c6, Bf5 e e6; se as brancas oferecem a troca com Bd3, troca e desenvolve.'],
 ];

@@ -41,6 +41,13 @@ function showWatch(text) {
   $('#watch').classList.toggle('hidden', !text);
   $('#watch-text').textContent = text || '';
 }
+/** Lines with a plan tip (Caro-Kann + Eslava): show it as soon as only one line is left. */
+function showLineTip() {
+  const ids = forced ? [forced] : (node && node.l) || [];
+  const line = ids.length === 1 ? lineById(ids[0]) : null;
+  if (line && line.tip && ($('#dev').classList.contains('hidden') || $('#dev-name').textContent !== line.name)) showOpening({ name: line.name, tip: line.tip });
+}
+
 /** Black left the main line: name the opening and give the plan. */
 function showOpening(o) {
   $('#dev').classList.toggle('hidden', !o);
@@ -229,7 +236,9 @@ async function bookStep(t) {
     const num = Math.ceil((game.history().length + 1) / 2);
     const next = node.c[0];
     showPlan(next.p || '');
-    setStatus(next.p ? `Move ${num}: the plan changes here. Find the right move.` : `Move ${num}: play your next setup move.`, 'turn-' + side);
+    showLineTip();
+    setStatus(next.p ? `Move ${num}: the plan changes here. Find the right move.`
+      : opening().explicit ? `Move ${num}: play the next move of the line.` : `Move ${num}: play your next setup move.`, 'turn-' + side);
     return;
   }
   await sleep(game.history().length ? 550 : 300);
@@ -301,7 +310,7 @@ function finishBook() {
 /* ---------------- play-on phase ---------------- */
 function renderPlans() {
   const fam = familyOfLine || openingId;
-  const names = { london: 'London System', ruy: 'Ruy Lopez', caro: 'Caro-Kann', blacklondon: 'London setup as Black' };
+  const names = { london: 'London System', ruy: 'Ruy Lopez', caro: 'Caro-Kann', blacklondon: 'London setup as Black', slavcaro: 'Caro-Kann', slav: 'Eslava' };
   $('#plans-name').textContent = names[fam];
   $('#plans-list').replaceChildren(...data.plans[fam].map(p => el('li', {}, el('b', {}, p.title), el('span', {}, p.text))));
   $('#plans').classList.remove('hidden');
@@ -419,6 +428,8 @@ function startLearn() {
     }
   })(data.trees[openingId]);
   $('#learn-changes').replaceChildren(...examples.map(c => el('li', {}, el('b', {}, c.m + ': '), why(c))));
+  $('#learn-changes-wrap').classList.toggle('hidden', !examples.length);
+  $('#learn-intro').textContent = opening().learnNote || 'You always play these moves in this order. Only a real threat changes the plan.';
   // where Black leaves the main line, and your answer
   const devs = [];
   (function walk(n, path) {

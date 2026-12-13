@@ -406,3 +406,6 @@ footer.site { text-align: center; color: var(--faint); font-size: .82rem; paddin
 }
 .dev-box b { color: #c792ea; margin-right: 4px; }
 .dev-box b::after { content: ':'; }
+
+/* four openings: two rows of two buttons */
+#opening-seg { display: grid; grid-template-columns: 1fr 1fr; }

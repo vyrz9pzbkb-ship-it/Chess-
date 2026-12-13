@@ -9,12 +9,23 @@
 // UNNEEDED warns about a written change of plan where the setup move was fine;
 // write >>Move{reason} for a planned change (an answer to the opening itself).
 // Opponent moves missing from a line are filled in with Stockfish's choice.
-// Usage: node tools/build-simulator.js     (DEPTH=14 by default)
+//
+// Openings marked `explicit: true` (Caro-Kann + Eslava) have no fixed setup: each
+// line spells out the moves of BOTH sides, and every move is checked with chess.js.
+// Your moves get their explanation from a {? ...} note, then NOTES[opening][move],
+// then the line's tip (the optional 6th element of the line).
+//
+// Usage: node tools/build-simulator.js            (DEPTH=14 by default)
+//        ONLY=slav node tools/build-simulator.js  rebuild just these openings (comma-separated)
+//                                                 and keep the others from data/simulator.json
 const path = require('path');
 const fs = require('fs');
 const { Chess } = require('../vendor/chess.js/chess.js');
 const { Engine } = require('./engine');
-const { OPENINGS, PLANS, SETUP, LINES, TIPS } = require('./simulator.src');
+const { OPENINGS, PLANS, SETUP, LINES, TIPS, NOTES = {} } = require('./simulator.src');
+const OUT = path.join(__dirname, '../data/simulator.json');
+const ONLY = process.env.ONLY ? process.env.ONLY.split(',') : null;
+const building = id => !ONLY || ONLY.includes(id);
 
 const DEPTH = +(process.env.DEPTH || 14);
 const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -24,13 +35,14 @@ const uciOf = m => m.from + m.to + (m.promotion || '');
 
 function parse(src) {
   const out = [];
-  for (const m of src.matchAll(/>(>?)(\S+?)\{([^}]*)\}|\{!([^}]*)\}|\{@([^}]*)\}|(\S+)/g)) {
+  for (const m of src.matchAll(/>(>?)(\S+?)\{([^}]*)\}|\{!([^}]*)\}|\{@([^}]*)\}|\{\?([^}]*)\}|(\S+)/g)) {
     if (m[2]) out.push({ type: 'change', san: m[2], text: m[3].trim(), planned: !!m[1] });
+    else if (m[6] !== undefined) out.push({ type: 'note', text: m[6].trim() });
     else if (m[4] !== undefined) out.push({ type: 'watch', text: m[4].trim().replace(/^Watch out!\s*/, '') });
     else if (m[5] !== undefined) {
       const [name, ...tip] = m[5].split('|');
       out.push({ type: 'opening', name: name.trim(), tip: tip.join('|').trim() });
-    } else out.push({ type: 'opp', san: m[6] });
+    } else out.push({ type: 'opp', san: m[7] });
   }
   return out;
 }
@@ -60,10 +72,71 @@ function pending(g, setup, played, color, isAttacked = () => true) {
 }
 
 (async () => {
-  const e = new Engine(); await e.ready();
+  // Stockfish is only needed for openings with a fixed setup
+  const needEngine = LINES.some(([op]) => building(op) && !OPENINGS[op].explicit);
+  const e = needEngine ? new Engine() : null;
+  if (e) await e.ready();
   const roots = {};
   for (const id of Object.keys(OPENINGS)) roots[id] = { c: [] };
   const lines = [];
+  // ONLY=...: keep the other openings exactly as they are in data/simulator.json
+  if (ONLY) {
+    const old = JSON.parse(fs.readFileSync(OUT, 'utf8'));
+    for (const id of Object.keys(OPENINGS)) {
+      if (building(id)) continue;
+      if (!old.trees[id]) { console.error(`ERROR ${id} is not in data/simulator.json yet: build it too`); process.exit(1); }
+      roots[id] = old.trees[id];
+      lines.push(...old.lines.filter(l => l.opening === id));
+    }
+  }
+
+  /** An explicit line: both sides' moves are written out; check each with chess.js. */
+  function buildExplicit(opening, family, w, name, src, tip) {
+    const side = OPENINGS[opening].side;
+    const id = slug(name);
+    const g = new Chess();
+    let node = roots[opening], lastUser = null, lastOpp = null, errs = 0;
+    const moves = [];
+    for (const t of parse(src)) {
+      if (t.type === 'note') {
+        if (!lastUser) { console.error(`ERROR ${name}: {? } note before any of your moves`); errs++; continue; }
+        lastUser.n = t.text;
+        continue;
+      }
+      if (t.type === 'watch' || t.type === 'opening') {
+        if (!lastOpp) { console.error(`ERROR ${name}: alert before any opponent move`); errs++; continue; }
+        if (t.type === 'watch') lastOpp.x = t.text; else lastOpp.o = { name: t.name, tip: t.tip };
+        continue;
+      }
+      if (t.type === 'change') { console.error(`ERROR ${name}: >${t.san}{...} is not used in explicit lines; just write the move`); errs++; continue; }
+      const mover = g.turn();
+      const fen = g.fen();
+      const mv = g.move(t.san);
+      if (!mv) { console.error(`ERROR ${name}: illegal move ${t.san} after ${moves.join(' ') || 'the start'} (${fen})`); errs++; break; }
+      const uci = uciOf(mv);
+      let child = node.c.find(c => c.u === uci);
+      if (mover === side) {
+        if (!child && node.c.length) { console.error(`ERROR ${name}: you play ${mv.san} but another line plays ${node.c[0].m} in the same position`); errs++; }
+        if (!child) {
+          const note = (NOTES[opening] || {})[mv.san] || tip;
+          if (!note) { console.error(`ERROR ${name}: no explanation for your move ${mv.san}`); errs++; }
+          child = { m: mv.san, u: uci, c: [], l: [], n: note };
+          node.c.push(child);
+        }
+        lastUser = child;
+      } else {
+        if (!child) { child = { m: mv.san, u: uci, c: [], l: [] }; node.c.push(child); }
+        lastOpp = child;
+      }
+      child.l.push(id);
+      node = child;
+      moves.push(mv.san);
+    }
+    if (moves.length && g.history({ verbose: true }).slice(-1)[0].color !== side) { console.error(`ERROR ${name}: the line should end with your move`); errs++; }
+    lines.push({ id, opening, family, w, name, plies: moves.length, changes: [], ...(tip ? { tip } : {}) });
+    console.error(`${opening.padEnd(6)} ${name}: ${moves.join(' ')}  (${moves.length} plies, all legal: ${errs ? 'NO' : 'yes'})`);
+    return errs;
+  }
   let errors = 0, warnings = 0;
 
   async function judge(fen, uci) {
@@ -132,7 +205,9 @@ function pending(g, setup, played, color, isAttacked = () => true) {
     return { move: pick, why: 'Change of plan: ' + why };
   }
 
-  for (const [opening, family, w, name, src] of LINES) {
+  for (const [opening, family, w, name, src, tip] of LINES) {
+    if (!building(opening)) continue;
+    if (OPENINGS[opening].explicit) { errors += buildExplicit(opening, family, w, name, src, tip); continue; }
     const side = OPENINGS[opening].side;
     const setup = SETUP[opening];
     const id = slug(name);
@@ -251,11 +326,11 @@ function pending(g, setup, played, color, isAttacked = () => true) {
     lines.push({ id, opening, family, w, name, plies: moves.length, changes, ...(surprise ? { surprise: true } : {}) });
     console.error(`${opening.padEnd(6)} ${name}: ${moves.join(' ')}${changes.length ? '   [changes: ' + changes.join(', ') + ']' : ''}`);
   }
-  e.quit();
+  if (e) e.quit();
 
   console.error(`${errors} errors, ${warnings} warnings`);
   if (errors) process.exit(1);
   const out = { openings: OPENINGS, setup: SETUP, plans: PLANS, tips: TIPS || {}, lines, trees: roots };
-  fs.writeFileSync(path.join(__dirname, '../data/simulator.json'), JSON.stringify(out));
+  fs.writeFileSync(OUT, JSON.stringify(out));
   console.error('wrote data/simulator.json');
 })();
