@@ -3,6 +3,8 @@ import { Engine, scoreToCp } from './engine.js';
 import { explainMove, moveKind } from './explain.js';
 import * as store from './storage.js';
 import { $, $$, el, sleep, fetchJSON } from './ui.js';
+import { initVoiceCoach } from './voice-coach.js';
+import { sanToWords, ptSan } from './voice-parse.js';
 
 const board = new Board($('#board'));
 let engine = null;                       // started lazily: Find mode needs it, Guess mode does not
@@ -186,6 +188,11 @@ function showFindResult(move, grade, userCp, refCp, isBest) {
   setStatus(rated ? `${grade.name}! Rating ${delta >= 0 ? '+' : ''}${delta}` : `${grade.name} (practice)`,
     ['Best', 'Good'].includes(grade.name) ? 'good' : grade.name === 'Inaccuracy' ? 'info' : 'bad');
 
+  const bw = `${sanToWords(pos.bestSan).toLowerCase()} (${ptSan(pos.bestSan)})`;
+  const PT = { Best: 'Boa! Esse era o melhor lance.', Good: `Bom lance! O melhor era ${bw}.`, Inaccuracy: `Impreciso. Era melhor ${bw}.`,
+    Mistake: `Erro. O melhor era ${bw}.`, Blunder: `Cuidado! O melhor era ${bw}.` };
+  coach.say(isBest ? PT.Best : PT[grade.name] || `O melhor era ${bw}.`, ['Best', 'Good'].includes(grade.name) ? 'good' : grade.name === 'Inaccuracy' ? 'ok' : 'bad', { comment: true });
+
   // arrows: engine best in green, the user's move in red if different
   const b = uciToMove(pos.best);
   board.clearArrows();
@@ -281,6 +288,9 @@ function onGuess(move) {
   stats.guess.moves++; stats.guess.points += pts; stats.guess.maxPoints += 5;
   recordKind(m.kind || moveKind(m.san), pts < 4);
   save();
+  const mw = `${sanToWords(m.san).toLowerCase()} (${ptSan(m.san)})`;
+  coach.say(pts === 5 ? 'Exatamente o lance do mestre!' : pts === 4 ? `É a primeira escolha do computador! O mestre jogou ${mw}.`
+    : pts ? `Boa opção, está entre os três melhores. O mestre jogou ${mw}.` : `Não está entre os três melhores. O mestre jogou ${mw}.`, pts >= 4 ? 'good' : pts ? 'ok' : 'bad', { comment: true });
   $('#g-feedback').replaceChildren(el('span', { style: `color:${pts >= 4 ? 'var(--accent)' : pts ? 'var(--warn)' : 'var(--danger)'};font-weight:700` }, text));
   gBusy = true;
   const t = token;
@@ -311,8 +321,21 @@ function finishGuess() {
   save();
   renderGameList();
   const pct = gScore.max ? Math.round(100 * gScore.points / gScore.max) : 0;
+  coach.say(`Fim da partida. Você fez ${gScore.points} de ${gScore.max} pontos.`, 'info', { comment: true });
   gStatus(`Game over (${gameSpec.result}). You scored ${gScore.points}/${gScore.max} (${pct}%).`, pct >= 60 ? 'good' : 'info');
 }
+
+/* ================= voice / commentator ================= */
+const coach = initVoiceCoach({
+  page: 'bestmove', mode: 'trainer', getEngine, anchor: $('#status'), userColor: () => board.inputColor,
+  commands: {
+    nextPuzzle: () => {
+      if ($('#guess-panel') && !$('#guess-panel').classList.contains('hidden')) $('#btn-g-next').click();
+      else $('#btn-find-next').click();
+      return 'Próxima posição.';
+    },
+  },
+});
 
 /* ================= wiring ================= */
 $('#mode-find').addEventListener('click', () => setMode('find'));

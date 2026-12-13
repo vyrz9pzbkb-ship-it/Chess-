@@ -1,6 +1,7 @@
 import { Board, MARK, ARROW, uciToMove, moveToUci } from './board.js';
 import * as store from './storage.js';
 import { $, el, toast, sleep, fetchJSON } from './ui.js';
+import { initVoiceCoach } from './voice-coach.js';
 
 const FILTERS = {
   all: 'All themes',
@@ -77,6 +78,7 @@ function sideName(c) { return c === 'w' ? 'White' : 'Black'; }
 async function loadPuzzle(p) {
   cur = p;
   game = new Chess(p.fen);
+  coach.reset();
   ply = 0; missed = false; done = false; hintLevel = 0; busy = false;
   rated = !stats.results[p.id];
   const side = game.turn();
@@ -89,6 +91,8 @@ async function loadPuzzle(p) {
   $('#btn-solution').disabled = false;
   board.enableInput(game, side, onUserMove);
   renderStats();
+  const goalPt = p.theme.startsWith('mate') ? `mate em ${p.theme.slice(-1)}` : 'encontre o melhor lance';
+  coach.say(`${side === 'w' ? 'Brancas' : 'Pretas'} jogam: ${goalPt}.`, 'info', { comment: true });
   try { history.replaceState(null, '', '#' + p.id); } catch (e) { /* ignore */ }
 }
 
@@ -128,6 +132,7 @@ async function onUserMove(move) {
     board.mark(MARK.bad, move.to);
     $('#board').classList.add('shake');
     setStatus('Not the right move. Try again!', 'bad');
+    coach.wrong();
     await sleep(550);
     $('#board').classList.remove('shake');
     board.unmark(MARK.bad);
@@ -140,6 +145,7 @@ async function onUserMove(move) {
   if (ply >= cur.moves.length || game.game_over()) return solved();
   busy = true;
   setStatus('Correct! Keep going…', 'good');
+  coach.correct();
   await sleep(450);
   game.move(uciToMove(cur.moves[ply++]));
   await board.sync(game, true);
@@ -166,6 +172,7 @@ function solved() {
     if (rated && stats.streak > 1 && stats.streak % 5 === 0) toast(`🔥 ${stats.streak} in a row!`, 'good');
   }
   revealTheme();
+  coach.solved();
   $('#btn-next').focus({ preventScroll: true });
   return true;
 }
@@ -220,6 +227,15 @@ function initThemeSelect() {
     loadPuzzle(pickNext());
   });
 }
+
+const coach = initVoiceCoach({
+  page: 'puzzles', mode: 'trainer', anchor: $('#status'), userColor: () => game && board.inputColor,
+  commands: {
+    nextPuzzle: () => { if (busy) return false; loadPuzzle(pickNext()); },
+    hint: () => { if (done || busy) return false; hint(); return hintLevel === 1 ? 'Dica: mexa a peça destacada.' : 'Dica: jogue o lance da seta.'; },
+    undo: () => { if (!cur || busy) return false; loadPuzzle(cur); return 'Recomeçando o puzzle.'; },
+  },
+});
 
 $('#btn-hint').addEventListener('click', hint);
 $('#btn-solution').addEventListener('click', showSolution);

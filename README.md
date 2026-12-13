@@ -22,6 +22,14 @@ A static chess training site (plain HTML/CSS/JS, no build step) with three modes
   - Tappable evaluation graph, the 3 main lessons of the game, an opening check (did you keep your London, Ruy Lopez or Caro-Kann setup, and when did you leave it), and for each mistake the position, your move, the best move with an arrow, a one-sentence reason and a **Retry** button.
   - Every game and its review is saved in the browser; the **History** page lists them and the Stats page shows your accuracy trend.
 
+- **Modo voz + Comentarista** (Portuguese, on every page with a board: Play, Análise, Simulator, Openings, Puzzles, Best Move). Shared module `js/voice-coach.js`, no paid APIs.
+  - 🎤 in the header turns voice mode on or off for the whole site (saved in `localStorage`). It uses the browser's Web Speech API (`pt-BR`): works in Chrome/Edge; elsewhere the 🎤 is hidden and the panel says "Modo voz funciona no Chrome" (text comments and the question box still work).
+  - Say moves the way you would say them: "e4", "é quatro", "cavalo efe três", "bispo toma e5", "peão d toma e5", "roque", "roque grande", "a oito promove a dama". If two pieces can go there it asks "Qual cavalo, o de b1 ou o de d2?". The panel shows "Ouvi: …". The parser is `js/voice-parse.js` (tested by `node tools/test-voice.mjs`).
+  - Commands: "desfazer", "nova partida", "desistir", "virar tabuleiro", "próximo puzzle", "dica", "qual o melhor lance?".
+  - The opponent's moves are announced ("Cavalo para f3", "Bispo toma e5, xeque") and, in Play, the bot sometimes explains its idea ("Estou atacando seu cavalo em c6").
+  - Commentator (Todos os lances / Só erros graves / Desligado): after each of your moves Stockfish compares the position before and after (MultiPV 3): best move, solid, inaccuracy (0.5–1.5), blunder (>1.5), missed mate, piece left hanging. It runs on the page's single Stockfish worker at low priority, so the bot never waits for it. Puzzles, Openings, Simulator and Best Move say "Certo!" / "Não é esse, tenta de novo" and explain the line.
+  - Ask by voice or in the text box: "Por que você jogou isso?", "O que você está ameaçando?" (draws an arrow), "Qual o melhor lance pra mim?", "Quem está ganhando?", "Que abertura é essa?".
+
 A **Stats** page shows puzzle rating history, streaks and accuracy, opening mastery, and your W/L/D record against each bot level.
 
 ## Run locally

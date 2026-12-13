@@ -6,6 +6,8 @@ import { reviewGame } from './review.js';
 import { mountReview } from './review-ui.js';
 import * as store from './storage.js';
 import { $, $$, el, toast, sleep } from './ui.js';
+import { initVoiceCoach } from './voice-coach.js';
+import { sanToWords, ptSan } from './voice-parse.js';
 
 const engine = new Engine();
 const board = new Board($('#board'));
@@ -125,6 +127,7 @@ async function startGame(opts = {}) {
   useBook = opts.useBook ?? Math.random() < 0.85;
   if (opts.practice) practice = opts.practice;
   for (const san of opts.moves || []) game.move(san);
+  coach.reset();
   $('#setup').classList.add('hidden');
   $('#game').classList.remove('hidden');
   $('#game-buttons').classList.remove('hidden');
@@ -213,6 +216,9 @@ function endGame(res, reason, text) {
   renderClocks();
   board.disableInput();
   setStatus(text, res === 'w' ? 'good' : res === 'l' ? 'bad' : 'info');
+  const PT = { checkmate: res === 'w' ? 'Você venceu! Parabéns!' : 'Xeque-mate. Desta vez eu ganhei!', resignation: 'Você desistiu. Vamos ver a revisão da partida.',
+    timeout: res === 'w' ? 'Meu tempo acabou. Você venceu!' : 'Seu tempo acabou.' };
+  coach.say(PT[reason] || 'Empate.', res === 'w' ? 'good' : 'info');
   botStats.elo = botStats.elo || {};
   const rec = botStats.elo[elo] || (botStats.elo[elo] = { w: 0, l: 0, d: 0 });
   rec[res]++;
@@ -304,6 +310,8 @@ async function hint() {
   board.arrow(ARROW.hint, m.from, m.to);
   const line = res.lines[0];
   setStatus(`Best move: ${uciToSan(fen, res.bestmove)}${line ? ` (eval ${formatScore(line.score)} for you)` : ''}`, 'info');
+  const hs = uciToSan(fen, res.bestmove);
+  coach.say(`Dica: ${sanToWords(hs).toLowerCase()} (${ptSan(hs)}).`, 'info');
   updateButtons();
 }
 
@@ -335,6 +343,28 @@ function saveCurrent() {
   store.save('settings', settings);
 }
 function clearCurrent() { delete settings.current; store.save('settings', settings); }
+
+/* ---------------- voice / commentator ---------------- */
+const coach = initVoiceCoach({
+  page: 'play', mode: 'game', getEngine: () => engine, userColor: () => (over ? null : userColor), anchor: $('#status'),
+  commands: {
+    undo: () => {
+      if (over) return false;
+      if (clock) return 'Desfazer não funciona em partidas com relógio.';
+      const n = game.history().length;
+      undo();
+      return game.history().length < n ? 'Lance desfeito.' : false;
+    },
+    newGame: () => {
+      token++; reviewToken++; engine.stop(); thinking = false; over = true;
+      stopClock(); clock = null;
+      startGame();
+      return 'Nova partida!';
+    },
+    resign: () => { if (over) return false; engine.stop(); endGame('l', 'resignation', 'You resigned.'); return ''; },
+    hint: () => { if (over || thinking || game.turn() !== userColor) return false; hint(); return ''; },
+  },
+});
 
 /* ---------------- wiring ---------------- */
 $('#btn-start').addEventListener('click', () => startGame());

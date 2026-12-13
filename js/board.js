@@ -36,7 +36,13 @@ export class Board {
     });
     this.game = null;
     this.onMove = null;
+    this.inputColor = null;          // whose pieces the user may move now (null = input off)
+    Board.current = this;            // the page's main board (used by the voice coach)
   }
+
+  /** Watchers (the voice coach): fn({type:'user', move, fenBefore} | {type:'sync', game}). */
+  static watch(fn) { Board.watchers.add(fn); }
+  _emit(ev) { for (const fn of Board.watchers) { try { fn(ev, this); } catch (e) { console.error(e); } } }
 
   setOrientation(color) {
     const c = color === 'b' ? COLOR.black : COLOR.white;
@@ -56,7 +62,9 @@ export class Board {
       const k = findKing(game, game.turn());
       if (k) this.cb.addMarker(MARK.check, k);
     }
-    await this.cb.setPosition(game.fen(), animated);
+    const done = this.cb.setPosition(game.fen(), animated);
+    this._emit({ type: 'sync', game });
+    await done;
   }
 
   /**
@@ -97,12 +105,21 @@ export class Board {
     // cm-chessboard refuses to enable input twice: switch it off first
     if (this.cb.isMoveInputEnabled()) this.cb.disableMoveInput();
     this.cb.enableMoveInput(handler, color === 'b' ? COLOR.black : COLOR.white);
+    this.inputColor = color;
   }
 
-  async _play(mv) {
+  /** Can the user move right now (input on and it is their turn)? */
+  canMove() { return !!(this.game && this.inputColor && this.cb.isMoveInputEnabled() && this.game.turn() === this.inputColor && !this.game.game_over()); }
+
+  /** Play a move as if the user had made it on the board (voice input). */
+  playMove(mv) { if (!this.canMove()) return false; this._play(mv, true); return true; }
+
+  async _play(mv, animated = false) {
+    const fenBefore = this.game.fen();
     const move = this.game.move(mv);
     if (!move) { this.sync(this.game, false); return; }
-    await this.sync(this.game, false);
+    this._emit({ type: 'user', move, fenBefore });
+    await this.sync(this.game, animated);
     const r = this.onMove ? await this.onMove(move) : true;
     if (r === false) {
       this.game.undo();
@@ -110,13 +127,16 @@ export class Board {
     }
   }
 
-  disableInput() { this.cb.disableMoveInput(); }
+  disableInput() { this.inputColor = null; if (this.cb.isMoveInputEnabled()) this.cb.disableMoveInput(); }
 
   arrow(type, from, to) { this.cb.addArrow(type, from, to); }
   clearArrows() { this.cb.removeArrows(); }
   mark(type, sq) { this.cb.addMarker(type, sq); }
   unmark(type) { this.cb.removeMarkers(type); }
 }
+
+Board.watchers = new Set();
+Board.current = null;
 
 export function findKing(game, color) {
   const b = game.board();

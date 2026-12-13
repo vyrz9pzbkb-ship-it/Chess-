@@ -1,6 +1,7 @@
 import { Board, ARROW, MARK, uciToMove, moveToUci } from './board.js';
 import * as store from './storage.js';
 import { $, el, toast, sleep, fetchJSON } from './ui.js';
+import { initVoiceCoach } from './voice-coach.js';
 
 let openings = [];
 let progress = store.load('openings', store.OPENING_DEFAULTS);
@@ -105,6 +106,7 @@ function startLearn() {
 
 async function goTo(n, animated = true) {
   const moves = line().moves;
+  const forward = n === step + 1;
   step = Math.max(0, Math.min(moves.length, n));
   game = new Chess();
   for (let i = 0; i < step; i++) game.move(uciToMove(moves[i].uci));
@@ -121,6 +123,7 @@ async function goTo(n, animated = true) {
     const m = moves[step - 1];
     const num = Math.ceil(step / 2) + (step % 2 ? '.' : '...');
     setNote(num + ' ' + m.san, m.note);
+    if (forward && m.note) coach.say(m.note, 'info', { comment: true });
     const yours = (step - 1) % 2 === (op.side === 'w' ? 0 : 1);
     setStatus(step === moves.length ? 'End of the line. Try the quiz!' : (yours ? 'Your move in this line.' : 'Opponent\'s move.'), step === moves.length ? 'good' : 'info');
   }
@@ -188,12 +191,14 @@ async function onQuizMove(mv) {
     } else {
       setStatus('Not the repertoire move. Try again.', 'bad');
     }
+    coach.wrong();
     return false;
   }
   quiz.total++;
   if (quiz.misses === 0) quiz.firstTry++;
   quiz.ply++;
   setNote(expected.san, expected.note);
+  coach.correct(expected.note);
   setStatus(quiz.misses === 0 ? 'Correct!' : 'Correct, on the second try.', 'good');
   renderMoves(quiz.ply, { shown: quiz.ply });
   advanceQuiz(token);
@@ -210,6 +215,7 @@ function finishQuiz() {
   renderLineSelect();
   setStatus(`Line complete: ${quiz.firstTry}/${quiz.total} moves on the first try (${pct}%).`, pct === 100 ? 'good' : 'info');
   if (pct === 100) toast('Perfect! Line mastered ✓', 'good');
+  coach.say(`Linha completa: ${quiz.firstTry} de ${quiz.total} lances de primeira.`, pct === 100 ? 'good' : 'info', { comment: true });
 }
 
 function nextLine() {
@@ -217,6 +223,22 @@ function nextLine() {
   const i = openings.indexOf(op);
   selectOpening(openings[(i + 1) % openings.length], 0);
 }
+
+/* ---------- voice / commentator ---------- */
+const coach = initVoiceCoach({
+  page: 'openings', mode: 'trainer', anchor: $('#status'), userColor: () => op && op.side,
+  commands: {
+    hint: () => {
+      if (mode === 'learn') return 'Jogue o lance da seta.';
+      if (!quiz || quiz.done) return false;
+      $('#btn-qhint').click();
+      return `O lance do repertório está na seta.`;
+    },
+    undo: () => { if (mode === 'learn') { goTo(step - 1); return 'Voltei um lance.'; } startQuiz(); return 'Recomeçando o quiz.'; },
+    newGame: () => { mode === 'learn' ? startLearn() : startQuiz(); },
+    nextPuzzle: () => { nextLine(); return 'Próxima linha.'; },
+  },
+});
 
 /* ---------- wiring ---------- */
 $('#mode-learn').addEventListener('click', () => setMode('learn'));

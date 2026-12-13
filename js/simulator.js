@@ -4,6 +4,8 @@ import { botConfig } from './levels.js';
 import { describeThreat } from './explain.js';
 import * as store from './storage.js';
 import { $, $$, el, toast, sleep, fetchJSON } from './ui.js';
+import { initVoiceCoach } from './voice-coach.js';
+import { sanToWords } from './voice-parse.js';
 
 /* Stockfish strength after the opening -> bot level (see js/levels.js) */
 const STRENGTHS = { 400: 1, 600: 1, 800: 1, 1000: 1, 1200: 1, 1500: 1 };
@@ -38,6 +40,7 @@ function setStatus(text, kind = '') {
   $('#status-text').replaceChildren(...[].concat(text));
 }
 function showWatch(text) {
+  if (text) coach.say('Cuidado: ' + text, 'bad', { comment: true });
   $('#watch').classList.toggle('hidden', !text);
   $('#watch-text').textContent = text || '';
 }
@@ -50,6 +53,8 @@ function showLineTip() {
 
 /** Black left the main line: name the opening and give the plan. */
 function showOpening(o) {
+  if (o && (!showOpening.last || showOpening.last !== o.name)) coach.say(`${o.name}. ${o.tip}`, 'info', { comment: true });
+  showOpening.last = o && o.name;
   $('#dev').classList.toggle('hidden', !o);
   if (o) { $('#dev-name').textContent = o.name; $('#dev-tip').textContent = o.tip; }
 }
@@ -196,6 +201,8 @@ async function startLine(drillId = null, surprise = false) {
   sim.session++;
   save();
   game = new Chess();
+  coach.reset();
+  coach.setMode('trainer');
   node = data.trees[openingId];
   phase = 'book';
   attempt = { moves: 0, correct: 0, missedHere: false };
@@ -268,10 +275,13 @@ async function onUserMove(move) {
     setTimeout(() => $('#board').classList.remove('shake'), 300);
     showFeedback([el('span', { class: 'san', style: 'color:var(--danger)' }, `Not ${move.san}.`), `Play ${expected.m}: ${why(expected)}`], 'bad');
     setStatus(`Play ${expected.m} (follow the arrow).`, 'bad');
+    coach.wrong();
+    coach.say(`O lance da linha é ${sanToWords(expected.m).toLowerCase()}.`, 'info', { comment: true });
     return false;
   }
   if (!attempt.missedHere) { attempt.moves++; attempt.correct++; }
   showFeedback([el('span', { class: 'san' }, `✓ ${expected.m}`), why(expected)]);
+  coach.correct(coach.level === 'all' ? why(expected) : '');
   showWatch('');
   showPlan('');
   node = expected;
@@ -304,6 +314,7 @@ function finishBook() {
     `${line.name}: ${attempt.correct}/${attempt.moves} moves right first time. ${perfect ? 'This line moves up a box and will come back later.' : 'You\'ll see this line again soon.'}`]);
   if (perfect) toast('Line played perfectly ✓', 'good');
   renderPlans();
+  coach.say(perfect ? 'Linha perfeita! Agora continue a partida contra o Stockfish.' : 'Fim da linha. Agora continue a partida contra o Stockfish.', 'good', { comment: true });
   startPlay();
 }
 
@@ -318,6 +329,7 @@ function renderPlans() {
 
 function startPlay() {
   phase = 'play';
+  coach.setMode('game');
   $('#btn-resign').classList.remove('hidden');
   $('#btn-hint').textContent = 'Hint';
   $('#btn-hint').disabled = false;
@@ -347,6 +359,7 @@ function endPlay(res, text) {
   save();
   renderAccuracy();
   setStatus(text, res === 'w' ? 'good' : res === 'l' ? 'bad' : 'info');
+  coach.say(res === 'w' ? 'Você venceu! Parabéns!' : res === 'l' ? (text.includes('resigned') ? 'Você desistiu.' : 'Xeque-mate. Desta vez eu ganhei!') : 'Empate.', res === 'w' ? 'good' : 'info');
   $('#btn-resign').classList.add('hidden');
   $('#btn-hint').disabled = true;
 }
@@ -485,6 +498,17 @@ $$('#opening-seg button').forEach(b => b.addEventListener('click', () => {
   board.setOrientation(data.openings[openingId].side);
 }));
 function settingsSave() { const s = store.load('settings', store.SETTINGS_DEFAULTS); s.simOpening = openingId; store.save('settings', s); }
+
+const coach = initVoiceCoach({
+  page: 'simulator', mode: 'trainer', anchor: $('#status'), getEngine, userColor: () => side,
+  commands: {
+    hint: () => { if (phase !== 'book' && phase !== 'play') return false; showMoveHint(); return phase === 'book' ? 'O lance está na seta.' : 'Vou pedir uma sugestão ao Stockfish.'; },
+    undo: () => { if (phase !== 'book' && phase !== 'play') return false; $('#btn-restart').click(); return 'Recomeçando a linha.'; },
+    newGame: () => { startLine(null, surpriseOnly); },
+    nextPuzzle: () => { startLine(null, surpriseOnly); return 'Próxima linha.'; },
+    resign: () => { if (phase !== 'play') return false; endPlay('l', 'You resigned.'); return ''; },
+  },
+});
 
 $('#btn-start').addEventListener('click', () => startLine());
 $('#btn-learn').addEventListener('click', startLearn);

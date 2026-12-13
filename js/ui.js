@@ -61,3 +61,22 @@ try {
   const nav = cur && cur.parentElement;
   if (nav && nav.scrollWidth > nav.clientWidth) nav.scrollLeft = cur.offsetLeft - (nav.clientWidth - cur.offsetWidth) / 2;
 } catch (e) { /* ignore */ }
+
+/* ---------- voice mode (🎤 in the header, saved site-wide) ---------- */
+export const SpeechRecognition = typeof window !== 'undefined' && (window.SpeechRecognition || window.webkitSpeechRecognition);
+export function voiceOn() { try { return localStorage.getItem('chesstrainer.voice') === '1'; } catch (e) { return false; } }
+export function setVoice(on) {
+  try { localStorage.setItem('chesstrainer.voice', on ? '1' : '0'); } catch (e) { /* ignore */ }
+  const b = document.getElementById('btn-voice');
+  if (b) { b.setAttribute('aria-pressed', on ? 'true' : 'false'); b.title = on ? 'Modo voz ligado (clique para desligar)' : 'Ligar modo voz'; }
+  window.dispatchEvent(new CustomEvent('voicemode', { detail: on }));
+}
+try {
+  const inner = document.querySelector('.site-header .inner');
+  if (inner && SpeechRecognition) {
+    const b = el('button', { id: 'btn-voice', class: 'voice-btn', type: 'button', 'aria-label': 'Modo voz', 'aria-pressed': voiceOn() ? 'true' : 'false',
+      title: voiceOn() ? 'Modo voz ligado (clique para desligar)' : 'Ligar modo voz' }, '🎤');
+    b.addEventListener('click', () => setVoice(!voiceOn()));
+    inner.append(b);
+  }
+} catch (e) { /* ignore */ }

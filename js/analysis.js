@@ -3,6 +3,7 @@
 import { Board, ARROW, uciToMove, moveToUci } from './board.js';
 import { Engine } from './engine.js';
 import { $, $$, el } from './ui.js';
+import { initVoiceCoach } from './voice-coach.js';
 
 const DEPTH = 20;
 const MULTIPV = 5;
@@ -211,6 +212,15 @@ document.addEventListener('keydown', (e) => {
   if (e.target.closest('input, select, textarea')) return;
   if (e.key === 'ArrowLeft') { e.preventDefault(); goTo(cursor - 1); }
   if (e.key === 'ArrowRight') { e.preventDefault(); goTo(cursor + 1); }
+});
+
+initVoiceCoach({
+  page: 'analysis', mode: 'analysis', getEngine: () => engine, userColor: null, anchor: $('#your-move'),
+  commands: {
+    undo: () => { if (!cursor) return false; goTo(cursor - 1); return 'Voltei um lance.'; },
+    newGame: () => { $('#btn-reset').click(); return 'Tabuleiro reiniciado.'; },
+    flip: () => { $('#btn-flip').click(); },
+  },
 });
 
 refresh(false);
