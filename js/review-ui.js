@@ -3,13 +3,13 @@
 import { ARROW, MARK, uciToMove } from './board.js';
 import { scoreToCp } from './engine.js';
 import { KEY_LABELS } from './review.js';
+import { CLASSES, KEY_BY_LABEL } from './classify.js';
 import { el, $$ } from './ui.js';
 
-export const LABEL_CLASS = {
-  Brilliant: 'brilliant', Best: 'best', Good: 'good', Inaccuracy: 'inaccuracy',
-  Mistake: 'mistake', Blunder: 'blunder', 'Missed Win': 'missed',
-};
-const SYMBOL = { Brilliant: '!!', Best: '★', Good: '✓', Inaccuracy: '?!', Mistake: '?', Blunder: '??', 'Missed Win': '✗' };
+// the chess.com-style classes (js/classify.js); 'Missed Win' comes from reviews saved before them
+export const LABEL_CLASS = { ...KEY_BY_LABEL, 'Missed Win': 'miss' };
+const cls = label => CLASSES[LABEL_CLASS[label]] || CLASSES.good;
+const icon = label => el('span', { class: 'cls-ico', style: `background:${cls(label).color}` }, cls(label).sym);
 const moveNo = ply => `${Math.floor(ply / 2) + 1}${ply % 2 ? '...' : '.'}`;
 const fmt = cp => (Math.abs(cp) >= 1000 ? (cp > 0 ? '+M' : '-M') : (cp > 0 ? '+' : '') + (cp / 100).toFixed(1));
 
@@ -30,9 +30,9 @@ export function mountReview(container, record, board, getEngine) {
   container.replaceChildren(root);
 
   /* ---- summary ---- */
-  const PLURAL = { Brilliant: 'Brilliant', Best: 'Best', Good: 'Good', Inaccuracy: 'Inaccuracies', Mistake: 'Mistakes', Blunder: 'Blunders', 'Missed Win': 'Missed Wins' };
+  const PLURAL = { Brilliant: 'Brilliant', Great: 'Great', Best: 'Best', Excellent: 'Excellent', Good: 'Good', Book: 'Book', Inaccuracy: 'Inaccuracies', Mistake: 'Mistakes', Miss: 'Misses', Blunder: 'Blunders', 'Missed Win': 'Missed Wins' };
   const chips = Object.entries(rv.counts).filter(([, n]) => n).map(([l, n]) =>
-    el('span', { class: 'chip ' + LABEL_CLASS[l] }, `${n} ${n > 1 ? PLURAL[l] : l}`));
+    el('span', { class: 'chip', style: `color:${cls(l).color};border-color:${cls(l).color}88` }, icon(l), `${n} ${n > 1 ? PLURAL[l] || l : l}`));
   root.append(el('div', { class: 'review-summary' },
     el('div', { class: 'acc' }, el('div', { class: 'v' }, rv.accuracy == null ? '–' : rv.accuracy + '%'), el('div', { class: 'l' }, 'accuracy')),
     el('div', { class: 'counts' },
@@ -56,8 +56,8 @@ export function mountReview(container, record, board, getEngine) {
   root.append(el('h3', { style: 'margin-top:14px' }, key.length ? `Key moments (${key.length})` : 'Key moments'), keyBox);
   if (!key.length) keyBox.append(el('p', { class: 'muted small' }, 'No mistakes, blunders or missed wins. Well played!'));
   for (const m of key) {
-    keyBox.append(el('div', { class: 'review-item key-' + LABEL_CLASS[m.label], 'data-ply': m.ply },
-      el('div', { class: 'line1' }, el('span', { class: 'chip ' + LABEL_CLASS[m.label] }, m.label), ` ${moveNo(m.ply)} ${m.san}`),
+    keyBox.append(el('div', { class: 'review-item', style: `border-left:3px solid ${cls(m.label).color}`, 'data-ply': m.ply },
+      el('div', { class: 'line1' }, el('span', { class: 'chip', style: `color:${cls(m.label).color};border-color:${cls(m.label).color}88` }, icon(m.label), m.label), ` ${moveNo(m.ply)} ${m.san}`),
       el('div', { class: 'small' }, m.why || ''),
       m.bestSan ? el('div', { class: 'small muted' }, `Better: ${m.bestSan}. ${m.bestWhy || ''}`) : null,
       el('div', { class: 'btn-row', style: 'margin-top:6px' },
@@ -75,9 +75,9 @@ export function mountReview(container, record, board, getEngine) {
   rv.moves.forEach((m, i) => {
     if (i % 2 === 0) list.append(el('div', { class: 'num' }, `${i / 2 + 1}.`));
     list.append(el('div', {
-      class: 'mv clickable' + (m.mine ? ' lbl-' + LABEL_CLASS[m.label] : ''), 'data-ply': i,
+      class: 'mv clickable', 'data-ply': i,
       title: m.mine ? m.label : '', onclick: () => show(i + 1),
-    }, m.san, m.mine && m.label !== 'Good' && m.label !== 'Best' ? el('span', { class: 'sym' }, SYMBOL[m.label]) : null));
+    }, m.mine ? icon(m.label) : null, m.san));
   });
 
   function drawGraph() {
@@ -100,9 +100,9 @@ export function mountReview(container, record, board, getEngine) {
     line.setAttribute('class', 'g-line');
     svg.append(area, mid, line);
     for (const m of rv.moves) {
-      if (!m.mine || !['Mistake', 'Blunder', 'Missed Win', 'Brilliant'].includes(m.label)) continue;
+      if (!m.mine || !['Mistake', 'Blunder', 'Miss', 'Missed Win', 'Brilliant', 'Great'].includes(m.label)) continue;
       const c = document.createElementNS(ns, 'circle');
-      Object.entries({ cx: x(m.ply + 1), cy: y(rv.evalSeries[m.ply + 1]), r: 5, class: 'g-dot ' + LABEL_CLASS[m.label] }).forEach(([k, v]) => c.setAttribute(k, v));
+      Object.entries({ cx: x(m.ply + 1), cy: y(rv.evalSeries[m.ply + 1]), r: 5, class: 'g-dot', fill: cls(m.label).color }).forEach(([k, v]) => c.setAttribute(k, v));
       svg.append(c);
     }
     const cursor = document.createElementNS(ns, 'line');

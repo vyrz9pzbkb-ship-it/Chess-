@@ -99,7 +99,8 @@ export function initVoiceCoach(opts = {}) {
 }
 
 class VoiceCoach {
-  constructor({ page = '', mode = 'game', getEngine = null, userColor = null, anchor = null, commands = {} }) {
+  constructor({ page = '', mode = 'game', getEngine = null, userColor = null, anchor = null, commands = {}, autoComment = true }) {
+    this.autoComment = autoComment;           // false: the page comments the moves itself (Análise)
     this.page = page;
     this.mode = mode;                              // 'game' | 'analysis' | 'trainer'
     this.getEngineFn = getEngine;
@@ -162,11 +163,11 @@ class VoiceCoach {
   }
 
   /** Show + speak (voice mode). `kind`: good | ok | bad | info | move. */
-  say(text, kind = '', { speak = true, comment = false, direct = false } = {}) {
+  say(text, kind = '', { speak = true, comment = false, direct = false, speech = null } = {}) {
     if (comment && this.level === 'off') return;
     const out = () => {
       this.log(text, kind === 'move' ? 'opp' : 'coach', kind);
-      if (speak) this.speak(text.replace(/\s*\([^)]*\)/g, ''));
+      if (speak) this.speak(speech || text.replace(/\s*\([^)]*\)/g, ''));
     };
     // keep the order: a move announcement may be waiting for the comment on the previous move
     if (direct) out(); else this.chain = this.chain.then(out);
@@ -327,7 +328,7 @@ class VoiceCoach {
     if (ev.type === 'user') {
       const fenAfter = board.game.fen();
       this.known = fenAfter;
-      if ((this.mode === 'game' || this.mode === 'analysis') && this.level !== 'off') this.commentOn(ev.move, ev.fenBefore, fenAfter);
+      if (this.autoComment && (this.mode === 'game' || this.mode === 'analysis') && this.level !== 'off') this.commentOn(ev.move, ev.fenBefore, fenAfter);
       return;
     }
     // sync: did the opponent just make one move from the last position we saw?

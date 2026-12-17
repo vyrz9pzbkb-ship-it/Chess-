@@ -3,11 +3,16 @@
 import { explainMove, VALUE, NAME } from './explain.js';
 import { scoreToCp } from './engine.js';
 import { openingCheck, openingFor } from './book.js';
+import { classifyMove, buildBook, isBook, CLASSES, ORDER } from './classify.js';
 
-export const REVIEW_VERSION = 1;
+// Version 2: the same chess.com-style classes as the Análise page (js/classify.js).
+export const REVIEW_VERSION = 2;
 export const REVIEW_DEPTH = 15;
-export const LABELS = ['Brilliant', 'Best', 'Good', 'Inaccuracy', 'Mistake', 'Blunder', 'Missed Win'];
-export const KEY_LABELS = ['Mistake', 'Blunder', 'Missed Win'];
+export const LABELS = ORDER.map(k => CLASSES[k].label);
+export const KEY_LABELS = ['Mistake', 'Miss', 'Blunder', 'Missed Win'];      // 'Missed Win': reviews saved before version 2
+
+let bookPromise = null;
+const loadOpeningBook = () => (bookPromise ||= fetch(new URL('../data/openings.json', import.meta.url)).then(r => r.json()).then(buildBook).catch(() => null));
 
 const toMove = u => ({ from: u.slice(0, 2), to: u.slice(2, 4), promotion: u[4] });
 
@@ -22,17 +27,6 @@ function material(g, color) {
   let s = 0;
   for (const row of g.board()) for (const p of row) if (p) s += (p.color === color ? 1 : -1) * VALUE[p.type];
   return s;
-}
-
-/** Does the move give up material (the moved piece can be taken for less)? */
-function isSacrifice(Chess, fen, m) {
-  if (VALUE[m.piece] < 3) return false;
-  const g = new Chess(fen); g.move(m);
-  const takers = g.moves({ verbose: true }).filter(x => x.to === m.to);
-  if (!takers.length) return false;
-  const cheapest = Math.min(...takers.map(x => VALUE[x.piece] || 0));
-  const gave = VALUE[m.piece] - (m.captured ? VALUE[m.captured] : 0);
-  return gave >= 2 && cheapest < VALUE[m.piece];
 }
 
 /** Material the side `color` loses along `pv` from `fen` (counted after the opponent's replies). */
@@ -61,7 +55,7 @@ export function explainMistake(Chess, fen, played, afterLine, label, best) {
   const fenAfter = g.fen();
   const sc = afterLine && afterLine.score;            // opponent's view
   if (sc && sc.mate > 0) return `${played.san} allows checkmate in ${sc.mate}.`;
-  if (label === 'Missed Win' && best) {
+  if ((label === 'Missed Win' || label === 'Miss') && best) {
     const why = best.why ? lcFirst(best.why) : 'wins';
     return `${played.san} lets the win slip: ${best.san} was winning (${why.replace(/\.$/, '')}).`;
   }
@@ -108,33 +102,33 @@ export async function reviewGame(engine, Chess, game, simData, onProgress = () =
     const pos = new Chess(fens[i]);
     if (pos.in_checkmate()) { evals.push({ cp: -1000, score: { mate: 0 }, best: null, pv: [] }); continue; }
     if (pos.game_over()) { evals.push({ cp: 0, score: { cp: 0 }, best: null, pv: [] }); continue; }
-    const res = await engine.analyse(fens[i], { depth: REVIEW_DEPTH, skill: 20 });
+    const res = await engine.analyse(fens[i], { depth: REVIEW_DEPTH, multipv: 3, skill: 20 });
     const line = res.lines[0] || { score: { cp: 0 }, pv: [] };
-    evals.push({ cp: scoreToCp(line.score), score: line.score, best: res.bestmove, pv: line.pv.slice(0, 10) });
+    evals.push({ cp: scoreToCp(line.score), score: line.score, best: res.lines[0] ? res.lines[0].move : res.bestmove, pv: line.pv.slice(0, 10), lines: res.lines });
   }
   onProgress(fens.length, fens.length);
 
-  // 2. label every one of the user's moves
+  // 2. classify every move (both sides: "Miss" needs the opponent's previous move), keep the user's
+  const book = await loadOpeningBook();
   const moves = [];
   const accs = [];
+  let prev = null;
   for (let i = 0; i < verbose.length; i++) {
     const m = verbose[i];
     const before = evals[i].cp;              // side to move = mover
     const after = -evals[i + 1].cp;          // flip back to the mover's view
     const entry = { ply: i, san: m.san, cp: before };
+    const cls = classifyMove(Chess, {
+      fenBefore: fens[i], move: m, linesBefore: evals[i].lines, scoreAfter: evals[i + 1].score, prev,
+      book: isBook(book, verbose.slice(0, i + 1).map(x => x.from + x.to + (x.promotion || ''))),
+    });
+    prev = cls;
     if (m.color !== game.userColor) { moves.push(entry); continue; }
     const uci = m.from + m.to + (m.promotion || '');
-    const isBest = evals[i].best === uci;
-    const loss = isBest ? 0 : Math.max(0, before - after);
-    let label;
-    if (loss <= 10) label = isSacrifice(Chess, fens[i], m) && before > -300 && before < 500 && after >= -50 ? 'Brilliant' : 'Best';
-    else if (before >= 250 && after < 100 && after > -150) label = 'Missed Win';
-    else if (loss >= 200) label = 'Blunder';
-    else if (loss >= 100) label = 'Mistake';
-    else if (loss >= 50) label = 'Inaccuracy';
-    else label = 'Good';
-    accs.push(moveAccuracy(before, after));
-    Object.assign(entry, { mine: true, uci, label, loss, before, after, fen: fens[i] });
+    const label = cls.label;
+    const loss = Math.max(0, before - after);
+    accs.push(cls.accuracy);
+    Object.assign(entry, { mine: true, uci, label, loss, winLoss: Math.round(cls.loss * 10) / 10, before, after, fen: fens[i] });
     if (game.clocks && game.clocks[i] != null) entry.clock = game.clocks[i];
     if (KEY_LABELS.includes(label) && evals[i].best) {
       const bm = new Chess(fens[i]).move(toMove(evals[i].best));
@@ -167,10 +161,10 @@ export function buildLessons(moves, counts, accuracy, opening, game) {
   if (hung.length) out.push({ score: hung.reduce((s, m) => s + m.loss, 0) + 300, text: `Before every move, ask "what can my opponent take?" You gave away material ${hung.length} time${hung.length > 1 ? 's' : ''} (for example ${num(hung[0])}).` });
   const mates = key.filter(m => /checkmate/.test(m.why || ''));
   if (mates.length) out.push({ score: 2000, text: `Check your opponent's checks and threats against your king: ${num(mates[0])} allowed a mating attack.` });
-  const missed = mine.filter(m => m.label === 'Missed Win');
+  const missed = mine.filter(m => m.label === 'Missed Win' || m.label === 'Miss');
   if (missed.length) out.push({ score: missed.reduce((s, m) => s + m.loss, 0) + 200, text: `Look for checks, captures and threats for YOU too: you missed ${missed.length} winning chance${missed.length > 1 ? 's' : ''}, like ${missed[0].bestSan} instead of ${num(missed[0])}.` });
   if (opening && opening.status !== 'kept') out.push({ score: 250, text: `Stick to your ${opening.opening} plan: ${opening.note.replace(/^You /, 'you ')}` });
-  const other = key.filter(m => !hung.includes(m) && !mates.includes(m) && m.label !== 'Missed Win');
+  const other = key.filter(m => !hung.includes(m) && !mates.includes(m) && !missed.includes(m));
   if (other.length) out.push({ score: other.reduce((s, m) => s + m.loss, 0), text: `Slow down at critical moments: ${num(other[0])} was a ${other[0].label.toLowerCase()}; ${other[0].bestSan} was better.` });
   const lowClock = key.filter(m => m.clock != null && m.clock < 30000);
   if (lowClock.length >= 2) out.push({ score: 400, text: `Manage your clock: ${lowClock.length} of your mistakes came with less than 30 seconds left.` });

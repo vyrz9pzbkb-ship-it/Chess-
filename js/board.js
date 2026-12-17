@@ -18,6 +18,7 @@ export const ARROW = {
   hint: { class: 'arrow-hint', slice: 'arrowDefault', headSize: 7 },
   good: { class: 'arrow-good', slice: 'arrowDefault', headSize: 7 },
   bad: { class: 'arrow-bad', slice: 'arrowDefault', headSize: 7 },
+  live: { class: 'arrow-live', slice: 'arrowDefault', headSize: 7 },
 };
 
 export class Board {

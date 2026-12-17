@@ -88,10 +88,13 @@ export class Engine {
     const full = lines.filter(l => l.depth >= depth);
     if (!full.length) return;
     if (old && (old.depth > depth || (old.depth === depth && old.lines.length >= full.length))) return;
-    this.cache.set(key, { lines: full.map(l => ({ ...l })), depth, multipv, legal: lines.legal });
+    this.cache.set(key, { lines: full.map(l => ({ ...l })), depth, multipv, legal: full.length < multipv ? full.length : undefined });   // fewer lines than asked = all legal moves
     if (this.cache.size > 400) this.cache.delete(this.cache.keys().next().value);
     for (const fn of [...this.cacheWatchers]) fn(key);
   }
+
+  /** Lines from the cache if a full-strength search of `fen` reached `depth` with `multipv` lines. */
+  cached(fen, depth, multipv = 1) { return this._cached(fenKey(fen), depth, multipv); }
 
   clearLow() { for (const j of this.lowQ) j.finish(null); this.lowQ = []; }
 
